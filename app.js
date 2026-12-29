@@ -4,7 +4,7 @@ const books = [
         id: 1,
         title: "Iymon nima, E'tiqod nima, Aqida nima, Urvatul vusqo nima?",
         cover: "Assets/aqida-cover.jpg",
-        pdf: "books/etigod-va-iymon.pdf"
+       pdf: "/books/etiqod-va-iymon.pdf"
     }
 ];
 
