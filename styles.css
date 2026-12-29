@@ -396,4 +396,32 @@ body::before {
     max-width: 850px;
     margin: 0 auto;
 }
+.book-card .main-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
+    width: 100%;
+    min-height: 54px;
+    padding: 14px 20px;
+
+    background: #D5B16A;
+    color: #10251B;
+
+    border: 1px solid #E8CA8B;
+    border-radius: 50px;
+
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: all 0.25s ease;
+}
+
+.book-card .main-button:hover {
+    background: #E8CA8B;
+    transform: translateY(-2px);
+}
