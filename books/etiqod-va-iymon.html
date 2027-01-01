@@ -1,0 +1,1844 @@
+<!doctype html>
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<html lang="uz">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Iymon nima, e’tiqod nima, aqida nima — Urvatul Vusqo</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Merriweather:wght@400;700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--green:#0f3d2e;--gold:#b8912f;--ink:#1d2b25;--muted:#5b6b63;--bg:#eef3ee;--card:#fbfcfa;--line:#d5ddd3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 "Source Sans 3","Amiri",sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--green);color:#f3ecd6;display:flex;align-items:center;gap:12px;padding:10px 16px;min-height:52px}
+.bar b{font:700 15px/1.2 "Merriweather",serif;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar button{font:600 14px "Source Sans 3",sans-serif;background:transparent;color:#f3ecd6;border:1px solid #d4b25a;padding:8px 14px;border-radius:6px;cursor:pointer}
+.bar button:hover{background:#1b5a45}
+.prog{position:absolute;left:0;bottom:0;height:3px;background:#d4b25a;width:0}
+.menu{display:none;position:fixed;top:52px;right:0;bottom:0;width:min(380px,100%);background:var(--card);z-index:19;overflow:auto;padding:16px;border-left:1px solid var(--line);box-shadow:-8px 0 24px rgba(15,61,46,.12)}
+.menu.open{display:block}
+.menu a{display:block;padding:12px 10px;color:var(--green);text-decoration:none;border-bottom:1px solid var(--line);font:600 16px/1.35 "Source Sans 3",sans-serif}
+.menu a:hover{background:#e6eee6}
+/* hero */
+.hero img{width:100%;max-height:92vh;object-fit:cover;object-position:center top}
+.intro{max-width:980px;margin:0 auto;padding:56px 20px 24px;text-align:center}
+.intro h2{font:700 30px/1.3 "Merriweather",serif;color:var(--green);margin:0 0 6px}
+.intro .ar-sub{font:400 24px/1.6 "Amiri",serif;color:var(--gold)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;max-width:980px;margin:28px auto 0;text-align:left}
+.tcard{display:flex;flex-direction:column;gap:4px;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.tcard:hover{border-color:var(--gold);background:#fff}
+.tn{font:700 13px/1 "Source Sans 3",sans-serif;letter-spacing:.12em;color:var(--gold);text-transform:uppercase}
+.tt{font:700 16px/1.35 "Merriweather",serif;color:var(--green)}
+/* chapters */
+.chapter{padding:72px 20px 24px}
+.chapter+.chapter{border-top:1px solid var(--line)}
+.col{max-width:46rem;margin:0 auto}
+.eyebrow{margin:0 0 6px;text-align:center;font:700 14px/1 "Source Sans 3",sans-serif;letter-spacing:.22em;color:var(--gold)}
+.ctitle{font:700 clamp(26px,5.5vw,40px)/1.25 "Merriweather",serif;color:var(--green);text-align:center;margin:0 0 10px}
+.sub{text-align:center;color:var(--gold);font:700 20px/1.6 "Merriweather","Amiri",serif;margin:0 0 28px}
+.sub.small{font-size:14px;color:var(--muted)}
+h2{font:700 clamp(20px,3.6vw,24px)/1.35 "Merriweather",serif;color:var(--green);margin:44px 0 16px}
+h3{font:700 19px/1.4 "Merriweather",serif;color:var(--green);margin:30px 0 12px}
+p{margin:0 0 16px}
+.label{font-weight:700;margin:22px 0 8px}
+.mid{text-align:center}
+ul,ol{margin:0 0 18px;padding-left:1.4em}
+li{margin:0 0 6px;padding-left:4px}
+li::marker{color:var(--gold);font-weight:700}
+/* arabic */
+.ar{font-family:"Amiri","Merriweather",serif;font-size:28px;line-height:2.05;color:var(--green);font-weight:700;text-align:center;margin:18px 0 6px}
+.ar.big{font-size:25px;line-height:2.1}
+.ar.head{font-size:30px}
+.ar.gold{color:var(--gold)}
+.tr{font-style:italic;color:var(--muted);font-size:17px;margin:0 0 6px;text-align:center}
+.tr.lead{font-weight:700;margin-bottom:2px}
+.src{font-size:14px;color:var(--muted);text-align:center;margin:0 0 22px;letter-spacing:.01em}
+.hadith{margin:18px 0 6px;padding:18px 4px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);font:700 19px/1.65 "Merriweather",serif;color:var(--green);text-align:center}
+.hadith+.src{margin-top:10px}
+.callout{background:#e3ece3;border-radius:12px;padding:20px 22px;margin:20px 0}
+.callout .ct{font:700 13px/1.3 "Source Sans 3",sans-serif;letter-spacing:.14em;color:var(--gold);margin-bottom:6px;text-transform:uppercase}
+.callout .ct.ar{font:700 24px/1.8 "Amiri",serif;letter-spacing:0;text-transform:none;text-align:start;margin:0 0 4px}
+.callout p{margin:0;font:400 17px/1.65 "Merriweather",serif;color:var(--green)}
+hr.orn{border:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:40px 0 8px}
+.pic{margin:0 auto 32px;max-width:900px}
+.pic img{width:100%;height:auto;border-radius:6px}
+.pager{display:flex;justify-content:space-between;gap:16px;margin-top:56px;padding-top:18px;border-top:1px solid var(--line)}
+.pn{color:var(--green);font:700 15px/1.4 "Source Sans 3",sans-serif;text-decoration:none;max-width:48%}
+.pn:hover{color:var(--gold)}
+.pager span{flex:1}
+.pager .pn:last-child{text-align:right}
+/* closing */
+.closing{margin:48px 0 8px}
+.frame{background:var(--green);border:1px solid #d4b25a;outline:1px solid #d4b25a;outline-offset:-12px;padding:56px 36px;text-align:center;border-radius:2px}
+.cl-ar{font:700 clamp(24px,4.6vw,34px)/1.9 "Amiri",serif;color:#f6efdc;margin:0}
+.diamond{width:14px;height:14px;background:#d4b25a;transform:rotate(45deg);margin:26px auto}
+.cl-uz{font:400 clamp(16px,3vw,20px)/1.6 "Merriweather",serif;color:#d4b25a;margin:0}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:40px 20px 64px}
+.top{position:fixed;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;background:var(--green);color:#f3ecd6;border:1px solid #d4b25a;cursor:pointer;font-size:20px;display:none;z-index:18}
+.top.show{display:block}
+@media(max-width:560px){body{font-size:17px}.intro{padding-top:40px}.chapter{padding-top:52px}.frame{padding:44px 20px}.ar{font-size:25px}.ar.big{font-size:23px}}
+</style>
+</head>
+<body>
+<header class="bar">
+<b>Iymon nima, e’tiqod nima, aqida nima?</b><button aria-controls="menu" aria-expanded="false" id="mb">Mundarija</button>
+<div class="prog" id="prog"></div>
+</header>
+<nav aria-label="Mundarija" class="menu" id="menu">
+<a href="#b0">Muqaddima</a><a href="#b1">1-BOB · ILM VA HIDOYATNING ASOSI</a><a href="#b2">2-BOB · IYMON NIMA?</a><a href="#b3">3-BOB · E’TIQOD NIMA?</a><a href="#b4">4-BOB · AQIDA NIMA?</a><a href="#b5">5-BOB · AQIDANING MANBALARI</a><a href="#b6">6-BOB · IYMONNING RUKNLARI</a><a href="#b7">7-BOB · URVATUL VUSQO NIMA?</a><a href="#b8">8-BOB · IYMONNI KUCHAYTIRUVCHI AMALLAR</a><a href="#b9">9-BOB · IYMONNI ZAIFLASHTIRUVCHI OMILLAR</a><a href="#b10">10-BOB · QUR’AN VA SUNNAT ASOSIDA TO‘G‘RI E’TIQODNING ZARURATI</a><a href="#b11">Kitob yakuni</a>
+</nav>
+<div class="hero">
+<img alt="Kitob muqovasi: Iymon nima, etiqod nima, aqida nima, ‘Urvatul vusqo nima?" sizes="100vw" src="../Assets/aqida-cover.jpg"/>
+</div>
+<main>
+<section class="intro" id="top">
+<h2>Mundarija</h2>
+<div class="ar-sub" dir="rtl" lang="ar">فِهْرِس</div>
+<div class="tgrid">
+<a class="tcard" href="#b0"><span class="tn">—</span><span class="tt">Muqaddima</span></a><a class="tcard" href="#b1"><span class="tn">1-BOB</span><span class="tt">ILM VA HIDOYATNING ASOSI</span></a><a class="tcard" href="#b2"><span class="tn">2-BOB</span><span class="tt">IYMON NIMA?</span></a><a class="tcard" href="#b3"><span class="tn">3-BOB</span><span class="tt">E’TIQOD NIMA?</span></a><a class="tcard" href="#b4"><span class="tn">4-BOB</span><span class="tt">AQIDA NIMA?</span></a><a class="tcard" href="#b5"><span class="tn">5-BOB</span><span class="tt">AQIDANING MANBALARI</span></a><a class="tcard" href="#b6"><span class="tn">6-BOB</span><span class="tt">IYMONNING RUKNLARI</span></a><a class="tcard" href="#b7"><span class="tn">7-BOB</span><span class="tt">URVATUL VUSQO NIMA?</span></a><a class="tcard" href="#b8"><span class="tn">8-BOB</span><span class="tt">IYMONNI KUCHAYTIRUVCHI AMALLAR</span></a><a class="tcard" href="#b9"><span class="tn">9-BOB</span><span class="tt">IYMONNI ZAIFLASHTIRUVCHI OMILLAR</span></a><a class="tcard" href="#b10"><span class="tn">10-BOB</span><span class="tt">QUR’AN VA SUNNAT ASOSIDA TO‘G‘RI E’TIQODNING ZARURATI</span></a><a class="tcard" href="#b11"><span class="tn">—</span><span class="tt">Kitob yakuni</span></a>
+</div>
+</section>
+<section class="chapter" id="b0">
+<div class="col">
+<p class="ar head" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+<h1 class="ctitle">IYMON NIMA, E’TIQOD NIMA, AQIDA NIMA?</h1>
+<p class="ar gold" dir="rtl" lang="ar">الْعُرْوَةُ الْوُثْقَى — URVATUL VUSQO</p>
+<hr class="orn"/>
+<p>MUQADDIMA</p>
+<p class="label">Barcha hamdlar olamlarning Robbi bo‘lgan ALLAHgadir. Unga hamd aytamiz, Undan yordam va mag‘firat so‘raymiz. Nafsimizning yomonligidan va amallarimizning yomonligidan ALLAHdan panoh tilaymiz. ALLAH kimni hidoyat qilsa, uni adashtiruvchi yo‘qdir. Kimni adashtirsa, uni hidoyat qiluvchi yo‘qdir. Guvohlik beramizki, ibodatga loyiq haq iloh yo‘q, faqat ALLAH bordir. Muhammad ﷺ ALLAHning bandasi va Rasulidir. U zotga, oilalariga va sahobalariga ALLAHning salavoti va salomi bo‘lsin. Amma ba’d: Inson hayotida eng muhim masala — uning kimga ibodat qilishi, nimaga iymon keltirishi va qanday e’tiqod asosida yashashidir. Dunyo hayotida inson turli ilmlarni o‘rganadi. Kasb-hunar egallaydi, mol-dunyo orttiradi, turli sohalarda bilimga ega bo‘ladi. Ammo inson uchun o‘z Robbini tanish, Uning haqini bilish, Unga qanday ibodat qilishni o‘rganishdan muhimroq ilm yo‘qdir. Chunki insonning bu dunyoda yaratilishidan maqsad shunchaki yashash, yeyish, ichish yoki mol-dunyo to‘plash emas. Balki ALLAHga ibodat qilishdir.</p>
+<p class="label">ALLAH ta’ala aytadi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ﴾</p>
+<p class="tr lead">Ma’nosi: «Men jin va insonlarni faqat O‘zimga ibodat qilishlari uchungina yaratdim».</p>
+<p class="src">(Zoriyot surasi, 56-oyat.)</p>
+<p class="label">Demak, insonning hayotidagi eng buyuk vazifa — o‘z Yaratuvchisini tanish, Unga ixlos bilan ibodat qilish va Rasulullah ﷺ olib kelgan hidoyatga ergashishdir. Buning uchun esa inson avvalo iymon nima, e’tiqod nima, aqida nima, tavhid nima va ALLAHga qanday ibodat qilish kerakligini bilishi lozim. Ushbu kitob aynan shu asoslarni o‘rganishga bag‘ishlanadi. Biz bu asarda insonlar orasida tarqalgan har qanday fikrni yoki odatni dinning dalili sifatida qabul qilmaymiz. Balki har bir masalada Qur’ani Karim va Rasulullah ﷺning sahih Sunnatlariga murojaat qilamiz.</p>
+<p class="label">ALLAH ta’ala aytadi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿فَإِنْ تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ إِنْ كُنْتُمْ تُؤْمِنُونَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ ۚ ذَٰلِكَ خَيْرٌ وَأَحْسَنُ تَأْوِيلًا﴾</p>
+<p class="tr lead">Ma’nosi: «Agar biror narsada tortishib qolsangiz, agar ALLAHga va oxirat kuniga iymon keltirgan bo‘lsangiz, uni ALLAHga va Rasulga qaytaring. Mana shu yaxshiroq va oqibati chiroyliroqdir».</p>
+<p class="src">(Nisa surasi, 59-oyat.)</p>
+<p class="label">Bu oyat bizga din masalalarida ixtilof yuzaga kelganda murojaat qilinadigan asosiy manbalarni ko‘rsatadi: ALLAHning Kitobi va Rasulullah ﷺning Sunnati. Ushbu kitobning maqsadi insonlarni shunchaki ma’lumot bilan tanishtirish emas. Balki ularni dalilni bilishga, haqiqatni izlashga, o‘rgangan narsasini tushunishga va unga amal qilishga undashdir.</p>
+<p class="label">Biz har bir bobda quyidagi savollarga javob izlaymiz:</p>
+<ol>
+<li>Bu tushunchaning lug‘aviy ma’nosi nima?</li>
+<li>Uning shar’iy yoki istilohiy ma’nosi nima?</li>
+<li>Qur’onda bu haqda qanday dalillar kelgan?</li>
+<li>Rasulullah ﷺ bu haqda nimalarni bayon qilganlar?</li>
+<li>Sahobalar bu masalani qanday tushunganlar?</li>
+<li>Bu bilim insonning hayoti va ibodatiga qanday ta’sir qiladi?</li>
+</ol>
+<p class="label">ALLAHdan ushbu ishimizni O‘zining roziligi uchun xolis qilishini, bizga foydali ilm, solih amal va to‘g‘ri tushuncha ato etishini so‘raymiz. Ey Robbimiz! Bizga haqni haq qilib ko‘rsatgin va unga ergashishni nasib etgin. Botilni botil qilib ko‘rsatgin va undan uzoq bo‘lishni nasib etgin.</p>
+<p class="ar head" dir="rtl" lang="ar">آمِين.</p>
+</div>
+<nav class="pager col">
+<span></span><a class="pn" href="#b1">ILM VA HIDOYATNING ASOSI →</a>
+</nav>
+</section>
+<section class="chapter" id="b1">
+<div class="col">
+<p class="eyebrow">1-BOB</p>
+<h1 class="ctitle">ILM VA HIDOYATNING ASOSI</h1>
+<h2>1.1. Inson nima uchun avvalo o‘z dinini bilishi kerak?</h2>
+<p>Inson biror ishni boshlashdan oldin uning qanday bajarilishini o‘rganadi. Masalan, savdo qilmoqchi bo‘lgan kishi savdoning qoidalarini, qurilish qilmoqchi bo‘lgan kishi qurilishning asoslarini o‘rganadi. Shunday ekan, insonning eng muhim vazifasi bo‘lgan ALLAHga ibodat qilish uchun ham bu ibodatning asoslarini o‘rganishi zarur. Ibodatni bilmasdan bajarish insonni xatolarga olib kelishi mumkin. Shu sababli inson musulmon bo’lishi uchun Tavhiydni, o‘zining iymoni, tahorati, namozi, ro‘zasi, halol va harom kabi o‘zi uchun zarur bo‘lgan diniy masalalarni o‘rganishi lozim.</p>
+<p>ALLAH ta’ala aytadi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿فَاعْلَمْ أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ وَاسْتَغْفِرْ لِذَنْبِكَ﴾</p>
+<p class="tr">Ma’nosi:</p>
+<p class="tr lead">«Bas, bilginki, ALLAHdan o‘zga haq iloh yo‘qdir. Gunohing uchun mag‘firat so‘ra».</p>
+<p class="src">(Muhammad surasi, 19-oyat.)</p>
+<p>Ushbu oyatda ALLAH ta’ala istig‘for qilishdan oldin ilmni zikr qilgan.</p>
+<p>Bu oyat insonning ALLAH haqidagi bilimga, tavhidga va o‘z dinini anglashga ehtiyoji borligini ko‘rsatadi.</p>
+<hr class="orn"/>
+<h2>1.2. Ilm olishning fazilati</h2>
+<p>ALLAH ta’ala Rasulullah ﷺga Qur’onda quyidagi duoni o‘rgatgan:</p>
+<p class="ar head" dir="rtl" lang="ar">﴿وَقُلْ رَبِّ زِدْنِي عِلْمًا﴾</p>
+<p class="tr">Ma’nosi: «</p>
+<p class="tr lead">Robbim, ilmimni ziyoda qilgin, deb ayt»</p>
+<p class="tr">.</p>
+<p class="src">(Toha surasi, 114-oyat.)</p>
+<p>Bu oyat ilmning naqadar ulug‘ ekanini ko‘rsatadi. Hatto Rasulullah ﷺga ham ilmning ziyoda bo‘lishini so‘rash buyurilgan.</p>
+<p>Rasulullah ﷺ aytganlar:</p>
+<p class="ar" dir="rtl" lang="ar">«مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ»</p>
+<p class="tr">Ma’nosi: «</p>
+<p class="tr lead">ALLAH kimga yaxshilikni iroda qilsa, uni dinda faqih (chuqur tushunchali) qilib qo‘yadi».</p>
+<p class="src">(Imom Buxoriy, 71; Imom Muslim, 1037.)</p>
+<p>Bu hadis dinni tushunish va uning asoslarini anglash ALLAH taolo bandaga ato etadigan buyuk ne’matlardan ekanini ko‘rsatadi.</p>
+<hr class="orn"/>
+<h2>1.3. Dinni qaysi manbalardan o‘rganamiz?</h2>
+<p>Musulmon kishi o‘z dinini o‘rganishda eng avvalo quyidagi ikki asosiy manbaga murojaat qiladi:</p>
+<p class="label">Birinchisi — Qur’ani Karim.</p>
+<p>Qur’an ALLAHning Kalomidir. U insoniyat uchun hidoyat, haq bilan botilni ajratuvchi mezondir. ALLAH ta’la aytadi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِلْمُتَّقِينَ﴾</p>
+<p class="tr">Ma’nosi: «</p>
+<p class="tr lead">Bu Kitob — unda hech qanday shubha yo‘q. U taqvodorlar uchun hidoyatdir».</p>
+<p class="src">(Baqara surasi, 2-oyat.)</p>
+<p class="label">Ikkinchisi — Rasulullah ﷺning Sunnatlari.</p>
+<p>Sunnat Rasulullah ﷺning so‘zlari, amallari va taqrirlaridir. U Qur’anning bayoni va dinni tushunishdagi asosiy manbadir. ALLAH ta’la aytadi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا﴾</p>
+<p class="tr">Ma’nosi: «</p>
+<p class="tr lead">Rasul sizlarga nimani bersa, uni olinglar. Nimadan qaytarsa, undan qaytinglar».</p>
+<p class="src">(Hashr surasi, 7-oyat.)</p>
+<p>Shuning uchun dinni faqat insonlarning fikrlari, urf-odatlari yoki shaxsiy qarashlari asosida o‘rganish mutlaqo botil tushunchadur!</p>
+<p>Har bir diniy masalada dalil, uning ishonchliligi va to‘g‘ri tushunilishi muhimdir.</p>
+<hr class="orn"/>
+<h2>1.4. Ilmning maqsadi — amalga yetaklash</h2>
+<p>Ilm faqat ma’lumot yig‘ish uchun emas. Uning maqsadi — ALLAHni to‘g‘ri tanish, haqni anglash va unga amal qilishdir.</p>
+<p>ALLAH ta’ala aytadi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَالْعَصْرِ ۝ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ ۝ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ﴾</p>
+<p class="tr">Ma’nosi:</p>
+<p class="tr lead">«Asrga qasamki, albatta, inson ziyon ichidadir. Faqat iymon keltirgan, solih amallar qilgan, bir-birlariga haqni tavsiya etgan va bir-birlariga sabrni tavsiya etganlar bundan mustasno».</p>
+<p class="src">(Asr surasi, 1–3-oyatlar.)</p>
+<p>Bu surada najotning asosiy yo‘llari bayon qilingan:</p>
+<ol>
+<li>Iymon.</li>
+<li>Solih amal.</li>
+<li>Haqni tavsiya qilish.</li>
+<li>Sabrni tavsiya qilish.</li>
+</ol>
+<p>Demak, haqiqiy ilm insonni iymonga, solih amalga va haq yo‘lida sobit turishga yetaklashi kerak.</p>
+<hr class="orn"/>
+<h2>Birinchi bobning xulosasi</h2>
+<p>Musulmon kishi o‘z dinining asoslarini bilishi, Qur’an va sahih Sunnatni o‘rganishi hamda bilgan ilmiga amal qilishi lozim. Keyingi boblarda esa iymonning o‘zi nima ekanini batafsil o‘rganamiz.</p>
+</div>
+<nav class="pager col">
+<a class="pn" href="#b0">← Muqaddima</a><a class="pn" href="#b2">IYMON NIMA? →</a>
+</nav>
+</section>
+<section class="chapter" id="b2">
+<div class="col">
+<p class="eyebrow">2-BOB</p>
+<h1 class="ctitle">IYMON NIMA?</h1>
+<p class="ar gold" dir="rtl" lang="ar">الْإِيمَانُ — AL-IYMON</p>
+<figure class="pic">
+</figure>
+<h2>2.1. IYMON SO‘ZINING LUG‘AVIY MA’NOSI</h2>
+<p>«Iymon» so‘zi arab tilidagi «آمَنَ» (āmana) fe’lidan olingan bo‘lib, uning lug‘aviy ma’nolari omonlik, ishonch, tasdiqlash va xotirjamlik tushunchalari bilan bog‘liqdir.</p>
+<p>Arab tilida:</p>
+<p class="ar head" dir="rtl" lang="ar">آمَنَ بِالشَّيْءِ</p>
+<p>Biror narsaga iymon keltirdi, uni tasdiqladi va unga ishondi, degan ma’nolarni anglatadi. Iymon so‘zining lug‘aviy ma’nosini tushunish muhim. Chunki shar’iy ma’nosini o‘rganishdan oldin uning til nuqtayi nazaridan nimani anglatishini bilishimiz kerak.</p>
+<p>Biroq bir narsani unutmaslik lozim: lug‘aviy ma’no bilan shar’iy ma’no har doim ham aynan bir xil bo‘lavermaydi. Shu sababli iymonning shar’iy ta’rifini Qur’on va Sunnat asosida alohida o‘rganamiz.</p>
+<hr class="orn"/>
+<h2>2.2. IYMONNING SHAR’IY MA’NOSI</h2>
+<aside class="callout">
+<div class="ct">TA’RIF</div>
+<p>Iymon — qalb bilan e’tiqod qilish va tasdiqlash, til bilan iqror bo‘lish hamda tana a’zolari bilan amal qilishdir. U itoat bilan ziyoda bo‘ladi va ma’siyat bilan noqis bo‘ladi.</p>
+</aside>
+<p>Bu ta’rif iymonning bir necha muhim jihatlarini o‘z ichiga oladi.</p>
+<p class="label">Birinchisi — qalbning amallari.</p>
+<p>Bunga quyidagilar kiradi:</p>
+<ul>
+<li>ALLAHga ishonish va Uni tasdiqlash.</li>
+<li>Unga muhabbat qo‘yish.</li>
+<li>Undan qo‘rqish.</li>
+<li>Undan umid qilish.</li>
+<li>Unga tavakkul qilish.</li>
+<li>Unga ixlosli bo‘lish.</li>
+<li>Unga bo‘ysunish va taslim bo‘lish.</li>
+</ul>
+<p class="label">Ikkinchisi — tilning amallari.</p>
+<p>Bunga shahodat kalimasini aytish, ALLAHni zikr qilish, Qur’an tilovat qilish, haq so‘zlarni gapirish va dinni til bilan iqror etish kiradi.</p>
+<p class="label">Uchinchisi — tana a’zolarining amallari.</p>
+<p>Bunga ALLAH yo’lida jang qilish mushriklarni o’ldirish ular bilan kirashish , namoz, ro‘za, zakot, haj, ota-onaga yaxshilik qilish, sadaqa, yaxshi muomala va boshqa shar’iy amallar kiradi. Demak, iymon faqat insonning qalbida saqlanadigan bir tushuncha emas. U qalb, til va amallarda namoyon bo‘ladigan ulug‘ haqiqatdir.</p>
+<p>Buning Qur’an va Sunnatdan dalillarini ko‘rib chiqamiz.</p>
+<hr class="orn"/>
+<h2>2.3. IYMONNING ZIYODA BO‘LISHIGA QUR’ONDAN DALIL</h2>
+<p>ALLAH ta’ala aytadi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ إِذَا ذُكِرَ اللَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ﴾</p>
+<p class="tr">Ma’nosi: «Mo‘minlar faqat shunday kishilardirki, qachon ALLAH zikr qilinsa, qalblari qo‘rquvga tushadi. Qachon ularga Uning oyatlari tilovat qilinsa, iymonlarini ziyoda qiladi va ular Robblarigagina tavakkul qiladilar».</p>
+<p class="src">(Anfal surasi, 2-oyat.)</p>
+<p class="label">Oyatning sharhi:</p>
+<p>Bu oyatda ALLAH ta’ala mo‘minlarning bir nechta sifatlarini bayon qilmoqda:</p>
+<ol>
+<li>ALLAH zikr qilinganida qalblari ta’sirlanadi.</li>
+<li>ALLAHning oyatlari tilovat qilinganida iymonlari ziyoda bo‘ladi.</li>
+<li>Faqat Robblariga tavakkul qiladilar.</li>
+</ol>
+<p>Bu oyat iymonning ziyoda bo‘lishiga ochiq dalildir. Agar iymon faqat bir marta qalbga joylashib, keyinchalik hech qanday o‘zgarishga uchramaydigan narsa bo‘lganida, ALLAH ta’ala uning ziyoda bo‘lishini bayon qilmagan bo‘lardi.</p>
+<p>Yana ALLAH ta’ala aytadi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَإِذَا مَا أُنْزِلَتْ سُورَةٌ فَمِنْهُمْ مَنْ يَقُولُ أَيُّكُمْ زَادَتْهُ هَٰذِهِ إِيمَانًا ۚ فَأَمَّا الَّذِينَ آمَنُوا فَزَادَتْهُمْ إِيمَانًا وَهُمْ يَسْتَبْشِرُونَ﴾</p>
+<p class="tr">Ma’nosi: «Qachon biror sura nozil qilinsa, ulardan ba’zilari: “Bu sura sizlardan qaysi biringizning iymonini ziyoda qildi?” deydilar. Iymon keltirganlarga esa u iymonlarini ziyoda qiladi va ular xursand bo‘ladilar».</p>
+<p class="src">(Tavba surasi, 124-oyat.)</p>
+<p>Bu oyat ham iymonning ziyoda bo‘lishini tasdiqlaydi.</p>
+<hr class="orn"/>
+<h2>2.4. IYMONNING ZIYODA VA NOQIS BO‘LISHI</h2>
+<p>Iymon ziyoda bo‘lishi mumkin ekan, uning noqis bo‘lishi masalasini ham tushunishimiz zarur.</p>
+<p class="label">Iymonning ziyoda bo‘lishiga sabab bo‘ladigan narsalar:</p>
+<ul>
+<li>Qur’an tilovati va uning ma’nolari ustida tafakkur qilish.</li>
+<li>ALLAHni zikr qilish.</li>
+<li>Solih amallarni ko‘paytirish.</li>
+<li>Namozlarni ixlos bilan ado etish.</li>
+<li>Rasulullah ﷺning Sunnatlariga ergashish.</li>
+<li>Ilm olish va unga amal qilish.</li>
+<li>ALLAHga tavakkul qilish.</li>
+<li>Gunohlardan uzoqlashish.</li>
+</ul>
+<p class="label">Iymonning zaiflashishiga sabab bo‘ladigan narsalar:</p>
+<ul>
+<li>Gunoh va ma’siyatlarni ko‘paytirish.</li>
+<li>ALLAHning zikridan g‘aflatda qolish.</li>
+<li>Ibodatlarga beparvolik qilish.</li>
+<li>Harom ishlarga odatlanish.</li>
+<li>Qalbning dunyo bilan haddan tashqari band bo‘lishi.</li>
+</ul>
+<p>Bu yerda muhim bir masala bor: har bir gunoh qilgan insonni darhol kofir deb hukm qilish mumkin emas. Gunohning turi, uning shar’iy hukmi va insonning holati alohida ko‘rib chiqiladi. Bu masalalarni keyingi boblarda batafsil o‘rganamiz.</p>
+<hr class="orn"/>
+<h2>2.5. IYMON HAQIDA RASULULLAH ﷺNING HADISLARI</h2>
+<p>Rasulullah ﷺ iymonning ko‘plab tarmoqlari borligini bayon qilganlar.</p>
+<p class="ar" dir="rtl" lang="ar">عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ:</p>
+<p class="ar big" dir="rtl" lang="ar">«الْإِيمَانُ بِضْعٌ وَسَبْعُونَ شُعْبَةً، فَأَفْضَلُهَا قَوْلُ لَا إِلَهَ إِلَّا اللَّهُ، وَأَدْنَاهَا إِمَاطَةُ الْأَذَى عَنِ الطَّرِيقِ، وَالْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ».</p>
+<p class="tr">Ma’nosi: Ma’nosi: Abu Hurayra rodiallahu anhu rivoyat qiladilar: Rasulullah ﷺ dedilar: «Iymon yetmishdan ortiq shoxobchadan iboratdir. Uning eng afzali La ilaha illa ALLAH deyish, eng quyi darajasi esa yo‘ldan ozor beruvchi narsani olib tashlashdir. Hayo ham iymonning bir shoxobchasidir».</p>
+<p class="src">(Imom Muslim, 35-hadis.)</p>
+<p class="label">Hadisning sharhi:</p>
+<p>Ushbu hadis iymonning naqadar keng tushuncha ekanini ko‘rsatadi. Rasulullah ﷺ iymonning eng afzal shoxobchasini La ilaha illa ALLAH kalimasi deb bayon qildilar. Bu kalima Islom dinining eng buyuk asosi va tavhidning kalimasidir. Shuningdek, yo‘ldan odamlarga ozor beruvchi narsani olib tashlash ham iymonning shoxobchalaridan ekanini aytdilar. Bu esa iymonning faqat qalbdagi tasdiq bilan cheklanmasligini, balki insonning amallarida ham namoyon bo‘lishini ko‘rsatadi.</p>
+<p>Hadisda hayoning ham iymondan ekanligi bayon qilingan. Chunki hayo insonni ko‘plab yomonliklardan qaytaradigan ulug‘ axloqiy sifatdir.</p>
+<hr class="orn"/>
+<h2>2.6. JIBRIL HADISI VA IYMONNING OLTI RUKNI</h2>
+<p>Iymonning ruknlarini o‘rganishda eng muhim dalillardan biri Jibril hadisidir.</p>
+<p class="ar" dir="rtl" lang="ar">عَنْ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ قَالَ:</p>
+<p class="ar big" dir="rtl" lang="ar">بَيْنَمَا نَحْنُ جُلُوسٌ عِنْدَ رَسُولِ اللَّهِ ﷺ ذَاتَ يَوْمٍ، إِذْ طَلَعَ عَلَيْنَا رَجُلٌ شَدِيدُ بَيَاضِ الثِّيَابِ، شَدِيدُ سَوَادِ الشَّعَرِ، لَا يُرَى عَلَيْهِ أَثَرُ السَّفَرِ، وَلَا يَعْرِفُهُ مِنَّا أَحَدٌ، حَتَّى جَلَسَ إِلَى النَّبِيِّ ﷺ، فَأَسْنَدَ رُكْبَتَيْهِ إِلَى رُكْبَتَيْهِ، وَوَضَعَ كَفَّيْهِ عَلَى فَخِذَيْهِ، وَقَالَ: يَا مُحَمَّدُ، أَخْبِرْنِي عَنِ الْإِيمَانِ.</p>
+<p class="ar" dir="rtl" lang="ar">قَالَ:</p>
+<p class="ar big" dir="rtl" lang="ar">«أَنْ تُؤْمِنَ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ».</p>
+<p class="ar" dir="rtl" lang="ar">قَالَ: صَدَقْتَ.</p>
+<p class="tr">Ma’nosi:</p>
+<p>Umar ibn Xattob rodiallahu anhu rivoyat qiladilar: Bir kuni biz Rasulullah ﷺ huzurlarida o‘tirgan edik. Shu payt oldimizga kiyimlari nihoyatda oppoq, sochlari nihoyatda qora bir kishi kelib qoldi. Unda safar alomati ko‘rinmas, bizlardan hech kim uni tanimas edi. U Rasulullah ﷺning oldilariga kelib o‘tirdi. Tizzalarini u zotning tizzalariga tiradi va qo‘llarini sonlariga qo‘yib: «Ey Muhammad! Menga iymon haqida xabar bering», dedi. Rasulullah ﷺ: «Iymon — ALLAHga, Uning malaikalariga, Kitoblariga, Rasuliga, Oxirat kuniga va taqdirning yaxshisi-yomoniga iymon keltirishingdir», dedilar.</p>
+<p>U kishi: «To‘g‘ri aytdingiz», dedi.</p>
+<p class="src">(Imom Muslim, 8-hadis. Hadis Jibril hadisi nomi bilan mashhur.)</p>
+<p class="label">Ushbu hadisga ko‘ra iymonning olti rukni mavjud:</p>
+<ol>
+<li>ALLAHga iymon keltirish.</li>
+<li>Malaikalarga iymon keltirish.</li>
+<li>ALLAH nozil qilgan Kitoblarga iymon keltirish.</li>
+<li>ALLAH yuborgan Rasulga iymon keltirish.</li>
+<li>Oxirat kuniga iymon keltirish.</li>
+<li>Taqdirning yaxshisi va yomoniga iymon keltirish.</li>
+</ol>
+<p>Bu olti ruknning har biri alohida ilmiy mavzu hisoblanadi. Shuning uchun ularni keyingi boblarda dalillari, sharhlari va muhim masalalari bilan batafsil o‘rganamiz.</p>
+<hr class="orn"/>
+<h2>2.7. IYMON VA ISLOM O‘RTASIDAGI FARQ</h2>
+<p>Iymon va Islom bir-biriga chambarchas bog‘liq tushunchalardir. Ammo ularning shar’iy ma’nolarida farq mavjud.</p>
+<aside class="callout">
+<div class="ct ar" dir="rtl" lang="ar">ISLOM (الإسلام)</div>
+<p>Lug‘aviy ma’nosi: bo‘ysunish, taslim bo‘lish, itoat qilish va o‘zini topshirish. Shar’iy ma’nosi: ALLAHga tavhid bilan bo‘ysunish, Unga itoat qilish, shirkdan va uning ahlidan pok bo‘lish.</p>
+</aside>
+<p>Jibril hadisining davomida Rasulullah ﷺdan Islom haqida ham so‘ralgan. U zot ﷺ:</p>
+<p>«Islom — ALLAHdan o‘zga haq iloh yo‘qligiga va Muhammad ALLAHning Rasuli ekaniga guvohlik berishing, namozni qoim qilishing, zakot berishing, Ramazon ro‘zasini tutishing va Baytullahga yo‘l topa olsang, haj qilishingdir», deb javob berdilar.</p>
+<p class="src">(Imom Muslim, 8-hadis.)</p>
+<p>Demak, hadisda Islomning besh rukni va iymonning olti rukni alohida bayon qilingan. Biroq bu ikki tushunchani mutlaqo bir-biridan uzib qo‘yish ham to‘g‘ri emas. Ular birgalikda zikr qilinganda Islom ko‘proq zohiriy amallarni, iymon esa botiniy e’tiqod va qalbga bog‘liq haqiqatlarni ifodalaydi. Alohida zikr qilingan holatlarda esa biri ikkinchisining ma’nosini ham qamrab olishi mumkin.</p>
+<p>Buning yana bir dalili ALLAH ta’alaning quyidagi oyatidir:</p>
+<p class="ar big" dir="rtl" lang="ar">۞ قَالَتِ ٱلْأَعْرَابُ ءَامَنَّا ۖ قُل لَّمْ تُؤْمِنُوا۟ وَلَٰكِن قُولُوٓا۟ أَسْلَمْنَا وَلَمَّا يَدْخُلِ ٱلْإِيمَٰنُ فِى قُلُوبِكُمْ ۖ وَإِن تُطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ لَا يَلِتْكُم مِّنْ أَعْمَٰلِكُمْ شَيْـًٔا ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ</p>
+<p class="tr">Ma’nosi: A’robiylar: «Iymon keltirdik», dedilar. Ayting: «Sizlar iymon keltirmadingizlar, lekin: “Taslim bo‘ldik”, denglar. Hali iymon qalblaringizga kirmadi. Agar ALLAHga va Uning Rasuliga itoat qilsangizlar, U amallaringizdan hech narsani kamaytirmaydi. Albatta, ALLAH Mag‘firat qiluvchi va Rahmlidir».</p>
+<p class="src">(Hujurot surasi, 14-oyat.)</p>
+<p>Bu oyatda zohiriy taslim bo’lish bilan qalbdagi iymonning farqi bayon qilinmoqda.</p>
+<p>Shuning uchun iymon va Islom tushunchalarini Qur’on va Sunnatdagi qo‘llanishiga qarab tushunish lozim.</p>
+<hr class="orn"/>
+<h2>2.8. IYMON INSON HAYOTIDA QANDAY O‘RIN TUTADI?</h2>
+<p>Iymon insonning butun hayotiga ta’sir qiladi. Iymonli inson ALLAH uni ko‘rib, eshitib va bilib turishini anglaydi. Shuning uchun u yolg‘iz qolganida ham ALLAHdan hayo qiladi. U yaxshilik qilganda odamlarning maqtovi uchun emas, ALLAHning roziligi uchun harakat qiladi. Qiyinchilikka duch kelganda Robbidan umidini uzmaydi. Gunoh qilganida tavba qiladi va mag‘firat so‘raydi.</p>
+<p>Rasulullah ﷺ aytganlar:</p>
+<p class="ar big" dir="rtl" lang="ar">«عَجَبًا لِأَمْرِ الْمُؤْمِنِ، إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ، وَلَيْسَ ذَاكَ لِأَحَدٍ إِلَّا لِلْمُؤْمِنِ، إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ، فَكَانَ خَيْرًا لَهُ، وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ، فَكَانَ خَيْرًا لَهُ».</p>
+<p class="tr">Ma’nosi: «Mo‘minning ishi naqadar ajablanarli! Uning barcha ishi o‘zi uchun yaxshilikdir. Bu faqat mo‘mingagina xosdir. Agar unga xursandchilik yetsa, shukr qiladi va bu uning uchun yaxshilik bo‘ladi. Agar unga musibat yetsa, sabr qiladi va bu ham uning uchun yaxshilik bo‘ladi».</p>
+<p class="src">(Imom Muslim, 2999-hadis.)</p>
+<p>Bu hadis mo‘minning hayotida iymon qanday o‘rin tutishini juda go‘zal tarzda bayon qiladi.</p>
+<hr class="orn"/>
+<h2>2.9. BOBNING XULOSASI</h2>
+<p>Ushbu bobdan quyidagi asosiy haqiqatlarni bilib oldik:</p>
+<ol>
+<li>Iymon arab tilida tasdiqlash va ishonch ma’nolari bilan bog‘liq.</li>
+<li>Shar’iy ma’noda iymon qalb, til va tana a’zolarining amallarini o‘z ichiga oladi.</li>
+<li>Iymon itoat va solih amallar bilan ziyoda bo‘ladi.</li>
+<li>Ma’siyat sababli iymon noqis bo‘ladi.</li>
+<li>Iymonning olti rukni bor.</li>
+<li>Iymon va Islom bir-biriga bog‘liq, lekin ayrim holatlarda ma’nolari bilan farqlanadi.</li>
+<li>Iymon insonning butun hayotiga ta’sir qilishi kerak.</li>
+</ol>
+<aside class="callout">
+<div class="ct">MUHIM ESLATMA</div>
+<p>Iymon masalasidagi hukmlar juda nozikdir. Biror shaxsga nisbatan iymon, kufr yoki shirk hukmini chiqarish alohida shartlar va to‘siqlarni o‘rganishni talab qiladi. Bu masalalarni hissiyot yoki taxmin bilan emas, shar’iy dalillar va ishonchli ilm asosida o‘rganamiz.</p>
+</aside>
+<p>ALLAHdan bizni iymon bilan yashaydigan, iymon bilan vafot etadigan va Qiyomat kuni mo‘minlar qatorida tiriltiriladigan bandalaridan qilishini so‘raymiz.</p>
+</div>
+<nav class="pager col">
+<a class="pn" href="#b1">← ILM VA HIDOYATNING ASOSI</a><a class="pn" href="#b3">E’TIQOD NIMA? →</a>
+</nav>
+</section>
+<section class="chapter" id="b3">
+<div class="col">
+<p class="eyebrow">3-BOB</p>
+<h1 class="ctitle">E’TIQOD NIMA?</h1>
+<p class="ar gold" dir="rtl" lang="ar">الِاعْتِقَادُ — AL-I’TIQOD</p>
+<figure class="pic">
+</figure>
+<p class="ar head" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+<p>Bismillah. ALLAHning izni bilan davom etamiz. Oldingi bobda iymonning ma’nosi, ruknlari va inson hayotidagi o‘rnini o‘rgandik. Endi undan keyingi muhim masalaga kiramiz. Bu bobda bir narsaga alohida e’tibor beramiz: insonning qalbida nimaga ishonch bo‘lishi, bu ishonch qanday shakllanishi va uning haq yoki botil ekanini qanday aniqlash mumkin? Chunki har qanday e’tiqod to‘g‘ri bo‘lavermaydi. Inson bir narsaga qat’iy ishongan bo‘lishi mumkin, ammo uning ishonchi haqiqatga muvofiq bo‘lmasligi ham mumkin.</p>
+<p>Shuning uchun bizning mezonimiz insonlarning fikri emas, ALLAHning Kitobi va Rasulullah ﷺning sahih Sunnatlari bo‘ladi.</p>
+<hr class="orn"/>
+<h2>3.1. E’TIQOD SO‘ZINING LUG‘AVIY MA’NOSI</h2>
+<p>«E’tiqod» so‘zi arab tilidagi «عَقَدَ» (aqada) fe’lidan olingan.</p>
+<p>Uning lug‘aviy ma’nolari quyidagilar:</p>
+<ul>
+<li>Bog‘lamoq.</li>
+<li>Mahkam qilmoq.</li>
+<li>Mustahkam bog‘lanmoq.</li>
+<li>Bir narsani qat’iylashtirmoq.</li>
+<li>Bir fikr yoki qarorni qalbda sobit qilmoq.</li>
+</ul>
+<p>Arab tilida:</p>
+<p class="ar head" dir="rtl" lang="ar">عَقَدَ الْحَبْلَ</p>
+<p>«Arqonni bog‘ladi», degan ma’noni anglatadi.</p>
+<p>Shuningdek:</p>
+<p class="ar head" dir="rtl" lang="ar">اعْتَقَدَ الشَّيْءَ</p>
+<p>Biror narsani qalbida sobit deb bilish, unga qat’iy ishonish va uni e’tiqod qilish ma’nolarida ishlatiladi. Demak, e’tiqod so‘zining lug‘aviy asosida bir narsani mahkam bog‘lash va mustahkam qilish tushunchasi mavjud.</p>
+<aside class="callout">
+<div class="ct">MUHIM ILMIY ESLATMA</div>
+<p>«E’tiqod» atamasi Qur’anda bugungi aqida ilmidagi maxsus istiloh sifatida kelmagan. U arab tilidagi «عقد» ildizidan shakllangan ilmiy atamadir. Uning mazmuni esa Qur’an va Sunnatda bayon qilingan iymon, tasdiq va qalbdagi ishonch masalalariga asoslanadi.</p>
+</aside>
+<hr class="orn"/>
+<h2>3.2. E’TIQODNING ISTILOHIY MA’NOSI</h2>
+<aside class="callout">
+<div class="ct">TA’RIF</div>
+<p>Islomiy ilm istilohida e’tiqod — inson qalbida sobit bo‘lgan, u shubhasiz haqiqat deb biladigan va unga ishonch hosil qilgan qarash hamda hukmlardir.</p>
+</aside>
+<p>Diniy e’tiqod esa ALLAH, Uning ismlari va sifatlari, malaikalar, Kitoblar, Rasullar, Oxirat kuni, taqdir hamda dinning boshqa g‘aybiy va shar’iy haqiqatlariga nisbatan qalbda sobit bo‘lgan ishonchni anglatadi.</p>
+<p>Bunda ikkita muhim jihat mavjud:</p>
+<p class="label">Birinchisi — ishonchning qalbda sobit bo‘lishi.</p>
+<p>Inson biror masalani shunchaki eshitishi yoki vaqtinchalik fikr sifatida qabul qilishi bilan uni e’tiqod qilib olgan bo‘lmaydi. E’tiqod — qalbda qaror topgan va inson ishonch bilan tasdiqlaydigan tushunchadir.</p>
+<p class="label">Ikkinchisi — e’tiqodning haqiqatga muvofiq bo‘lishi.</p>
+<p>Har qanday qat’iy ishonch to‘g‘ri e’tiqod hisoblanmaydi. Masalan, bir inson biror narsaga juda qattiq ishonsa ham, uning ishonchi Qur’on va Sunnatga zid bo‘lishi mumkin.</p>
+<p>Shuning uchun e’tiqodning to‘g‘ri yoki noto‘g‘riligini aniqlashda ishonchning kuchi emas, balki uning dalili va haqiqatga muvofiqligi mezon bo‘ladi.</p>
+<hr class="orn"/>
+<h2>3.3. E’TIQODNING QUR’ONDAGI ASOSLARI</h2>
+<p>ALLAH ta’ala Qur’oni Karimda mo‘minlarning e’tiqodi haqida shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَ ۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّن رُّسُلِهِۦ ۚ وَقَالُوا۟ سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ</p>
+<p class="tr">Ma’nosi:</p>
+<p class="tr lead">Payg‘ambar Robbisidan o‘ziga nozil qilingan narsaga iymon keltirdi va mo‘minlar ham. Barchalari ALLAHga, Uning malaikalariga, kitoblariga va payg‘ambarlariga iymon keltirdilar. «Payg‘ambarlaridan hech birini ajratmaymiz», dedilar va: «Eshitdik va itoat qildik. Robbimiz, Sening mag‘firatingni so‘raymiz va qaytish faqat Senga», dedilar.</p>
+<p class="src">(Baqara surasi, 285-oyat.)</p>
+<p class="label">Oyatning sharhi:</p>
+<p>Ushbu oyatda mo‘minlarning e’tiqod asoslari bayon qilingan.</p>
+<p>Oyatda quyidagi muhim masalalarni ko‘ramiz:</p>
+<ol>
+<li>Rasulullah ﷺ ALLAH tomonidan nozil qilingan vahiyga iymon keltirganlar.</li>
+<li>Mo‘minlar ham ALLAHga iymon keltiradilar.</li>
+<li>Malaikalarga iymon keltiradilar.</li>
+<li>ALLAH nozil qilgan Kitoblarga iymon keltiradilar.</li>
+<li>ALLAH yuborgan Payg’ambarlarga iymon keltiradilar.</li>
+<li>Payg’ambarlarning birortasini inkor qilmaydilar.</li>
+<li>Eshitdik va itoat qildik, deb bo‘ysunishlarini bildiradilar.</li>
+</ol>
+<p>Bu oyatdan muhim bir haqiqatni anglaymiz: haqiqiy diniy e’tiqod faqat da’vo emas. U ALLAH va Uning Rasulining xabarlarini tasdiqlash hamda ularga bo‘ysunishni o‘z ichiga oladi.</p>
+<hr class="orn"/>
+<h2>3.4. TO‘G‘RI E’TIQODDA SHUBHASIZ ISHONCH BO‘LISHI</h2>
+<p>ALLAH ta’ala mo‘minlarning sifatlarini bayon qilib, shunday deydi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ آمَنُوا بِاللَّهِ وَرَسُولِهِ ثُمَّ لَمْ يَرْتَابُوا وَجَاهَدُوا بِأَمْوَالِهِمْ وَأَنْفُسِهِمْ فِي سَبِيلِ اللَّهِ ۚ أُولَٰئِكَ هُمُ الصَّادِقُونَ﴾</p>
+<p class="tr">Ma’nosi: «</p>
+<p class="tr lead">Mo‘minlar faqat ALLAHga va Uning Rasuliga iymon keltirgan, so‘ngra shubhalanmagan va mol-mulklari hamda jonlari bilan ALLAHning yo‘lida jihod qilgan kishilardir. Ana o‘shalar rostgo‘ylardir».</p>
+<p class="src">(Hujurot surasi, 15-oyat.)</p>
+<p class="label">Oyatning sharhi:</p>
+<p>Bu oyatda haqiqiy iymonning muhim belgilaridan biri — shubhasiz tasdiq bayon qilinmoqda. Mo‘min kishi ALLAH va Rasulullah ﷺ olib kelgan haq xabarlarga ishonadi. Biroq bu yerda bir masalani to‘g‘ri tushunish kerak: Dinning asillari emas balki kichik diyndan chiqarmaydigan tafsilotlari haqida inson biror ilmiy masalani hali bilmasligi, uning tafsilotlarini so‘rashi yoki tushunishga intilishi iymonsizlik degani emas.</p>
+<p>Shuning uchun kishi bilmagan narsasini so‘rashi, dalillarni o‘rganishi va tushunishga harakat qilishi lozim.</p>
+<hr class="orn"/>
+<h2>3.5. E’TIQOD VA QALBNING O‘ZARO BOG‘LIQLIGI</h2>
+<p>E’tiqodning asosiy o‘rni inson qalbidir. Rasulullah ﷺ qalbning inson hayotidagi o‘rnini quyidagi hadisda bayon qilganlar.</p>
+<p class="ar big" dir="rtl" lang="ar">عَنْ النُّعْمَانِ بْنِ بَشِيرٍ رَضِيَ اللَّهُ عَنْهُمَا قَالَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:</p>
+<p class="ar big" dir="rtl" lang="ar">«أَلَا وَإِنَّ فِي الْجَسَدِ مُضْغَةً، إِذَا صَلَحَتْ صَلَحَ الْجَسَدُ كُلُّهُ، وَإِذَا فَسَدَتْ فَسَدَ الْجَسَدُ كُلُّهُ، أَلَا وَهِيَ الْقَلْبُ».</p>
+<p class="tr">Ma’nosi:</p>
+<p class="tr lead">Nu’mon ibn Bashir rodiallahu anhumo rivoyat qiladilar: Rasulullah ﷺ dedilar: «Ogoh bo‘linglar! Albatta, jasadda bir parcha go‘sht bor. Agar u yaxshi bo‘lsa, butun jasad yaxshi bo‘ladi. Agar u buzilsa, butun jasad buziladi. Ogoh bo‘linglar! U qalbdir».</p>
+<p class="src">(Imom Buxoriy, 52-hadis; Imom Muslim, 1599-hadis.)</p>
+<p class="label">Hadisning sharhi:</p>
+<p>Ushbu hadis qalbning inson hayotidagi naqadar muhim o‘rnini ko‘rsatadi. Qalb insonning niyatlari, muhabbati, qo‘rquvi, umidi va e’tiqodi bilan bog‘liqdir. Agar qalbda ALLAHga bo‘lgan to‘g‘ri e’tiqod, ixlos va taqvo bo‘lsa, bu insonning tashqi amallariga ham ta’sir qiladi. Agar qalb buzilsa, uning ta’siri insonning so‘zlari va amallarida namoyon bo‘lishi mumkin.</p>
+<p>Shuning uchun musulmon kishi faqat tashqi ko‘rinishini emas, balki qalbini ham isloh qilishga intilishi kerak.</p>
+<hr class="orn"/>
+<h2>3.6. E’TIQOD VA IYMON O‘RTASIDAGI FARQ</h2>
+<p>Bu ikki tushuncha bir-biriga yaqin bo‘lsa-da, ularni mutlaqo bir xil deb hisoblash to‘g‘ri emas.</p>
+<aside class="callout">
+<div class="ct">IYMON</div>
+<p>Islomda keng va maxsus shar’iy mazmunga ega tushuncha. U qalbning tasdig‘i, tilning iqrorligi va tana a’zolarining amallarini o‘z ichiga oladi.</p>
+</aside>
+<aside class="callout">
+<div class="ct">E’TIQOD</div>
+<p>Inson qalbida sobit bo‘lgan ishonch va qarashlarni ifodalovchi tushuncha. Diniy e’tiqod esa dinning asoslariga nisbatan qalbda sobit bo‘lgan ishonchni anglatadi.</p>
+</aside>
+<p>Ularning o‘zaro munosabatini quyidagicha tushunish mumkin:</p>
+<ul>
+<li>E’tiqod iymonning qalbga tegishli asosiy jihatlarini ifodalashda ishlatiladi.</li>
+<li>Iymon esa e’tiqod bilan birga til va tana a’zolarining amallarini ham qamrab oladi.</li>
+<li>To‘g‘ri diniy e’tiqod Qur’an va sahih Sunnatga muvofiq bo‘lishi kerak.</li>
+</ul>
+<p>Shu sababli ushbu kitobda iymon va e’tiqod atamalarini o‘z o‘rnida ishlatamiz.</p>
+<hr class="orn"/>
+<h2>3.7. TO‘G‘RI E’TIQOD VA BOTIL E’TIQOD</h2>
+<p>Insonlarning e’tiqodlari bir xil emas. Ba’zi e’tiqodlar vahiyga, haq dalillarga va ALLAH yuborgan hidoyatga asoslanadi. Boshqa e’tiqodlar esa taxmin, noto‘g‘ri tushuncha, asossiz rivoyatlar yoki insonlarning o‘z fikrlariga asoslangan bo’ladi!.</p>
+<p>Shuning uchun har qanday e’tiqodni tekshirishda quyidagi mezonlarga murojaat qilish kerak:</p>
+<p class="label">1. Qur’anga muvofiqligi.</p>
+<p>E’tiqod masalasi ALLAHning Kitobiga zid bo‘lmasligi kerak.</p>
+<p class="label">2. Sahih Sunnatga muvofiqligi.</p>
+<p>Rasulullah ﷺning ishonchli rivoyatlar bilan sobit bo‘lgan bayonlari e’tiqod masalalarida asosiy dalillardan biridir.</p>
+<p class="label">3. Dalilning to‘g‘ri tushunilishi.</p>
+<p>Oyat yoki hadisni o‘z ma’nosidan ajratib olish, uning kontekstini e’tiborsiz qoldirish yoki dalil bo‘lmagan narsani dalil sifatida ko‘rsatish mumkin emas.</p>
+<p class="label">4. Ilmga asoslanishi.</p>
+<p>Din haqida bilmasdan gapirish, taxminlarni ALLAHning diniga nisbat berish katta mas’uliyatdir.</p>
+<p>ALLAH ta’ala aytadi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ ۚ إِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ أُولَٰئِكَ كَانَ عَنْهُ مَسْئُولًا﴾</p>
+<p class="tr">Ma’nosi:</p>
+<p class="tr lead">«O‘zing bilmagan narsaga ergashma! Albatta, quloq, ko‘z va qalb — bularning barchasi haqida so‘ralur».</p>
+<p class="src">(Isro surasi, 36-oyat.)</p>
+<p>Bu oyat musulmon kishiga ilm bilan gapirish, tekshirilmagan xabarlarga ergashmaslik va o‘z e’tiqodini dalil asosida qurish zarurligini o‘rgatadi.</p>
+<hr class="orn"/>
+<h2>3.8. E’TIQODNING INSON HAYOTIGA TA’SIRI</h2>
+<p>To‘g‘ri e’tiqod insonning faqat diniy bilimlarini emas, balki butun hayot tarzini o‘zgartiradi.</p>
+<p class="label">Birinchidan: ibodatga ta’siri.</p>
+<p>Inson ALLAHga to‘g‘ri e’tiqod qilsa, ibodatni kim uchun va nima maqsadda bajarayotganini anglaydi.</p>
+<p class="label">Ikkinchidan: axloqqa ta’siri.</p>
+<p>Inson ALLAH uni ko‘rib turganini bilsa, yolg‘izlikda ham gunohlardan saqlanishga intiladi.</p>
+<p class="label">Uchinchidan: tavakkulga ta’siri.</p>
+<p>Inson sabablarni bajaradi, lekin qalbini sabablarning o‘ziga bog‘lab qo‘ymaydi. Natijani ALLAHdan kutadi.</p>
+<p class="label">To‘rtinchidan: sabrga ta’siri.</p>
+<p>Musibat kelganda ALLAHning hikmatiga va taqdiriga iymon keltirib, sabr qilishga intiladi.</p>
+<p class="label">Beshinchidan: oxiratga tayyorgarlikka ta’siri.</p>
+<p>Inson bu dunyo hayoti vaqtinchalik ekanini, bir kun ALLAH huzuriga qaytishini va qilgan amallari uchun javob berishini anglaydi.</p>
+<p>ALLAH ta’ala aytadi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ حَقَّ تُقَاتِهِ وَلَا تَمُوتُنَّ إِلَّا وَأَنْتُمْ مُسْلِمُونَ﴾</p>
+<p class="tr">Ma’nosi:</p>
+<p class="tr lead">«Ey iymon keltirganlar! ALLAHdan Unga munosib ravishda qo‘rqinglar va faqat musulmon holingizda vafot etinglar».</p>
+<p class="src">(Ali Imron surasi, 102-oyat.)</p>
+<p>Bu oyat insonning butun hayoti ALLAHga itoat va taqvo asosida bo‘lishi zarurligini eslatadi va faqatgina musulmon bo’lgan holdagina oxiratda najot topishni bildiradi.</p>
+<hr class="orn"/>
+<h2>3.9. BOBNING XULOSASI</h2>
+<p>Ushbu bobda quyidagi haqiqatlarni o‘rgandik:</p>
+<ol>
+<li>E’tiqod so‘zi arab tilidagi «عقد» ildizidan olingan.</li>
+<li>E’tiqod qalbda sobit bo‘lgan ishonch va qarashlarni anglatadi.</li>
+<li>Har qanday qat’iy ishonch ham to‘g‘ri e’tiqod bo‘lavermaydi.</li>
+<li>To‘g‘ri diniy e’tiqod Qur’an va sahih Sunnatga muvofiq bo‘lishi lozim.</li>
+<li>Iymon va e’tiqod o‘zaro bog‘liq, ammo ularning istilohiy qamrovi bir xil emas.</li>
+<li>Qalb insonning e’tiqodi, niyati va amallarida muhim o‘rin tutadi.</li>
+<li>Musulmon kishi bilmagan narsasi haqida gapirmasligi va dinni dalillar asosida o‘rganishi kerak.</li>
+</ol>
+<aside class="callout">
+<div class="ct">MUHIM ESLATMA</div>
+<p>E’tiqod masalalarini o‘rganishda shaxsiy fikr, gumon va taxminlarni vahiy darajasiga ko‘tarmaslik kerak. Shuningdek, biror insonning qalbidagi holat haqida dalilsiz hukm chiqarishdan saqlanish lozim. Zohiriy hukmlar bilan ALLAH huzuridagi haqiqiy holat o‘rtasidagi farqni ham unutmaslik kerak. Albatda biz insonlar zohiriga qarab ALLAHning hukunlarini tadbiq qilib yashaymiz, botini esa ALLAHga ayon !</p>
+</aside>
+<hr class="orn"/>
+<h2>3.10. DUA</h2>
+<p class="ar" dir="rtl" lang="ar">اللَّهُمَّ يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قُلُوبَنَا عَلَى دِينِكَ.</p>
+<p class="tr">Ma’nosi: «</p>
+<p class="tr lead">Ey qalblarni o‘zgartiruvchi ALLAH! Qalblarimizni Diningda sobit qilgin».</p>
+<p>Bu Rasulullah ﷺ ko‘p aytgan duolardan biridir.</p>
+<p class="src">(Imom Termiziy, 2140-hadis; hadis hasan.)</p>
+<p>ALLAHdan qalblarimizni haq e’tiqodda sobit qilishini, bizga foydali ilm ato etishini va bilganlarimizga amal qilishni nasib etishini so‘raymiz.</p>
+</div>
+<nav class="pager col">
+<a class="pn" href="#b2">← IYMON NIMA?</a><a class="pn" href="#b4">AQIDA NIMA? →</a>
+</nav>
+</section>
+<section class="chapter" id="b4">
+<div class="col">
+<p class="eyebrow">4-BOB</p>
+<h1 class="ctitle">AQIDA NIMA?</h1>
+<p class="ar gold" dir="rtl" lang="ar">الْعَقِيدَةُ — AL-AQIDA</p>
+<p class="ar head" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+<p>Bismillah! ALLAHning izni bilan 4-bobni boshlaymiz.</p>
+<p>Bu bobda juda muhim bir farqni ham aniqlashtiramiz: aqida va e’tiqod bir-biriga yaqin tushunchalar, lekin ularni ishlatishdagi ma’no va qamrov jihatlarini tushunish kerak.</p>
+<hr class="orn"/>
+<h2>4.1. AQIDA SO‘ZINING LUG‘AVIY MA’NOSI</h2>
+<p>«Aqida» so‘zi arab tilidagi «عَقَدَ» (aqada) fe’lidan olingan.</p>
+<p>Ushbu so‘zning lug‘aviy ma’nolari quyidagilar:</p>
+<ul>
+<li>Tugun.</li>
+<li>Bog’lam.</li>
+<li>Mahkam bog’langan narsa.</li>
+<li>Mustahkam qaror va qat’iy ishonch.</li>
+</ul>
+<p>Arab tilida:</p>
+<p class="ar head" dir="rtl" lang="ar">عَقَدَ الْحَبْلَ</p>
+<p>«Arqonni bog‘ladi», degan ma’noni anglatadi.</p>
+<p>Shuningdek:</p>
+<p class="ar head" dir="rtl" lang="ar">عَقَدَ قَلْبَهُ عَلَى الشَّيْءِ</p>
+<p>Qalbini biror narsaga bog‘ladi, unga qat’iy qaror qildi, degan ma’noda ishlatiladi. «Aqida» so‘zi ham shu ildizdan kelib chiqqan bo‘lib, inson qalbida mustahkam o‘rnashgan, shubhasiz deb bilgan ishonch va e’tiqodlarni anglatadi.</p>
+<p>Demak, aqida so‘zining lug‘aviy asosida bir narsaning qalbda mahkam o‘rnashishi va sobit bo‘lishi tushunchasi mavjud.</p>
+<hr class="orn"/>
+<h2>4.2. AQIDANING ISTILOHIY MA’NOSI</h2>
+<aside class="callout">
+<div class="ct">TA’RIF</div>
+<p>Islomiy istilohda aqida — inson qat’iy ishongan, qalbida sobit qilgan va shubhasiz haqiqat deb bilgan diniy e’tiqodlar majmuasidir.</p>
+</aside>
+<p>Islom aqidasi esa ALLAH ta’ala O‘z Kitobida xabar bergan va Rasulullah ﷺ o‘zlarining sahih Sunnatlarida bayon qilgan e’tiqodiy haqiqatlarga ishonishdir.</p>
+<p>Bunga quyidagilar kiradi:</p>
+<ol>
+<li>ALLAHga iymon keltirish.</li>
+<li>Malaikalarga iymon keltirish.</li>
+<li>ALLAH nozil qilgan Kitoblarga iymon keltirish.</li>
+<li>ALLAH yuborgan Payg’ambarlarga iymon keltirish.</li>
+<li>Oxirat kuniga iymon keltirish.</li>
+<li>Taqdirning yaxshisi va yomoniga iymon keltirish.</li>
+</ol>
+<p>Bu oltita asos Jibril hadisida Rasulullah ﷺ tomonidan ochiq bayon qilingan. Aqida insonning shunchaki shaxsiy qarashlari yoki falsafiy fikrlari emas. Balki u ALLAH va Rasulullah ﷺ xabar bergan haqiqatlarga asoslangan bo‘lishi kerak.</p>
+<p>Shuning uchun aqida masalalarida inson o‘zining istagi, taxmini yoki shaxsiy fikrini dinning o‘rniga qo‘ya olmaydi.</p>
+<hr class="orn"/>
+<h2>4.3. AQIDANING QUR’ANI KARIMDAGI ASOSLARI</h2>
+<p>Islom aqidasining eng asosiy manbasi — Qur’ani Karimdir.</p>
+<p>ALLAH ta’ala insoniyatga O‘zini tanitish, Unga ibodat qilish va barcha Rasulning da’vatidagi umumiy asosni bayon qilib shunday deydi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَلَقَدْ بَعَثْنَا فِي كُلِّ أُمَّةٍ رَسُولًا أَنِ اعْبُدُوا اللَّهَ وَاجْتَنِبُوا الطَّاغُوتَ﴾</p>
+<p class="tr">Ma’nosi: «Darhaqiqat, Biz har bir ummatga: “ALLAHga ibodat qilinglar va tag‘utdan chetda bo‘linglar”, deb Rasul yuborganmiz».</p>
+<p class="src">(Nahl surasi, 36-oyat.)</p>
+<p class="label">Oyatning sharhi:</p>
+<p>Ushbu oyat barcha ummatlarga yuborilgan Rasulning asosiy da’vatini bayon qiladi.</p>
+<p>Ularning barchasi insonlarni ikki muhim asosga chaqirganlar:</p>
+<ol>
+<li>Faqat ALLAHga ibodat qilish.</li>
+<li>Tag‘utdan uzoq bo‘lish.</li>
+</ol>
+<p>Bu oyat Islom aqidasining eng buyuk asoslaridan biri bo‘lgan tavhidni ko‘rsatadi. Rasullarning da’vati bir-biriga zid bo‘lmagan. Ularning barchasi insonlarni yagona ALLAHga ibodat qilishga chaqirganlar.</p>
+<p>ALLAH ta’ala yana shunday deydi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَمَا أَرْسَلْنَا مِنْ قَبْلِكَ مِنْ رَسُولٍ إِلَّا نُوحِي إِلَيْهِ أَنَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدُونِ﴾</p>
+<p class="tr">Ma’nosi: «Sendan oldin Biz qaysi Rasulni yuborgan bo‘lsak, unga: “Mendan o‘zga haq iloh yo‘qdir. Bas, Menga ibodat qilinglar”, deb vahiy qilganmiz».</p>
+<p class="src">(Anbiyo surasi, 25-oyat.)</p>
+<p>Bu oyat barcha Rasulning da’vatidagi umumiy asosni yanada ochiqroq bayon qiladi.</p>
+<p>Demak, aqidaning markaziy masalasi — ALLAHning yagonaligini tan olish va ibodatni faqat Unga xos qilishdir.</p>
+<hr class="orn"/>
+<h2>4.4. AQIDANING ENG BUYUK ASOSI — TAVHID</h2>
+<p>Tavhid — Islom dinining eng buyuk asosidir. Lug‘aviy jihatdan «tavhid» so‘zi arab tilidagi «وَحَّدَ» (vahhada) fe’lidan olingan bo‘lib, bir qilish, yagona deb bilish va yagonaligini e’tirof etish ma’nolarini anglatadi.</p>
+<aside class="callout">
+<div class="ct">SHAR’IY MA’NOSI</div>
+<p>Tavhid — ALLAHni O‘ziga xos bo‘lgan rububiyatida, uluhiyatida hamda ismlari va sifatlarida yagona deb bilishdir.</p>
+</aside>
+<p>Tavhidni o‘rganish uchun quyidagi oyatga e’tibor beramiz.</p>
+<p>ALLAH ta’ala aytadi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ﴾</p>
+<p class="tr">Ma’nosi: «Ayting: U — ALLAH Yagonadir. ALLAH behojat Zotdir. U tug‘magan va tug‘ilmagan. Unga hech kim teng bo‘lmagan».</p>
+<p class="src">(Ixlos surasi, 1–4-oyatlar.)</p>
+<p class="label">Oyatlarning sharhi:</p>
+<p>Ushbu sura ALLAHning yagonaligini, behojatligini aytadi.</p>
+<ul>
+<li>ALLAH yagona, Uning sherigi yo‘q.</li>
+<li>Barcha maxluqot Unga muhtoj, U esa hech kimga muhtoj emas.</li>
+<li>U tug‘magan va tug‘ilmagan.</li>
+<li>Unga teng yoki o‘xshash hech kim yo‘q.</li>
+</ul>
+<p>Bu sura tavhidning ulug‘ ma’nolarini o‘z ichiga oladi.</p>
+<p>Rasulullah ﷺ ushbu suraning fazilati haqida shunday deganlar:</p>
+<p class="ar" dir="rtl" lang="ar">«وَالَّذِي نَفْسِي بِيَدِهِ، إِنَّهَا لَتَعْدِلُ ثُلُثَ الْقُرْآنِ».</p>
+<p class="tr">Ma’nosi: «Jonim Uning qo‘lida bo‘lgan Zotga qasamki, u (Ixlos surasi) Qur’onning uchdan biriga tengdir».</p>
+<p class="src">(Imom Buxoriy, 5013-hadis; Imom Muslim, 811-hadis.)</p>
+<p>Bu hadis Ixlos surasining ulug‘ fazilatini ko‘rsatadi.</p>
+<hr class="orn"/>
+<h2>4.5. AQIDA VA E’TIQOD O‘RTASIDAGI FARQ</h2>
+<p>Oldingi bobda e’tiqod tushunchasini o‘rgandik. Endi aqida bilan uning o‘rtasidagi munosabatni aniqlashtiramiz. Bu ikki so‘z bir-biriga juda yaqin bo‘lib, ayrim ilmiy matnlarda bir-birining o‘rnida ham ishlatiladi.</p>
+<p>Ammo tushuntirish maqsadida ularning qo‘llanishini quyidagicha farqlash mumkin:</p>
+<aside class="callout">
+<div class="ct">E’TIQOD</div>
+<p>Insonning qalbida sobit bo‘lgan ishonch, tasdiq va qarashlarni ifodalaydi.</p>
+</aside>
+<aside class="callout">
+<div class="ct">AQIDA</div>
+<p>Diniy e’tiqodning asosiy masalalari, mazmuni va inson ishonishi lozim bo‘lgan e’tiqodiy haqiqatlar majmuasini ifodalashda ishlatiladi.</p>
+</aside>
+<p class="label">Misol:</p>
+<p>Inson ALLAHning yagonaligiga ishonadi. Bu uning e’tiqodidir. ALLAHning yagonaligi, Uning ismlari va sifatlari, malaikalar, Kitoblar, Rasul, Oxirat va taqdirga oid masalalar esa Islom aqidasining tarkibiga kiradi.</p>
+<p>Demak, aqida va e’tiqod o‘rtasida yaqin bog‘liqlik mavjud. Ularni har doim mutlaqo boshqa-boshqa tushunchalar sifatida ko‘rsatish to‘g‘ri emas.</p>
+<hr class="orn"/>
+<h2>4.6. NIMA UCHUN AQIDA ISLOMDA BU QADAR MUHIM?</h2>
+<p>Aqida Islom dinining asosiy masalalaridan biridir. Chunki insonning kimga ibodat qilishi, nima uchun ibodat qilishi va qanday e’tiqod bilan yashashi uning aqidasiga bog‘liq.</p>
+<p>ALLAH ta’ala shunday deydi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ حُنَفَاءَ وَيُقِيمُوا الصَّلَاةَ وَيُؤْتُوا الزَّكَاةَ ۚ وَذَٰلِكَ دِينُ الْقَيِّمَةِ﴾</p>
+<p class="tr">Ma’nosi: «Holbuki, ular faqat ALLAHga dinni Unga xolis qilgan, hanif bo‘lgan hollarida ibodat qilishga, namozni qoim qilishga va zakot berishga buyurilgan edilar. Ana shu to‘g‘ri dindir».</p>
+<p class="src">(Bayyina surasi, 5-oyat.)</p>
+<p class="label">Oyatning sharhi:</p>
+<p>Bu oyatda ibodatning muhim shartlaridan biri — ixlos bayon qilinmoqda. Ixlos — amalni faqat ALLAHning roziligi uchun bajarishdir. Inson namoz o‘qishi, ro‘za tutishi yoki sadaqa berishi mumkin. Ammo bu amallarni kim uchun bajarayotgani ham muhimdir. Agar inson ibodatni odamlarning maqtovi yoki dunyoviy manfaat uchun bajarsa, bu ixlosga zid bo‘ladi.</p>
+<p>Shuning uchun aqida va tavhidni o‘rganish ibodatning maqsadini anglash uchun zarurdir.</p>
+<hr class="orn"/>
+<h2>4.7. AQIDA FAQAT BILIM EMAS, BALKI TASDIQ VA BO‘YSUNISHDIR</h2>
+<p>Aqida masalasida yana bir muhim jihat mavjud. Inson diniy haqiqatlarni bilishi bilan birga ularni tasdiqlashi va ularga bo‘ysunishi kerak.</p>
+<p>ALLAH ta’ala Iblis haqida shunday xabar beradi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿قَالَ فَاخْرُجْ مِنْهَا فَإِنَّكَ رَجِيمٌ ۝ وَإِنَّ عَلَيْكَ لَعْنَتِي إِلَىٰ يَوْمِ الدِّينِ﴾</p>
+<p class="tr">Ma’nosi: «U Zot: “Bas, undan chiq! Albatta, sen quvilgansan. Va albatta, Mening la’natim senga Qiyomat kunigacha bo‘lur”, dedi».</p>
+<p class="src">(Sod surasi, 77–78-oyatlar.)</p>
+<p>Iblisning qissasi Qur’onda turli oyatlarda batafsil bayon qilingan. ALLAH ta’ala unga Odam alayhissalomga sajda qilishni buyurganida, u kibr qilib bosh tortgan.</p>
+<p>ALLAH ta’ala aytadi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿أَبَىٰ وَاسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ﴾</p>
+<p class="tr">Ma’nosi: «U bosh tortdi, kibr qildi va kofirlardan bo‘ldi».</p>
+<p class="src">(Baqara surasi, 34-oyat.)</p>
+<p class="label">Ushbu oyatlardan olinadigan saboq:</p>
+<p>ALLAHning amriga qarshi kibr qilish oyatlarini o’qiganda yoki o’qilganda qalbda zarracha kibr qilmaslik kerak. Shuning uchun haqiqiy bandalik faqat bilish bilan cheklanmaydi. Balki ALLAHning amriga bo‘ysunish, kibrdan saqlanish va Unga taslim bo‘lish va amalda tadbiq qilish bilan maromiga yetqdi.</p>
+<p>Bu qissani keyingi boblarda tavhid, kufr va kibr masalalarini o‘rganganimizda yana batafsil ko‘rib chiqamiz.</p>
+<hr class="orn"/>
+<h2>4.8. AQIDA QAYSI MANBALARDAN OLINADI?</h2>
+<p>Islom aqidasini o‘rganishda asosiy manbalar Qur’ani Karim va Rasulullah ﷺning sahih Sunnatlaridir.</p>
+<p>ALLAH ta’ala aytadi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنْكُمْ ۖ فَإِنْ تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ إِنْ كُنْتُمْ تُؤْمِنُونَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ﴾</p>
+<p class="tr">Ma’nosi: «Ey iymon keltirganlar! ALLAHga itoat qilinglar, Rasulga itoat qilinglar va o‘zingizdan bo‘lgan ish egalari (rahbarlar)ga ham. Agar biror narsada tortishib qolsangiz, agar ALLAHga va Oxirat kuniga iymon keltirgan bo‘lsangiz, uni ALLAHga va Rasulga qaytaringlar».</p>
+<p class="src">(Niso surasi, 59-oyat.)</p>
+<p>Bu oyat din masalalaridagi ixtiloflarni ALLAH va Rasuliga qaytarish kerakligini bayon qiladi.</p>
+<p>Shuning uchun:</p>
+<ol>
+<li>Qur’an asosiy manbadir.</li>
+<li>Sahih Sunnat Qur’anning bayoni va dinning daliliy manbasidir.</li>
+<li>Sahobalarning amaliyoti ularning shu yo’lni tutgani.</li>
+<li>Ishonchli ulamolarning Qur’an va sunnatga muvofiq ilmiy izohlari o‘rganiladi.</li>
+</ol>
+<aside class="callout">
+<div class="ct">MUHIM</div>
+<p>Ulamolarning so‘zlari Qur’on va Sunnat bilan bir darajadagi mustaqil vahiy emas. Ularning so‘zlari dalillarni tushunish va sharhlash uchun o‘rganiladi. Agar zid gapirgan bo’lsa u gaplar o’z o’zidan bekor bo’ladi.</p>
+</aside>
+<hr class="orn"/>
+<h2>4.9. AQIDANI O‘RGANISHDA QANDAY XATOLARDAN SAQLANISH KERAK?</h2>
+<p>Aqida ilmida xatolardan saqlanish juda muhim.</p>
+<p>Quyidagi xatolarga yo‘l qo‘ymaslik kerak:</p>
+<p class="label">1. Dalilsiz e’tiqod qilish.</p>
+<p>Biror gapni eshitish bilan uni Islom aqidasining bir qismi deb qabul qilish mumkin emas. Uning dalili tekshirilishi kerak.</p>
+<p class="label">2. Zaif yoki to‘qima hadislarni dalil qilish.</p>
+<p>Hadisning manbasi va darajasini aniqlash lozim. Sahih, hasan, zaif va to‘qima rivoyatlar bir xil darajada emas.</p>
+<p class="label">3. Oyatlarni kontekstdan uzib olish.</p>
+<p>Oyatning oldingi va keyingi oyatlari, nozil bo‘lish sababi va tafsirini hisobga olish zarur.</p>
+<p class="label">4. Shaxsiy fikrni dinning o‘rniga qo‘yish.</p>
+<p>Insonning fikri xato qilishi mumkin. Shuning uchun dinning hukmi shaxsiy istak bilan belgilanmaydi.</p>
+<p class="label">5. Ilmsiz ravishda insonlarni hukm qilish.</p>
+<p>Biror shaxsni kofir, mushrik yoki munofiq deb atash juda jiddiy masaladir. Bunday hukmlar shar’iy dalillar, shartlar va to‘siqlarni bilishni talab qiladi.</p>
+<p>Musulmon kishi avvalo o‘zining ilmini, amalini va qalbini isloh qilishga intilishi kerak.</p>
+<hr class="orn"/>
+<h2>4.10. BOBNING XULOSASI</h2>
+<p>Ushbu bobda aqida haqida quyidagi asosiy haqiqatlarni o‘rgandik:</p>
+<ol>
+<li>Aqida so‘zi arab tilidagi «عقد» ildizidan olingan.</li>
+<li>Lug‘aviy jihatdan mahkam bog‘lash va sobit qilish ma’nolarini anglatadi.</li>
+<li>Istilohiy jihatdan inson qalbida qat’iy sobit bo‘lgan diniy e’tiqodlarni ifodalaydi.</li>
+<li>Islom aqidasining asosiy manbalari Qur’an va sahih Sunnatdir.</li>
+<li>Tavhid Islom aqidasining eng buyuk asosidir.</li>
+<li>Barcha Rasullar insonlarni faqat ALLAHga ibodat qilishga chaqirganlar.</li>
+<li>Aqida bilim, tasdiq va bo‘ysunish bilan bog‘liqdir.</li>
+<li>Diniy masalalarda dalil va uning to‘g‘ri tushunilishi muhimdir.</li>
+<li>Aqida masalalarida taxmin, asossiz rivoyat va shaxsiy qarashlarni din o‘rniga qo‘yish mumkin emas.</li>
+</ol>
+<hr class="orn"/>
+<h2>4.11. DUA</h2>
+<p class="ar" dir="rtl" lang="ar">يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قُلُوبَنَا عَلَى دِينِكَ.</p>
+<p class="tr">Ma’nosi: «Ey qalblarni o‘zgartiruvchi Zot! Qalblarimizni Diningda sobit qilgin».</p>
+<p class="src">(Imom Termiziy, 2140-hadis.)</p>
+<p>ALLAHdan bizga haqni haq qilib ko‘rsatishini, unga ergashishni nasib etishini, botilni botil qilib ko‘rsatishini va undan uzoq bo‘lishimizni so‘raymiz.</p>
+</div>
+<nav class="pager col">
+<a class="pn" href="#b3">← E’TIQOD NIMA?</a><a class="pn" href="#b5">AQIDANING MANBALARI →</a>
+</nav>
+</section>
+<section class="chapter" id="b5">
+<div class="col">
+<p class="eyebrow">5-BOB</p>
+<h1 class="ctitle">AQIDANING MANBALARI</h1>
+<p class="ar gold" dir="rtl" lang="ar">مَصَادِرُ الْعَقِيدَةِ — MASODIRUL AQIDA</p>
+<p class="ar head" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+<p>Bismillah. ALLAHning izni bilan 5-bobni boshlaymiz. Bu bob kitobimizning eng muhim ilmiy qismlaridan biri bo‘ladi. Chunki inson avvalo nimaga ishonishi kerakligini bilishi bilan birga, o‘sha e’tiqodni qaysi manbadan olishi kerakligini ham bilishi zarur. Biror kishi: «Men shu narsaga ishonaman», desa, undan tabiiy ravishda so‘raladi: Bunga qanday daliling bor? Bu ma’lumotni qayerdan olding? Aynan shu savollarga javob berish uchun ushbu bobni batafsil o‘rganamiz.</p>
+<p>Haqiqiy aqida insonlarning taxminlari bilan emas, ALLAH ta’ala nozil qilgan vahiy va Rasulullahning sahih Sunnatlari bilan belgilanadi.</p>
+<hr class="orn"/>
+<h2>5.1. AQIDANING MANBASI NIMA?</h2>
+<p>Avvalo, «manba» tushunchasini anglab olishimiz kerak.</p>
+<aside class="callout">
+<div class="ct">MANBA</div>
+<p>Biror bilim, ma’lumot, hukm yoki haqiqat olinadigan asos va dalil hisoblanadi.</p>
+</aside>
+<p>Aqidaning manbalari deganda esa musulmon kishi o‘z e’tiqodini qaysi asoslardan olishi, nimaga ishonishi va o‘z ishonchini qaysi dalillar bilan mustahkamlashi kerakligi tushuniladi. Islom aqidasi insonlarning shaxsiy qarashlari, falsafiy taxminlari, tushlari yoki urf-odatlariga asoslanmaydi. Balki uning asosiy manbalari ALLAH ta’ala nozil qilgan Qur’oni Karim va Rasulullah ﷺning sahih Sunnatlaridir. Bu ikki manba musulmonning e’tiqodiy masalalarda murojaat qiladigan eng asosiy dalillaridir.</p>
+<p>ALLAH ta’ala Qur’ani Karimda shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنْكُمْ ۖ فَإِنْ تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ إِنْ كُنْتُمْ تُؤْمِنُونَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ ۚ ذَٰلِكَ خَيْرٌ وَأَحْسَنُ تَأْوِيلًا﴾</p>
+<p class="tr">Ma’nosi: «</p>
+<p class="tr lead">Ey iymon keltirganlar! ALLAHga itoat qilinglar, Rasulga itoat qilinglar va o‘zingizdan bo‘lgan ish egalari (rahbarlar)ga ham. Agar biror narsada tortishib qolsangiz, uni ALLAHga va Rasulga qaytaringlar, agar ALLAHga va Oxirat kuniga iymon keltirgan bo‘lsangiz. Ana shu yaxshiroq va oqibati jihatidan go‘zalroqdir».</p>
+<p class="src">(Nisa surasi, 59-oyat.)</p>
+<p class="label">Oyatning sharhi:</p>
+<p>Ushbu oyat musulmonlarning diniy masalalarda qanday yo‘l tutishlari kerakligini ochiq bayon qiladi.</p>
+<p>Oyatda uchta muhim buyruq mavjud:</p>
+<ol>
+<li>ALLAHga itoat qilish.</li>
+<li>Rasulga itoat qilish.</li>
+<li>Musulman Ish egalari va rahbarlarga shar’iy doirada itoat qilish.</li>
+</ol>
+<p>Shuningdek, musulmonlar biror masalada ixtilofga tushib qolsalar, masalani ALLAH va Rasuliga qaytarishlari buyurilgan.</p>
+<p class="label">Bu nimani anglatadi?</p>
+<p>Bu shuni anglatadiki, dinning haqiqatini aniqlashda insonlarning fikri, ko‘pchilikning qarashi yoki shaxsiy xohishi hal qiluvchi mezon bo‘la olmaydi.</p>
+<aside class="callout">
+<div class="ct">HAQIQIY MEZON</div>
+<p>ALLAHning Kitobi va Rasulullah ﷺning Sunnatlaridir.</p>
+</aside>
+<hr class="orn"/>
+<h2>5.2. BIRINCHI MANBA — QUR’ANI KARIM</h2>
+<p class="ar" dir="rtl" lang="ar">الْقُرْآنُ الْكَرِيمُ — كَلَامُ اللَّهِ</p>
+<p>Qur’ani Karim Islom dinining birlamchi va eng asosiy manbasidir. U ALLAH ta’ala tomonidan Rasulullah ﷺga Jibril alayhissalam orqali nozil qilingan, insoniyat uchun hidoyat, rahmat va haq bilan botilni ajratuvchi Kitobdir. Qur’an insonlarning fikri yoki biror olimning shaxsiy qarashlari emas. U ALLAH ta’alaning kalomidir.</p>
+<p>ALLAH ta’ala Qur’oni Karimda shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِلْمُتَّقِينَ﴾</p>
+<p class="tr">Ma’nosi: «Bu Kitob — unda hech qanday shubha yo‘q. U taqvodorlar uchun hidoyatdir».</p>
+<p class="src">(Baqara surasi, 2-oyat.)</p>
+<p class="label">Oyatning sharhi:</p>
+<p>Ushbu oyat Qur’oni Karimning ulug‘ maqomini bayon qiladi. Qur’on — insonlarni haq yo‘lga boshlovchi ilohiy hidoyatdir. Unda insonning kimga ibodat qilishi, nimaga ishonishi, qanday yashashi, qanday amallarni bajarishi va qanday narsalardan saqlanishi kerakligi bayon qilingan. Ayniqsa, aqida masalalarida Qur’an asosiy mezon hisoblanadi.</p>
+<p>Qur’anda quyidagi e’tiqodiy masalalar batafsil bayon qilingan:</p>
+<ol>
+<li>ALLAHning yagonaligi.</li>
+<li>ALLAHning ismlari va sifatlari.</li>
+<li>Malaikalarning mavjudligi va vazifalari.</li>
+<li>ALLAH nozil qilgan Kitoblar.</li>
+<li>Rasul va nabiylar.</li>
+<li>Qiyomat kuni.</li>
+<li>Jannat va Jahannam.</li>
+<li>Taqdir.</li>
+<li>Tavhid va shirk.</li>
+<li>Iymon va kufr.</li>
+<li>G‘aybga tegishli xabarlar.</li>
+</ol>
+<p>Demak, musulmon kishi o‘z aqidasini Qur’anga muvofiq shakllantirishi lozim.</p>
+<h3>5.2.1. Qur’onning ALLAH ta’ala tomonidan nozil qilinganligi</h3>
+<p>ALLAH ta’ala Qur’oni Karimning O‘z tomonidan nozil qilinganini ochiq bayon qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿تَنْزِيلُ الْكِتَابِ لَا رَيْبَ فِيهِ مِنْ رَبِّ الْعَالَمِينَ﴾</p>
+<p class="tr">Ma’nosi: «Bu Kitobning nozil qilinishi — unda hech qanday shubha yo‘q — olamlarning Robbi tomonidan bo‘lgan».</p>
+<p class="src">(Sajda surasi, 2-oyat.)</p>
+<p>Bu oyat Qur’onning inson tomonidan yozilmaganini, balki olamlarning Robbi ALLAH ta’ala tomonidan nozil qilinganini ko‘rsatadi.</p>
+<p>Shuning uchun Qur’onda xabar berilgan g‘aybiy haqiqatlarga musulmon kishi iymon keltiradi.</p>
+<h3>5.2.2. Qur’onda barcha narsaning batafsil bayoni</h3>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَنَزَّلْنَا عَلَيْكَ الْكِتَابَ تِبْيَانًا لِكُلِّ شَيْءٍ وَهُدًى وَرَحْمَةً وَبُشْرَىٰ لِلْمُسْلِمِينَ﴾</p>
+<p class="tr">Ma’nosi: «Biz senga Kitobni barcha narsani bayon qiluvchi, hidoyat, rahmat va musulmonlar uchun xushxabar qilib nozil qildik».</p>
+<p class="src">(Nahl surasi, 89-oyat.)</p>
+<p>Bu oyat Qur’anning din uchun zarur bo‘lgan hidoyat va bayonlarni o‘z ichiga olishini ko‘rsatadi. Biroq bir muhim ilmiy masalaga e’tibor berish kerak: Qur’an barcha zamonaviy fanlar, texnologiyalar va dunyoviy tafsilotlarni birma-bir sanab bergan kitob emas. U din va hidoyat uchun zarur asoslarni bayon qiladi. Ayrim hukmlarning tafsilotlarini esa Rasulullah ﷺning Sunnatlari tushuntirib beradi.</p>
+<p>Shuning uchun Qur’an va Sunnatni bir-biridan ajratib o‘rganish mumkin emas.</p>
+<hr class="orn"/>
+<h2>5.3. IKKINCHI MANBA — RASULULLAH ﷺNING SAHIH SUNNATLARI</h2>
+<p class="ar" dir="rtl" lang="ar">السُّنَّةُ النَّبَوِيَّةُ</p>
+<aside class="callout">
+<div class="ct">SUNNAT</div>
+<p>Rasulullah ﷺning so‘zlari, amallari va taqrirlaridir.</p>
+</aside>
+<p>Taqrir deganda Rasulullah ﷺ huzurlarida biror ish bajarilib, u zotning buni inkor qilmasliklari va ma’qullashlari tushuniladi. Sunnat Islom dinining Qur’andan keyingi asosiy daliliy manbasidir.</p>
+<p class="label">Nima uchun Sunnatga murojaat qilishimiz kerak?</p>
+<p>Chunki ALLAH ta’ala Qur’anni nozil qilish bilan birga, Rasulullah ﷺga uni insonlarga bayon qilish vazifasini ham bergan.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَأَنْزَلْنَا إِلَيْكَ الذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ وَلَعَلَّهُمْ يَتَفَكَّرُونَ﴾</p>
+<p class="tr">Ma’nosi: «Biz senga Zikrni nozil qildik, toki insonlarga ularga nozil qilingan narsani bayon qilib berishing uchun. Shoyadki, ular tafakkur qilsalar».</p>
+<p class="src">(Nahl surasi, 44-oyat.)</p>
+<p class="label">Oyatning sharhi:</p>
+<p>Bu oyatda Rasulullah ﷺning vazifalaridan biri — ALLAH ta’ala nozil qilgan vahiylarni insonlarga bayon qilish ekani ko‘rsatilgan. Demak, Qur’onning ma’nolarini to‘g‘ri tushunishda Rasulullah ﷺning bayonlari muhim o‘rin tutadi. Masalan, Qur’anda namozni ado qilish buyurilgan. Rasulullah ﷺ esa namozning qanday o‘qilishini o‘zlarining so‘zlari va amallari bilan tushuntirib berganlar.</p>
+<p>Xuddi shuningdek, aqida masalalarida ham Qur’anda umumiy yoki qisqacha kelgan ko‘plab masalalar Sunnatda batafsil bayon qilingan.</p>
+<h3>5.3.1. Rasulga itoat qilish — ALLAHga itoat qilishdir</h3>
+<p>ALLAH ta’ala shunday deydi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿مَنْ يُطِعِ الرَّسُولَ فَقَدْ أَطَاعَ اللَّهَ ۖ وَمَنْ تَوَلَّىٰ فَمَا أَرْسَلْنَاكَ عَلَيْهِمْ حَفِيظًا﴾</p>
+<p class="tr">Ma’nosi: «Kim Rasulga itoat qilsa, batahqiq, ALLAHga itoat qilibdi. Kim yuz o‘girsa, Biz seni ularga qo‘riqchi qilib yubormadik».</p>
+<p class="src">(Nisa surasi, 80-oyat.)</p>
+<p>Bu oyat Rasulullah ﷺga itoat qilishning naqadar muhimligini ko‘rsatadi.</p>
+<p>Musulmon kishi Rasulullah ﷺning sahih Sunnatlarini oddiy tarixiy ma’lumot sifatida emas, balki dinning daliliy manbasi sifatida qabul qilishi kerak.</p>
+<h3>5.3.2. Rasulullah ﷺning buyruqlariga ergashish</h3>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا ۚ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ﴾</p>
+<p class="tr">Ma’nosi: «Rasul sizlarga nimani bersa, uni olinglar va sizlarni nimadan qaytarsa, undan qaytinglar. ALLAHdan qo‘rqinglar. Albatta, ALLAH azobi qattiq Zotdir».</p>
+<p class="src">(Hashr surasi, 7-oyat.)</p>
+<p>Ushbu oyatning bevosita konteksti fay’ moliga taalluqli bo‘lsa-da, undagi Rasulullah ﷺning buyruqlarini olish va qaytargan narsalaridan tiyilish haqidagi ko‘rsatma keng shar’iy asosga ham dalolat qiladi.</p>
+<p>Demak, Rasulullah ﷺning sahih Sunnatlarini qabul qilish va ularga ergashish musulmonning vazifasidir.</p>
+<hr class="orn"/>
+<h2>5.4. JIBRIL HADISI — AQIDANING ASOSIY MASALALARI</h2>
+<p>Aqidaning asosiy manbalari va ruknlarini o‘rganishda eng muhim hadislardan biri — Jibril hadisidir.</p>
+<p>Umar ibn Xattob rodiallahu anhu rivoyat qiladilar:</p>
+<p class="ar big" dir="rtl" lang="ar">بَيْنَمَا نَحْنُ عِنْدَ رَسُولِ اللَّهِ ﷺ ذَاتَ يَوْمٍ، إِذْ طَلَعَ عَلَيْنَا رَجُلٌ شَدِيدُ بَيَاضِ الثِّيَابِ، شَدِيدُ سَوَادِ الشَّعَرِ، لَا يُرَى عَلَيْهِ أَثَرُ السَّفَرِ، وَلَا يَعْرِفُهُ مِنَّا أَحَدٌ، حَتَّى جَلَسَ إِلَى النَّبِيِّ ﷺ…</p>
+<p>Hadisning davomida Jibril alayhissalom Rasulullah ﷺdan iymon haqida so‘radilar.</p>
+<p>Rasulullah ﷺ shunday javob berdilar:</p>
+<p class="ar big" dir="rtl" lang="ar">«أَنْ تُؤْمِنَ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ».</p>
+<p class="tr">Ma’nosi: «Iymon — ALLAHga, Uning malaikalariga, Kitoblariga, Payg’ambarlariga, Oxirat kuniga va taqdirning yaxshisi-yomoniga iymon keltirishingdir».</p>
+<p class="src">(Umar ibn Xattob rodiallahu anhu rivoyati. Imom Muslim, 8-hadis.)</p>
+<p class="label">Hadisning sharhi:</p>
+<p>Ushbu hadis Islom aqidasining oltita asosiy iymon ruknini jamlagan.</p>
+<p>Bular:</p>
+<ol>
+<li>ALLAHga iymon.</li>
+<li>Malaikalarga iymon.</li>
+<li>Kitoblarga iymon.</li>
+<li>Rasulga iymon.</li>
+<li>Oxirat kuniga iymon.</li>
+<li>Taqdirga iymon.</li>
+</ol>
+<p>Ushbu ruknlarning har biri alohida ilmiy mavzu hisoblanadi.</p>
+<p>Biz kitobning keyingi boblarida ularning har birini Qur’an oyatlari va sahih hadislar bilan alohida, keng va batafsil o‘rganamiz.</p>
+<hr class="orn"/>
+<h2>5.5. UCHINCHI — SAHOBALARNING YO‘LI</h2>
+<p>Sahobalar — Rasulullah ﷺni iymon bilan ko‘rgan, musulmon holida vafot etgan kishilardir. Ular Qur’anning nozil bo‘lishiga guvoh bo‘lgan, Rasulullah ﷺdan bevosita ta’lim olgan va dinni amalda o‘rgangan kishilardir. Shuning uchun Qur’an va Sunnatni tushunishda sahobalarning yo‘liga ergashamiz fahmlariga emas yoki shaxsiyatiga ham emas. Buning sababi shuki, ular vahiy nozil bo‘lgan davrni ko‘rganlar, oyatlarning nozil bo‘lish sabablari va Rasulullah ﷺning bayonlarini bevosita bilganlar. Bu degani sahobalar o’zlari vahiydan tashqari gapirgan degani emas.</p>
+<p>ALLAH ta’ala ilk musulmonlardan rozi bo‘lganini Qur’oni Karimda shunday bayon qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنْصَارِ وَالَّذِينَ اتَّبَعُوهُمْ بِإِحْسَانٍ رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ وَأَعَدَّ لَهُمْ جَنَّاتٍ تَجْرِي تَحْتَهَا الْأَنْهَارُ خَالِدِينَ فِيهَا أَبَدًا ۚ ذَٰلِكَ الْفَوْزُ الْعَظِيمُ﴾</p>
+<p class="tr">Ma’nosi: «Muhojirlardan va ansorlardan bo‘lgan avvalgi peshqadamlar hamda ularga yaxshilik bilan ergashganlardan ALLAH rozi bo‘ldi, ular ham Undan rozi bo‘ldilar. Ular uchun ostidan anhorlar oqib turadigan, ular abadiy qoladigan jannatlarni tayyorlab qo‘ydi. Ana shu ulkan yutuqdir».</p>
+<p class="src">(Tavba surasi, 100-oyat.)</p>
+<p class="label">Oyatning sharhi:</p>
+<p>Bu oyatda ilk muhojirlar, ansorlar va ularga yaxshilik bilan ergashganlarning fazilati bayon qilinmoqda.</p>
+<p>Shuning uchun ularning yo‘lini ilmiy o‘rganish, rivoyatlarning ishonchliligini tekshirish va dalillarni to‘g‘ri tushunish zarur. Sahobalarga tuxmat qilingan matnlarni tekshirish kerak.</p>
+<h3>5.5.1. Sahobalarning yo‘liga ergashish haqida hadis</h3>
+<p>Abdulloh ibn Mas’ud rodiallahu anhu rivoyat qiladilar, Rasulullah ﷺ dedilar:</p>
+<p class="ar" dir="rtl" lang="ar">«خَيْرُ النَّاسِ قَرْنِي، ثُمَّ الَّذِينَ يَلُونَهُمْ، ثُمَّ الَّذِينَ يَلُونَهُمْ».</p>
+<p class="tr">Ma’nosi: «Insonlarning eng yaxshilari mening asrimdagilardir. So‘ng ulardan keyingilar, so‘ng ulardan keyingilar».</p>
+<p class="src">(Imom Buxoriy, 2652-hadis; Imom Muslim, 2533-hadis.)</p>
+<p>Bu hadis Rasulullah ﷺ yashagan davrdagi sahobalarning, undan keyingi avlod — tobeinlarning va ulardan keyingi avlodning fazilatini ko‘rsatadi.</p>
+<p>Demak, dinni o‘rganishda faqatgina yo’l muhum tushuncha shaxsiy fikirlar emas yo’l esa ALLAHning kitobi va Sunnat.</p>
+<hr class="orn"/>
+<h2>5.6. AQLNING AQIDANI TUSHUNISHDAGI O‘RNI</h2>
+<p class="ar" dir="rtl" lang="ar">الْعَقْلُ</p>
+<p>Islom insonni fikrlashdan, tafakkur qilishdan va dalillarni o‘rganishdan qaytarmaydi. Aksincha, Qur’ani Karim insonlarni osmonlar, yer, insonning yaratilishi va mavjudotlar ustida tafakkur qilishga chaqiradi.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِأُولِي الْأَلْبَابِ﴾</p>
+<p class="tr">Ma’nosi: «Albatta, osmonlar va yerning yaratilishida hamda kecha va kunduzning almashinishida aql egalari uchun oyat-belgilar bordir».</p>
+<p class="src">(Ali Imron surasi, 190-oyat.)</p>
+<p>Bu oyat insonni tafakkur qilishga va ALLAHning yaratgan narsalaridagi belgilarni anglashga chaqiradi.</p>
+<hr class="orn"/>
+<h2>5.7. AQL VA VAHIY O‘RTASIDAGI MUNOSABAT</h2>
+<p>Bu masalada juda muhim bir qoida bor: Aql — ALLAH ta’ala insonlarga bergan ne’matdir. U orqali inson dalillarni tushunadi, fikrlaydi va mavjudotlar ustida tafakkur qiladi. Ammo inson aqli cheklangan. U barcha g‘aybiy haqiqatlarni mustaqil ravishda bila olmaydi.</p>
+<p class="label">Masalan:</p>
+<ul>
+<li>Malaikalarning haqiqiy mohiyatini inson o‘z aqli bilan mustaqil aniqlay olmaydi.</li>
+<li>Qiyomatning qachon bo‘lishini inson aqli bilan bila olmaydi.</li>
+<li>Jannat va Jahannamning g‘aybiy tafsilotlarini vahiy bo‘lmasa, mustaqil ravishda bilib bo‘lmaydi.</li>
+<li>ALLAH ta’alaning g‘aybga oid xabarlarini inson o‘z taxmini bilan belgilay olmaydi.</li>
+</ul>
+<p>Bunday masalalarda vahiyga murojaat qilinadi. Aql sahih vahiyga qarshi mustaqil hukm chiqaruvchi manba emas. Shu bilan birga, sahih dalilni tushunish va uning ma’nosini anglashda aqlning o‘rni bor.</p>
+<p>ALLAH ta’ala aytadi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ ۚ إِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ أُولَٰئِكَ كَانَ عَنْهُ مَسْئُولًا﴾</p>
+<p class="tr">Ma’nosi: «O‘zing bilmagan narsaga ergashma! Albatta, quloq, ko‘z va qalb — bularning barchasi haqida so‘ralur».</p>
+<p class="src">(Isro surasi, 36-oyat.)</p>
+<p>Bu oyat insonni bilmagan narsasi haqida gapirishdan qaytaradi.</p>
+<p>Demak, aqida masalalarida aqlni ishlatish kerak, lekin taxminni ilm, fikrni vahiy va gumonni haqiqat o‘rniga qo‘yish mumkin emas.</p>
+<hr class="orn"/>
+<h2>5.8. AQIDA MASALALARIDA ZAIF VA TO‘QIMA HADISLAR</h2>
+<p>Hadislar Rasulullah ﷺga nisbat berilgan rivoyatlardir. Ammo Rasulullah ﷺ nomidan rivoyat qilingan barcha gaplar ham ishonchli bo‘lavermaydi. Yani Rasulullah ﷺ ga tuxmat qilib yolg’onchi o’zlari kafir bo’lgan insonlar to’qib kitoblarga qo’shib qo’ygan matnlar.</p>
+<p>Hadislar umumiy tarzda quyidagi darajalarga ajratiladi:</p>
+<p class="label">1. Sahih hadis.</p>
+<p>Roviylari ishonchli, sanadida uzilish va hadisning qabul qilinishiga to‘sqinlik qiluvchi yashirin nuqson bo‘lmagan rivoyat.</p>
+<p class="label">2. Hasan hadis.</p>
+<p>Qabul qilinadigan hadis bo‘lib, sahih hadis darajasidan ayrim jihatlarda pastroq bo‘ladi.</p>
+<p class="label">3. Zaif hadis.</p>
+<p>Sahih yoki hasan hadis shartlariga javob bermagan rivoyat. Bunday hadis qabul qilinmaydi!</p>
+<p class="label">4. Mavzu’ hadis.</p>
+<p>Rasulullah ﷺga yolg‘ondan nisbat berilgan to‘qima rivoyat. Aqida masalalarida dalillarni tekshirish nihoyatda muhim. Ayniqsa, ALLAHning ismlari va sifatlari, g‘ayb, Oxirat, ibodat va boshqa e’tiqodiy masalalarda rivoyatning ishonchliligi aniqlanishi kerak. To‘qima hadisni Rasulullah ﷺga nisbat berish katta gunohdir kufr amaldur.</p>
+<p>Rasulullah ﷺ shunday deganlar:</p>
+<p class="ar" dir="rtl" lang="ar">«مَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ».</p>
+<p class="tr">Ma’nosi: «Kim mening nomimdan qasddan yolg‘on gapirsa, Jahannamdagi joyini tayyorlayversin».</p>
+<p class="src">(Imom Buxoriy, 110-hadis; Imom Muslim, 3-hadis.)</p>
+<p class="label">Hadisning sharhi:</p>
+<p>Bu hadis Rasulullah ﷺ nomidan yolg‘on gapirishning naqadar og‘ir gunoh ekanini ko‘rsatadi bir gap bilan inson kafir bo’ladi. Shuning uchun kitobimizda har bir hadisning imkon qadar manbasi, raqami va darajasini ko‘rsatishga harakat qilamiz.</p>
+<p>Aqida asoslarini esa ishonchli va sobit dalillarga tayangan holda bayon qilamiz.</p>
+<hr class="orn"/>
+<h2>5.9. NIMA UCHUN AQIDANI INSONLARNING FIKRIDAN EMAS, VAHIYDAN OLAMIZ?</h2>
+<p>Bu savol juda muhim. Inson aqli cheklangan. Uning bilimi, tajribasi va tushunchasi turlicha bo‘ladi. Chunki hozirda o’zini olim man deb asli mushriklardan bo’lgan kafirlar ham islomni davo qilib ALLAHga va Rasulullah ﷺ ga yolg’on to’qib chiqarishayapdi.</p>
+<p class="ar" dir="rtl" lang="ar">سُبْحَانَ اللَّهِ عَمَّا يُشْرِكُونَ</p>
+<p>Ammo ALLAH ta’ala mukammal ilm egasidir. Uning kalomi haqdir.</p>
+<p>ALLAH ta’ala aytadi:</p>
+<p class="ar head" dir="rtl" lang="ar">﴿وَمَنْ أَصْدَقُ مِنَ اللَّهِ قِيلًا﴾</p>
+<p class="tr">Ma’nosi: «</p>
+<p class="tr lead">ALLAHdan ko‘ra so‘zi rostgo‘yroq kim bor?»</p>
+<p class="src">(Nisa surasi, 122-oyat.)</p>
+<p>Yana shunday marhamat qiladi:</p>
+<p class="ar head" dir="rtl" lang="ar">﴿وَمَنْ أَصْدَقُ مِنَ اللَّهِ حَدِيثًا﴾</p>
+<p class="tr">Ma’nosi: «ALLAHdan ko‘ra hadisi (so‘zi) rostgo‘yroq kim bor?»</p>
+<p class="src">(Nisa surasi, 87-oyat.)</p>
+<p>Shuning uchun musulmon kishi ALLAH ta’alaning xabarlariga ishonadi va Rasulullah ﷺning sahih Sunnatlariga ergashadi.</p>
+<p>Bu insonlarni fikrlashdan to‘xtatish degani emas. Aksincha, inson o‘z aqlini to‘g‘ri ishlatib, haqiqatni ishonchli dalillar orqali anglashga intilishi kerak.</p>
+<hr class="orn"/>
+<h2>5.10. AQIDANING MANBALARINI O‘RGANISHDA MUHIM QOIDALAR</h2>
+<p>Ushbu bobdan quyidagi ilmiy qoidalarni chiqaramiz:</p>
+<p class="label">Birinchi qoida:</p>
+<p>Aqidaning asosiy manbalari Qur’oni Karim va Rasulullah ﷺning sahih Sunnatlaridir.</p>
+<p class="label">Ikkinchi qoida:</p>
+<p>Qur’on va Sunnat bir-biriga zid emas. Chunki ikkalasi ham vahiy shar’iy hidoyat manbalaridir.</p>
+<p class="label">Uchinchi qoida:</p>
+<p>Aql vahiyga qarshi qo‘yilmaydi. Aql vahiydagi haqiqatlarni tushunish va tafakkur qilish uchun ishlatiladi.</p>
+<p class="label">To’rtinchi qoida:</p>
+<p>Har qanday rivoyat tekshirilmasdan Rasulullah ﷺga nisbat berilmaydi.</p>
+<p class="label">Beshinchi qoida:</p>
+<p>Din masalalarida taxmin, tush, ilhom yoki shaxsiy tajriba Qur’on va Sunnat o‘rniga qo‘yilmaydi.</p>
+<p class="label">Oltinchi qoida:</p>
+<p>Biror masala haqida bilmagan inson davo qilib keyin shu gapni qayerdan olding dep so’ralganda «bilmayman» deyishdan uyalmog‘i kerak. Ilmsiz gapirishdan ko‘ra, ilm izlash afzaldir.</p>
+<hr class="orn"/>
+<h2>5.11. BOBNING XULOSASI</h2>
+<p>Ushbu bobda Islom aqidasining manbalarini o‘rgandik.</p>
+<p class="label">Eng muhim natijalar:</p>
+<ol>
+<li>Qur’oni Karim Islomning birlamchi manbasidir.</li>
+<li>Rasulullah ﷺning sahih Sunnatlari dinning ikkinchi asosiy daliliy manbasidir.</li>
+<li>Rasulullah ﷺ Qur’onni insonlarga bayon qilganlar.</li>
+<li>Aql ALLAH ta’ala bergan ne’mat bo‘lib, vahiy haqiqatlarini tushunishda muhim o‘rin tutadi.</li>
+<li>G‘aybiy masalalarda inson o‘z taxminiga emas, vahiyga murojaat qilishi kerak.</li>
+<li>Hadislarning ishonchliligini tekshirish zarur.</li>
+<li>To‘qima rivoyatlarni Rasulullah ﷺga nisbat berish mumkin emas.</li>
+<li>Musulmon o‘z e’tiqodini dalil va ilm asosida qurishi kerak.</li>
+</ol>
+<aside class="callout">
+<div class="ct">BIZ UCHUN MUHIM XULOSA</div>
+<p>Haqiqiy aqida insonlarning xohishi bilan qurilmaydi. Uni ko‘pchilikning fikri ham, shaxsiy qarashlar ham belgilamaydi. Musulmonning vazifasi — ALLAH ta’ala nozil qilgan haqiqatni o‘rganish, Rasulullah ﷺning sahih Sunnatlariga ergashish va dinni ishonchli dalillar asosida anglashdir.</p>
+</aside>
+<hr class="orn"/>
+<h2>5.12. DUA</h2>
+<p class="ar big" dir="rtl" lang="ar">رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً ۚ إِنَّكَ أَنْتَ الْوَهَّابُ.</p>
+<p class="tr">Ma’nosi: «</p>
+<p class="tr lead">Ey Robbimiz! Bizni hidoyat qilganingdan keyin qalblarimizni og‘dirmagin va bizga O‘z huzuringdan rahmat ato etgin. Albatta, Sen ko‘p ato etuvchisan».</p>
+<p class="src">(Oli Imron surasi, 8-oyat.)</p>
+<p>ALLAH ta’aladan bizga foydali ilm, solih amal, to‘g‘ri fahm va haq e’tiqodda sobitlik so‘raymiz. Bizni Qur’on va sahih Sunnatga muvofiq yashaydigan bandalaridan qilsin.</p>
+</div>
+<nav class="pager col">
+<a class="pn" href="#b4">← AQIDA NIMA?</a><a class="pn" href="#b6">IYMONNING RUKNLARI →</a>
+</nav>
+</section>
+<section class="chapter" id="b6">
+<div class="col">
+<p class="eyebrow">6-BOB</p>
+<h1 class="ctitle">IYMONNING RUKNLARI</h1>
+<p class="ar gold" dir="rtl" lang="ar">أَرْكَانُ الْإِيمَانِ — ARKĀNUL IYMĀN</p>
+<h2>6.1. IYMONNING RUKNLARI NIMA?</h2>
+<p>Iymon Islom dinining eng asosiy tushunchalaridan biridir. Insonning ALLAH ta’ala huzuridagi e’tiqodi, Uning xabarlariga ishonishi va dinning g‘aybiy haqiqatlarini tasdiqlashi iymon bilan bog‘liqdir. Iymonning ruknlari deganda, iymonning asosini tashkil etuvchi va musulmon kishi ishonishi lozim bo‘lgan asosiy olti narsaga aytiladi. Bu ruknlar insonlarning fikri, taxmini yoki o‘z qarashlari bilan belgilanmagan. Balki Rasulullah ﷺ tomonidan ochiq bayon qilingan va Qur’onda ham asoslari keltirilgan.</p>
+<p>Iymonning olti rukni quyidagilardir:</p>
+<ol>
+<li>ALLAH ta’alaga iymon keltirish.</li>
+<li>Malaikalarga iymon keltirish.</li>
+<li>ALLAH ta’ala nozil qilgan Kitoblarga iymon keltirish.</li>
+<li>Rasul va Payg‘ambarlarga iymon keltirish.</li>
+<li>Oxirat kuniga iymon keltirish.</li>
+<li>Qadarning yaxshisi va yomoni ALLAH ta’ala tomonidan ekaniga iymon keltirish.</li>
+</ol>
+<p>Ushbu olti rukn Rasulullah ﷺning mashhur Jibril hadisida aniq bayon qilingan.</p>
+<hr class="orn"/>
+<h2>6.2. IYMONNING OLTI RUKNI HAQIDAGI ASOSIY DALIL</h2>
+<p class="label">Rasulullah ﷺning Jibril hadisi</p>
+<p class="ar" dir="rtl" lang="ar">عَنْ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ:</p>
+<p class="ar big" dir="rtl" lang="ar">«أَنْ تُؤْمِنَ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ».</p>
+<p class="tr">Ma’nosi: Umar ibn Xattob, rodiallahu anhu, rivoyat qiladilar: Rasulullah ﷺ dedilar: «Iymon — ALLAHga, Uning malaikalariga, Kitoblariga, Rasul va Payg‘ambarlariga, oxirat kuniga iymon keltirishing hamda qadarning yaxshisi va yomoni ALLAH tomonidan ekaniga iymon keltirishingdir».</p>
+<p class="src">Manba: Sahih Muslim, 8-hadis (Jibril hadisi).</p>
+<p>Bu hadis iymonning ruknlarini jamlagan eng asosiy dalillardan biridir. Unda iymonning olti rukni birma-bir sanab o‘tilgan.</p>
+<p>Demak, iymon ruknlarini o‘rganish va ularning har birini to‘g‘ri tushunish musulmon kishining e’tiqodini bilishi uchun muhimdir.</p>
+<hr class="orn"/>
+<h2>6.3. BIRINCHI RUKN: ALLAH TA’ALAGA IYMON KELTIRISH</h2>
+<p class="ar head" dir="rtl" lang="ar">الإِيمَانُ بِاللَّهِ</p>
+<p>ALLAH ta’alaga iymon keltirish iymonning eng birinchi va eng buyuk ruknidir. Bu — ALLAH ta’alaning borligiga, yagona ekaniga, butun borliqning Robbi, Yaratuvchisi va boshqaruvchisi ekaniga ishonish, ibodatni faqat Unga xos qilish hamda Uning go‘zal ismlari va oliy sifatlarini O‘zi va Rasulullah ﷺ bayon qilganidek tasdiqlashdir.</p>
+<p>ALLAH ta’ala Qur’onda marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ﴾</p>
+<p class="tr">Ma’nosi: «Ayting: U — ALLAH yagonadir. ALLAH behojat Zotdir. U tug‘magan va tug‘ilmagan. Va Unga hech kim teng bo‘lmagan».</p>
+<p class="src">Manba: Qur’an, Ixlos surasi, 1–4-oyatlar.</p>
+<p>Ushbu surada ALLAH ta’alaning yagonaligi, behojatligi va hech kim Unga teng emasligi ochiq bayon qilingan.</p>
+<p>ALLAH ta’ala yana marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ﴾</p>
+<p class="tr">Ma’nosi: «Men jin va insonlarni faqat Menga ibodat qilishlari uchungina yaratdim».</p>
+<p class="src">Manba: Qur’an, Zoriyot surasi, 56-oyat.</p>
+<p>Bu oyat inson va jinlarning yaratilish maqsadi ALLAH ta’alaga ibodat qilish ekanini bildiradi.</p>
+<p>Shuning uchun ALLAH ta’alaga iymon keltirish faqat Uning Yaratuvchi ekanini tan olish bilan cheklanmaydi. Ibodatni ham faqat Unga xos qilish lozim.</p>
+<hr class="orn"/>
+<h2>6.4. IKKINCHI RUKN: MALAIKALARGA IYMON KELTIRISH</h2>
+<p class="ar head" dir="rtl" lang="ar">الإِيمَانُ بِالْمَلَائِكَةِ</p>
+<p>Malaikalar — ALLAH ta’ala yaratgan, Unga itoat qiluvchi va Uning amrlarini bajaruvchi maxluqlardir. Ular ALLAH ta’alaning amrlariga osiylik qilmaydilar va buyurilgan ishlarni bajaradilar.</p>
+<p>ALLAH ta’ala marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿لَا يَعْصُونَ اللَّهَ مَا أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ﴾</p>
+<p class="tr">Ma’nosi: «Ular ALLAHning buyruqlariga osiylik qilmaydilar va buyurilgan narsani bajaradilar».</p>
+<p class="src">Manba: Qur’an, Tahrim surasi, 6-oyat.</p>
+<p>Malaikalarga iymon keltirish ularning mavjudligiga, ALLAH ta’ala yaratgan maxluqlar ekaniga va Qur’an hamda sahih Sunnatda xabar berilgan vazifalariga ishonishni o‘z ichiga oladi.</p>
+<p>ALLAH ta’ala yana marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿لَنْ يَسْتَنْكِفَ الْمَسِيحُ أَنْ يَكُونَ عَبْدًا لِلَّهِ وَلَا الْمَلَائِكَةُ الْمُقَرَّبُونَ﴾</p>
+<p class="tr">Ma’nosi: «Masih ALLAHga banda bo‘lishdan hech qachon or qilmaydi, muqarrab malaikalar ham».</p>
+<p class="src">Manba: Qur’an, Niso surasi, 172-oyat.</p>
+<p>Bu oyat malaikalar ham ALLAH ta’alaning bandalari ekanini bildiradi.</p>
+<p>Shunday ekan, malaikalarga iymon keltirish iymonning ajralmas ruknlaridan biridir.</p>
+<hr class="orn"/>
+<h2>6.5. UCHINCHI RUKN: ALLAH TA’ALA NOZIL QILGAN KITOBLARGA IYMON KELTIRISH</h2>
+<p class="ar head" dir="rtl" lang="ar">الإِيمَانُ بِالْكُتُبِ</p>
+<p>ALLAH ta’ala insonlarga hidoyat bo‘lishi uchun Rasul va Payg‘ambarlariga vahiy hamda Kitoblar nozil qilgan. Bu Kitoblarning barchasi aslida ALLAH ta’ala tomonidan nozil qilingan haq vahiydir.</p>
+<p>ALLAH ta’ala marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ﴾</p>
+<p class="tr">Ma’nosi: «Rasul o‘ziga Robbidan nozil qilingan narsaga iymon keltirdi, mo‘minlar ham. Ularning barchasi ALLAHga, Uning malaikalariga, Kitoblariga va Rasul va Payg‘ambarlariga iymon keltirdilar».</p>
+<p class="src">Manba: Qur’an, Baqara surasi, 285-oyat.</p>
+<p>ALLAH ta’ala nozil qilgan Kitoblarga iymon keltirish ularning haq ekanini tasdiqlashni va Qur’onda hamda sahih Sunnatda xabar berilgan vahiylarga ishonishni anglatadi.</p>
+<p class="label">Qur’onda nomi zikr qilingan Kitoblardan:</p>
+<ul>
+<li>Tavrot.</li>
+<li>Zabur.</li>
+<li>Injil.</li>
+<li>Qur’an.</li>
+</ul>
+<p>Shuningdek, ALLAH ta’ala Ibrohimga va boshqa Payg‘ambarlarga nozil qilgan sahifalarga ham iymon keltiriladi.</p>
+<p>ALLAH ta’ala Qur’on haqida marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ﴾</p>
+<p class="tr">Ma’nosi: «Albatta, Zikrni Biz nozil qildik va uni, albatta, Biz muhofaza qiluvchimiz».</p>
+<p class="src">Manba: Qur’an, Hijr surasi, 9-oyat.</p>
+<p>Bu oyat Qur’onning ALLAH ta’ala tomonidan muhofaza qilinishini bildiradi.</p>
+<p>Musulmon kishi ALLAH ta’ala nozil qilgan barcha haq Kitoblarga iymon keltiradi. Qur’on esa Rasulullah ﷺga nozil qilingan va insonlar uchun hidoyat bo‘lgan oxirgi ilohiy Kitobdir.</p>
+<hr class="orn"/>
+<h2>6.6. TO‘RTINCHI RUKN: RASUL VA PAYG‘AMBARLARGA IYMON KELTIRISH</h2>
+<p class="ar head" dir="rtl" lang="ar">الإِيمَانُ بِالرُّسُلِ</p>
+<p>ALLAH ta’ala insonlarga O‘zining amr va vahiylarini yetkazish, ularni hidoyatga chaqirish hamda haq yo‘lni bayon qilish uchun Rasul va Payg‘ambarlarni yuborgan. Rasul va Payg‘ambarlarga iymon keltirish ularning ALLAH ta’ala tomonidan yuborilganini, haq xabarlarni yetkazganini va Qur’an hamda sahih Sunnatda kelgan xabarlarni tasdiqlashni anglatadi.</p>
+<p>ALLAH ta’ala marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَلَقَدْ بَعَثْنَا فِي كُلِّ أُمَّةٍ رَسُولًا أَنِ اعْبُدُوا اللَّهَ وَاجْتَنِبُوا الطَّاغُوتَ﴾</p>
+<p class="tr">Ma’nosi: «Darhaqiqat, Biz har bir ummat ichida: “ALLAHga ibodat qilinglar va tog‘utdan uzoq bo‘linglar”, deb da’vat qiladigan Rasul yubordik».</p>
+<p class="src">Manba: Qur’an, Nahl surasi, 36-oyat.</p>
+<p>Bu oyat Rasul va Payg‘ambarlarning asosiy da’vati ALLAHga ibodat qilish va tog‘utdan uzoq bo‘lishga chaqirish ekanini ko‘rsatadi.</p>
+<p>ALLAH ta’ala yana marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿مَا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِنْ رِجَالِكُمْ وَلَٰكِنْ رَسُولَ اللَّهِ وَخَاتَمَ النَّبِيِّينَ﴾</p>
+<p class="tr">Ma’nosi: «Muhammad sizlardan biror erkakning otasi emas, balki ALLAHning Rasuli va Payg‘ambarlarning oxirgisidir».</p>
+<p class="src">Manba: Qur’an, Ahzob surasi, 40-oyat.</p>
+<p>Demak, Rasulullah ﷺ barcha Payg‘ambarlarning oxirgisi bo‘lib, U zotdan keyin boshqa Payg‘ambar kelmaydi.</p>
+<p>Musulmon kishi ALLAH ta’ala yuborgan barcha Rasul va Payg‘ambarlarga iymon keltiradi va ular orasidan birortasini inkor qilmaydi.</p>
+<hr class="orn"/>
+<h2>6.7. BESHINCHI RUKN: OXIRAT KUNIGA IYMON KELTIRISH</h2>
+<p class="ar head" dir="rtl" lang="ar">الإِيمَانُ بِالْيَوْمِ الْآخِرِ</p>
+<p>Oxirat kuni — dunyo hayoti tugab, ALLAH ta’ala insonlarni qayta tiriltiradigan, hisob-kitob qiladigan va har bir kishiga qilgan amallarining mukofoti yoki jazosini beradigan kundir. Oxiratga iymon keltirish qayta tirilish, mahshar, hisob-kitob, amallar tarozisi, Jannat va Jahannam kabi Qur’an hamda sahih Sunnatda xabar berilgan haqiqatlarga ishonishni o‘z ichiga oladi.</p>
+<p>ALLAH ta’ala marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ لَيَجْمَعَنَّكُمْ إِلَىٰ يَوْمِ الْقِيَامَةِ لَا رَيْبَ فِيهِ﴾</p>
+<p class="tr">Ma’nosi: «ALLAH — Undan o‘zga iloh yo‘q. U sizlarni, shubhasiz, Qiyomat kunida jamlaydi».</p>
+<p class="src">Manba: Qur’an, Niso surasi, 87-oyat.</p>
+<p>ALLAH ta’ala yana marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝ وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ﴾</p>
+<p class="tr">Ma’nosi: «Bas, kim zarra miqdoricha yaxshilik qilsa, uni ko‘radi. Kim zarra miqdoricha yomonlik qilsa, uni ham ko‘radi».</p>
+<p class="src">Manba: Qur’an, Zalzala surasi, 7–8-oyatlar.</p>
+<p>Bu oyatlar insonning qilgan amallari zoye ketmasligini va oxiratda ularning natijasini ko‘rishini bildiradi.</p>
+<p>Shuning uchun oxiratga iymon keltirish insonni mas’uliyatli yashashga, yaxshi amallar qilishga va yomonliklardan saqlanishga undaydi.</p>
+<hr class="orn"/>
+<h2>6.8. OLTINCHI RUKN: QADARNING YAXSHISI VA YOMONIGA IYMON KELTIRISH</h2>
+<p class="ar" dir="rtl" lang="ar">الإِيمَانُ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ</p>
+<p>Qadarga iymon keltirish — olamda sodir bo‘ladigan barcha narsalar ALLAH ta’alaning ilmi, irodasi va taqdiri bilan bo‘lishiga ishonishdir. ALLAH ta’ala barcha narsalarni biluvchi, har bir narsaning o‘lchovini belgilagan va hech narsa Uning ilmidan tashqarida emas.</p>
+<p>ALLAH ta’ala marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ﴾</p>
+<p class="tr">Ma’nosi: «Albatta, Biz har bir narsani o‘lchov bilan yaratdik».</p>
+<p class="src">Manba: Qur’an, Qamar surasi, 49-oyat.</p>
+<p>ALLAH ta’ala yana marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿مَا أَصَابَ مِنْ مُصِيبَةٍ فِي الْأَرْضِ وَلَا فِي أَنْفُسِكُمْ إِلَّا فِي كِتَابٍ مِنْ قَبْلِ أَنْ نَبْرَأَهَا﴾</p>
+<p class="tr">Ma’nosi: «Yerda va o‘zlaringizda biror musibat yuz bermasidan oldin, albatta, u Kitobda yozilgan bo‘ladi».</p>
+<p class="src">Manba: Qur’an, Hadid surasi, 22-oyat.</p>
+<p>Qadarga iymon keltirish insonning o‘z ixtiyori va amallari uchun mas’uliyatini inkor qilish degani emas. ALLAH ta’ala insonlarga iroda va tanlash imkonini bergan. Inson o‘z ixtiyori bilan qilgan amallari uchun javob beradi.</p>
+<p>ALLAH ta’ala marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ ۝ وَمَا تَشَاءُونَ إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ﴾</p>
+<p class="tr">Ma’nosi: «Sizlardan to‘g‘ri yo‘lda bo‘lishni istagan kishi uchun. Sizlar esa olamlar Robbi ALLAH xohlamagunicha xohlay olmaysizlar».</p>
+<p class="src">Manba: Qur’an, Takvir surasi, 28–29-oyatlar.</p>
+<p>Demak, insonning irodasi mavjud, ammo uning irodasi ALLAH ta’alaning irodasidan mustaqil emas.</p>
+<p>Qadarga iymon keltirish musibatlarda sabr qilishga, ne’matlarda shukr qilishga va har qanday holatda ALLAH ta’alaga tavakkul qilishga undaydi.</p>
+<hr class="orn"/>
+<h2>6.9. IYMON RUKNLARIGA BIR BUTUN HOLDA IYMON KELTIRISH</h2>
+<p>Iymonning olti rukni bir-biri bilan chambarchas bog‘liqdir. Ularning birortasini inkor qilish yoki ulardan birini qabul qilib, boshqasini rad etish Qur’an va Rasulullah ﷺ bayon qilgan iymon asoslariga zid keladi.</p>
+<p>ALLAH ta’ala marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَمَنْ يَكْفُرْ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ فَقَدْ ضَلَّ ضَلَالًا بَعِيدًا﴾</p>
+<p class="tr">Ma’nosi: «Kim ALLAHni, Uning malaikalarini, Kitoblarini, Payg‘ambarlarini hamda oxirat kunini inkor qilsa, bas, u juda uzoq zalolatga ketibdi».</p>
+<p class="src">Manba: Qur’an, Nisa surasi, 136-oyat.</p>
+<p>Bu oyat iymon asoslarini inkor qilishning naqadar og‘ir ekanini ochiq bayon qiladi. Chunki albatda kafirlar jahannamga tushuvchilardur bunda shubha yo’q.</p>
+<hr class="orn"/>
+<h2>6.10. BOB XULOSASI</h2>
+<p>Iymonning ruknlari musulmon kishining e’tiqodiy asoslarini tashkil etadi. Ular Rasulullah ﷺ tomonidan aniq bayon qilingan va Qur’onda ham asoslangan.</p>
+<p>Iymonning olti rukni quyidagilardir:</p>
+<ol>
+<li>ALLAH ta’alaga iymon.</li>
+<li>Malaikalarga iymon.</li>
+<li>ALLAH ta’ala nozil qilgan Kitoblarga iymon.</li>
+<li>Rasul va Payg‘ambarlarga iymon.</li>
+<li>Oxirat kuniga iymon.</li>
+<li>Qadarning yaxshisi va yomoni ALLAH ta’ala tomonidan ekaniga iymon.</li>
+</ol>
+<aside class="callout">
+<div class="ct">MUHIM</div>
+<p>Musulmon kishi ushbu ruknlarning barchasiga iymon keltirishi va o‘z e’tiqodini Qur’an hamda sahih Sunnat asosida shakllantirishi lozim.</p>
+</aside>
+<p>ALLAH ta’ala barchamizga haqni haq deb tanib, unga ergashishni va botilni botil deb tanib, undan uzoq bo‘lishni nasib etsin.</p>
+</div>
+<nav class="pager col">
+<a class="pn" href="#b5">← AQIDANING MANBALARI</a><a class="pn" href="#b7">URVATUL VUSQO NIMA? →</a>
+</nav>
+</section>
+<section class="chapter" id="b7">
+<div class="col">
+<p class="eyebrow">7-BOB</p>
+<h1 class="ctitle">URVATUL VUSQO NIMA?</h1>
+<p class="ar gold head" dir="rtl" lang="ar">الْعُرْوَةُ الْوُثْقَى</p>
+<p class="sub small">AL-‘URVATUL VUSQO — ENG MUSTAHKAM TUTQICH</p>
+<h2>7.1. URVATUL VUSQO KALIMASINING LUG‘AVIY MA’NOSI</h2>
+<p>Avvalo, ushbu kalimaning lug‘aviy ma’nosini tushunib olishimiz lozim.</p>
+<aside class="callout">
+<div class="ct ar" dir="rtl" lang="ar">الْعُرْوَةُ — AL-‘URVA</div>
+<p>Lug‘aviy ma’nosi: tutqich, dastak, biror narsaga mahkam yopishib olish uchun xizmat qiladigan halqa yoki ushlagich.</p>
+</aside>
+<aside class="callout">
+<div class="ct ar" dir="rtl" lang="ar">الْوُثْقَى — AL-VUSQO</div>
+<p>Lug‘aviy ma’nosi: eng mustahkam, eng ishonchli, uzilmaydigan va mahkam bo‘lgan narsa.</p>
+</aside>
+<p>Demak, Al-‘Urvatul Vusqo lug‘aviy jihatdan «eng mustahkam tutqich» degan ma’noni anglatadi.</p>
+<p>Bu ibora Qur’onda oddiy bir buyumning tutqichini ifodalash uchun emas, balki inson najot topishi uchun mahkam yopishishi lozim bo‘lgan haq yo‘l va mustahkam iymoniy asosni bayon qilishda kelgan.</p>
+<hr class="orn"/>
+<h2>7.2. URVATUL VUSQO QUR’ONDA QANDAY BAYON QILINGAN?</h2>
+<p>ALLAH ta’ala Qur’oni Karimda shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">قَالَ اللَّهُ تَعَالَى:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿فَمَنْ يَكْفُرْ بِالطَّاغُوتِ وَيُؤْمِنْ بِاللَّهِ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَىٰ لَا انْفِصَامَ لَهَا ۗ وَاللَّهُ سَمِيعٌ عَلِيمٌ﴾</p>
+<p class="tr">Ma’nosi: «Bas, kim tog‘utni inkor etsa va ALLAHga iymon keltirsa, darhaqiqat, u uzilmaydigan eng mustahkam tutqichni ushlabdi. ALLAH eshituvchi va biluvchidir».</p>
+<p class="src">(Baqara surasi, 256-oyat.)</p>
+<p>Ushbu oyat Urvatul Vusqoning mohiyatini tushunishimiz uchun asosiy dalillardan biridir.</p>
+<p>Oyatda ikkita muhim amal birgalikda zikr qilinmoqda:</p>
+<ol>
+<li>Tog‘utni inkor etish.</li>
+<li>ALLAHga iymon keltirish.</li>
+</ol>
+<p>Shundan so‘ng ALLAH ta’ala bunday inson eng mustahkam tutqichni ushlaganini bayon qilmoqda. Demak, oyatdagi Urvatul Vusqo insonning haqiqiy iymon bilan bog‘lanishi, botilni tark etishi va ALLAHga iymon keltirishini o‘z ichiga olgan ulkan haqiqatdir.</p>
+<p>Bu yerda e’tibor berishimiz kerak bo‘lgan muhim jihat shuki, oyat faqatgina bir kalimani til bilan aytish haqida emas. Unda inkor qilish va iymon keltirish birgalikda zikr qilingan.</p>
+<hr class="orn"/>
+<h2>7.3. URVATUL VUSQO VA LA ILAHA ILLA ALLAH O‘RTASIDAGI BOG‘LIQLIK</h2>
+<p>Islomning eng buyuk kalimasi:</p>
+<p class="ar head" dir="rtl" lang="ar">لَا إِلَٰهَ إِلَّا اللَّهُ</p>
+<p class="label">La ilaha illa ALLAH.</p>
+<p class="mid">Ma’nosi: ALLAHdan o‘zga haq iloh yo‘q.</p>
+<p>Ushbu kalimaning mazmunida ham inkor va isbot mavjud:</p>
+<ul>
+<li>لَا إِلَٰهَ — ALLAHdan o‘zga haq iloh yo‘qligini bildirish.</li>
+<li>إِلَّا اللَّهُ — ibodatga loyiq yagona Zot ALLAH ekanini tasdiqlash.</li>
+</ul>
+<p>Baqara surasining 256-oyatida ham xuddi shu ikki asosga e’tibor qaratilgan: tog‘utni inkor etish va ALLAHga iymon keltirish. Shuning uchun Urvatul Vusqo bilan La ilaha illa ALLAH o‘rtasida juda muhim mazmuniy bog‘liqlik mavjud. Buni yana bir oyat orqali ko‘rib chiqamiz.</p>
+<p>ALLAH ta’ala Ibrohim alayhissalom haqida shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَإِذْ قَالَ إِبْرَاهِيمُ لِأَبِيهِ وَقَوْمِهِ إِنَّنِي بَرَاءٌ مِمَّا تَعْبُدُونَ ۝ إِلَّا الَّذِي فَطَرَنِي فَإِنَّهُ سَيَهْدِينِ ۝ وَجَعَلَهَا كَلِمَةً بَاقِيَةً فِي عَقِبِهِ لَعَلَّهُمْ يَرْجِعُونَ﴾</p>
+<p class="tr">Ma’nosi: «O‘shanda Ibrohim otasiga va qavmiga: “Albatta, men sizlar ibodat qilayotgan narsalardan bezorman. Magar meni yaratgan Zot bundan mustasno. Albatta, U meni hidoyat qiladi”, dedi. Va u bu kalimani o‘zidan keyingi avlodida boqiy qoladigan kalima qildi. Shoyadki, ular qaytsalar».</p>
+<p class="src">(Zuxruf surasi, 26–28-oyatlar.)</p>
+<p>Bu oyatlarda Ibrohim alayhissalomning shirkdan va botil ibodatlardan va uning ahillaridan yuz o‘girishi hamda faqat Ularni yaratgan ALLAHga yuzlanishi bayon qilinadi.</p>
+<p>Demak, La ilaha illa ALLAH kalimasi shunchaki talaffuz qilinadigan ibora emas. U o‘zida ulkan ma’no, e’tiqod va bandalikni mujassam etadi.</p>
+<hr class="orn"/>
+<h2>7.4. URVATUL VUSQONI MAHKAM TUTISH NIMANI ANGLATADI?</h2>
+<p>ALLAH ta’ala Baqara surasining 256-oyatida:</p>
+<p class="ar" dir="rtl" lang="ar">فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَىٰ</p>
+<p>«Darhaqiqat, u eng mustahkam tutqichni ushlabdi», deb marhamat qiladi. Bu yerda «istamsaka» so‘zi mahkam yopishish, mustahkam tutish ma’nosini anglatadi.</p>
+<p>Urvatul Vusqoni mahkam tutish quyidagi haqiqatlarni o‘z ichiga oladi:</p>
+<ol>
+<li>ALLAHning yagonaligiga iymon keltirish.</li>
+<li>Ibodatning barcha turlarini faqat ALLAHga xos deb bilish.</li>
+<li>ALLAHdan o‘zga ibodat qilinayotgan narsalarni haq iloh deb tan olmaslik.</li>
+<li>ALLAHga shirk keltirishdan saqlanish.</li>
+<li>ALLAHning amrlariga bo‘ysunish.</li>
+<li>Rasulullah ﷺ olib kelgan vahiyga iymon keltirish.</li>
+<li>Iymonni faqat da’vo bilan emas, balki qalb, til va amallar bilan namoyon qilish.</li>
+</ol>
+<p>Bular Urvatul Vusqoning Qur’on va Sunnatda bayon qilingan mazmuniga aloqador asosiy masalalardir.</p>
+<hr class="orn"/>
+<h2>7.5. URVATUL VUSQO HAQIDA RASULULLAH ﷺNING SAHIH SUNNATLARIDAN DALIL</h2>
+<p>Rasulullah sallallahu alayhi va sallam shunday deganlar:</p>
+<p class="ar big" dir="rtl" lang="ar">مَنْ قَالَ لَا إِلَٰهَ إِلَّا اللَّهُ وَكَفَرَ بِمَا يُعْبَدُ مِنْ دُونِ اللَّهِ حَرُمَ مَالُهُ وَدَمُهُ وَحِسَابُهُ عَلَى اللَّهِ</p>
+<p class="src">(Sahih Muslim, 23-hadis.)</p>
+<p class="tr">Ma’nosi: «Kim La ilaha illa ALLAH desa va ALLAHdan o‘zga ibodat qilinadigan narsalarni inkor etsa, uning moli va joni (daxlsizligi) himoyalangan bo‘ladi. Uning hisob-kitobi esa ALLAHning zimmasidadir».</p>
+<p>Ushbu hadisda ham La ilaha illa ALLAH kalimasining mazmuni ochiq bayon qilinmoqda. Rasulullah ﷺ faqat kalimani aytishni emas, balki ALLAHdan o‘zga ibodat qilinadigan narsalarni inkor etishni ham zikr qilganlar.</p>
+<p>Bu hadis Baqara surasining 256-oyatidagi ma’noni yanada ravshan tushunishimizga yordam beradi. Chunki tog’ut ham botil iloh hisoblanadi.</p>
+<hr class="orn"/>
+<h2>7.6. URVATUL VUSQONING UZILMASLIGI NIMANI BILDIRADI?</h2>
+<p>Baqara surasining 256-oyatida ALLAH ta’ala:</p>
+<p class="ar head" dir="rtl" lang="ar">لَا انْفِصَامَ لَهَا</p>
+<p>«Uning uzilishi yo‘q», deb marhamat qiladi. Bu ibora Urvatul Vusqoning mustahkamligini, uning haq ekanini va unga bog‘langan hidoyat yo‘lining uzilmasligini bildiradi. Bu yerda inson o‘zini xatodan mutlaq himoyalangan deb hisoblamasligi kerak. Balki u ALLAHning hidoyatiga muhtojligini bilishi, iymonini saqlashi va haq yo‘lda sobit turish uchun ALLAHdan yordam so‘rashi lozim.</p>
+<p>ALLAH ta’ala Ali Imron surasining 8-oyatida shunday duo qilishni o‘rgatadi:</p>
+<p class="ar big" dir="rtl" lang="ar">رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً ۚ إِنَّكَ أَنْتَ الْوَهَّابُ</p>
+<p class="tr">Ma’nosi: «Ey Rabbimiz! Bizni hidoyat qilganingdan keyin qalblarimizni og‘dirib qo‘yma va bizga O‘z huzuringdan rahmat ato et. Albatta, Sen ko‘p ato etuvchisan».</p>
+<p class="src">(Ali Imron surasi, 8-oyat.)</p>
+<p>Bu duo hidoyatda sobit qolish naqadar muhim ekanini ko‘rsatadi.</p>
+<hr class="orn"/>
+<h2>7.7. BOBNING XULOSASI</h2>
+<aside class="callout">
+<div class="ct">URVATUL VUSQO</div>
+<p>Inson mahkam yopishishi lozim bo‘lgan eng mustahkam haqiqatdir yani islam diynidur.</p>
+</aside>
+<p>Uning mazmuni ALLAHga haqiqiy iymon keltirish, shirk va botil ibodatlardan yuz o‘girish hamda ALLAHning hidoyatiga ergashish bilan bog‘liq. Baqara surasining 256-oyati bu haqiqatni aniq bayon qiladi. Shunday ekan, La ilaha illa ALLAH kalimasini anglash, uning talablarini bilish va unga muvofiq yashash musulmon inson uchun nihoyatda muhimdir. Haqiqiy hidoyatni beruvchi ham, qalblarni hidoyatda sobit qiluvchi ham faqat ALLAHdir.</p>
+<p>ALLAH ta’aladan bizni haqni haq deb tanib, unga ergashadigan va botilni botil deb tanib, undan uzoq bo‘ladigan bandalaridan qilishini so‘raymiz.</p>
+<p class="ar head" dir="rtl" lang="ar">وَاللَّهُ أَعْلَمُ</p>
+<p class="mid">ALLAH yaxshiroq biluvchidir.</p>
+</div>
+<nav class="pager col">
+<a class="pn" href="#b6">← IYMONNING RUKNLARI</a><a class="pn" href="#b8">IYMONNI KUCHAYTIRUVCHI AMALLAR →</a>
+</nav>
+</section>
+<section class="chapter" id="b8">
+<div class="col">
+<p class="eyebrow">8-BOB</p>
+<h1 class="ctitle">IYMONNI KUCHAYTIRUVCHI AMALLAR</h1>
+<p class="ar gold" dir="rtl" lang="ar">أَعْمَالٌ تُقَوِّي الْإِيمَانَ — A’MALUN TUQAVVIY AL-IYMAN</p>
+<h2>8.1. IYMONNI KUCHAYTIRISH NIMA VA NIMA UCHUN MUHIM?</h2>
+<p>Iymon inson qalbida mavjud bo‘lgan, uning so‘zlari va amallarida namoyon bo‘ladigan ulug‘ ne’matdir. Musulmon kishi iymon keltirish bilangina cheklanib qolmasdan, uni asrashi, mustahkamlashi va ziyoda bo‘lishiga sabab bo‘ladigan amallarni bajarishi lozim. Iymonning kuchayishi deganda insonning ALLAHga bo‘lgan ishonchi, Unga muhabbati, Unga bo‘lgan qo‘rquvi, umidi, tavakkuli va itoatining ortishi tushuniladi. Iymon faqat bir marta aytiladigan da’vo emas. U insonning butun hayotiga ta’sir qiladigan e’tiqoddir. ALLAH ta’ala Qur’ani Karimda iymonning ziyoda bo‘lishini ochiq bayon qilgan.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ إِذَا ذُكِرَ اللَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ﴾</p>
+<p class="tr">Ma’nosi: «Mo‘minlar faqat shunday kishilardirki, qachon ALLAH zikr qilinsa, qalblari qo‘rqib ketadi. Qachon ularga Uning oyatlari tilovat qilinsa, iymonlari ziyoda bo‘ladi va ular Parvardigorlariga tavakkul qiladilar».</p>
+<p class="src">(Anfol surasi, 2-oyat.)</p>
+<p>Ushbu oyatda iymonning kuchayishiga sabab bo‘ladigan bir necha muhim holatlar bayon qilingan:</p>
+<ul>
+<li>ALLAH zikr qilinganda qalbning ta’sirlanishi.</li>
+<li>ALLAHning oyatlarini tinglash va ulardan ta’sirlanish.</li>
+<li>Iymonning ziyoda bo‘lishi.</li>
+<li>Faqat ALLAHga tavakkul qilish.</li>
+</ul>
+<p>Bu oyat bizga haqiqiy iymonning qalbda qanday namoyon bo‘lishini ko‘rsatadi.</p>
+<p>ALLAH ta’ala yana shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَإِذَا مَا أُنْزِلَتْ سُورَةٌ فَمِنْهُمْ مَنْ يَقُولُ أَيُّكُمْ زَادَتْهُ هَٰذِهِ إِيمَانًا ۚ فَأَمَّا الَّذِينَ آمَنُوا فَزَادَتْهُمْ إِيمَانًا وَهُمْ يَسْتَبْشِرُونَ﴾</p>
+<p class="tr">Ma’nosi: «Qachon biror sura nozil qilinsa, ulardan ba’zilari: “Bu (sura) qaysi biringizning iymonini ziyoda qildi?” deydilar. Ammo iymon keltirganlarga kelsak, u (sura) ularning iymonini ziyoda qiladi va ular xursand bo‘ladilar».</p>
+<p class="src">(Tavba surasi, 124-oyat.)</p>
+<p>Bu oyatdan Qur’on oyatlari mo‘minning iymonini ziyoda qilishini bilib olamiz.</p>
+<p>Demak, iymonni kuchaytirish uchun inson avvalo ALLAH nozil qilgan vahiyga yuzlanishi, uni o‘qishi, tinglashi, tushunishi va unga amal qilishi kerak.</p>
+<hr class="orn"/>
+<h2>8.2. ALLAHNI ZIKR QILISH — IYMONNI KUCHAYTIRUVCHI ENG MUHIM AMALLARDAN BIRI</h2>
+<aside class="callout">
+<div class="ct">ZIKR</div>
+<p>ALLAHni eslash, Uni ulug‘lash, Unga hamd aytish, tasbeh aytish, takbir aytish, tahlil qilish va Unga dua qilishdir.</p>
+</aside>
+<p>Zikr faqat til bilan aytiladigan so‘zlardan iborat emas. Haqiqiy zikr qalbning ham ALLAHni eslashi, Uning buyukligini his qilishi va bandaning hayotida ALLAHning amrlarini yodda tutishi bilan bog‘liq.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُمْ بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾</p>
+<p class="tr">Ma’nosi: «Ular iymon keltirgan va qalblari ALLAHni zikr qilish bilan orom topadigan kishilardir. Ogoh bo‘lingizkim, qalblar faqat ALLAHni zikr qilish bilan orom topur».</p>
+<p class="src">(Ra’d surasi, 28-oyat.)</p>
+<p>Ushbu oyat zikrning qalb hayotidagi o‘rnini ochiq ko‘rsatadi. Inson dunyoviy mashg‘ulotlar, tashvishlar va turli muammolar bilan band bo‘lishi mumkin. Ammo qalbning haqiqiy oromi va xotirjamligi ALLAHni eslash, Unga yuzlanish va Unga bo‘lgan iymon bilan bog‘liqdir.</p>
+<p>Rasulullah sallallahu alayhi va sallam shunday deganlar:</p>
+<blockquote class="hadith">«Robbini zikr qiladigan kishi bilan Robbini zikr qilmaydigan kishining misoli tirik bilan o‘lik kabidir».</blockquote>
+<p class="src">(Sahih al-Buxoriy, 6407-hadis.)</p>
+<p>Bu hadis zikrning inson qalbi uchun naqadar muhim ekanini ko‘rsatadi.</p>
+<p class="label">Zikrning ayrim shakllari:</p>
+<aside class="callout">
+<div class="ct ar" dir="rtl" lang="ar">سُبْحَانَ اللَّهِ</div>
+<p>SubhanALLAH — ALLAH barcha nuqsonlardan pokdir.</p>
+</aside>
+<aside class="callout">
+<div class="ct ar" dir="rtl" lang="ar">الْحَمْدُ لِلَّهِ</div>
+<p>Alhamdulillah — hamd ALLAHgadir.</p>
+</aside>
+<aside class="callout">
+<div class="ct ar" dir="rtl" lang="ar">اللَّهُ أَكْبَرُ</div>
+<p>ALLAHu Akbar — ALLAH eng buyukdir.</p>
+</aside>
+<aside class="callout">
+<div class="ct ar" dir="rtl" lang="ar">لَا إِلَٰهَ إِلَّا اللَّهُ</div>
+<p>La ilaha illa ALLAH — ALLAHdan o‘zga haq iloh yo‘q.</p>
+</aside>
+<aside class="callout">
+<div class="ct ar" dir="rtl" lang="ar">أَسْتَغْفِرُ اللَّهَ</div>
+<p>Astaghfirullah — ALLAHdan mag‘firat so‘rayman.</p>
+</aside>
+<p>Musulmon kishi ushbu zikrlarni ixlos bilan, ma’nosini anglagan holda va Rasulullah ﷺ ko‘rsatgan shaklda aytishga intilishi lozim.</p>
+<hr class="orn"/>
+<h2>8.3. QUR’AN TILOVATI VA UNING MA’NOLARINI TUSHUNISH</h2>
+<p>Qur’an — ALLAH ta’alaning kalomi va insoniyat uchun hidoyat manbaidir. Qur’anni tilovat qilish, uning ma’nolarini o‘rganish, oyatlari ustida tafakkur qilish va unga amal qilish iymonni kuchaytiruvchi eng ulug‘ amallardandir. Anfol surasining 2-oyatida Qur’on oyatlari tilovat qilinganda mo‘minlarning iymoni ziyoda bo‘lishi ochiq bayon qilindi.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿كِتَابٌ أَنْزَلْنَاهُ إِلَيْكَ مُبَارَكٌ لِيَدَّبَّرُوا آيَاتِهِ وَلِيَتَذَكَّرَ أُولُو الْأَلْبَابِ﴾</p>
+<p class="tr">Ma’nosi: «(Ey Muhammad!) Bu Biz sizga nozil qilgan muborak Kitobdir. Uning oyatlarini tafakkur qilsinlar va aql egalari eslatma-ibrat olsinlar, deb (nozil qildik)».</p>
+<p class="src">(Sod surasi, 29-oyat.)</p>
+<p>Bu oyat Qur’anning faqat tilovat qilish uchungina emas, balki uning oyatlari ustida tafakkur qilish va ulardan ibrat olish uchun ham nozil qilinganini bildiradi.</p>
+<p>Qur’an bilan munosabatimiz quyidagi jihatlarni o‘z ichiga olishi kerak:</p>
+<ol>
+<li>Qur’anni muntazam tilovat qilish.</li>
+<li>Tilovat davomida uning ma’nolarini tushunishga intilish.</li>
+<li>Oyatlarda kelgan buyruqlarga amal qilish.</li>
+<li>Qaytarilgan ishlardan uzoq bo‘lish.</li>
+<li>ALLAHning va’dalari va ogohlantirishlaridan ibrat olish.</li>
+<li>O‘z hayotimizni Qur’an ko‘rsatmalariga muvofiq tartibga solish.</li>
+</ol>
+<p>Qur’anni o‘qib, uning ma’nolarini tushunishga harakat qilmagan inson o‘zini katta foydadan mahrum qilishi mumkin.</p>
+<p>Shuning uchun Qur’an tilovati bilan birga uning tafsiri va ma’nolarini ham ishonchli manbalardan o‘rganish lozim.</p>
+<hr class="orn"/>
+<h2>8.4. NAMOZ — IYMONNI MUSTAHKAMLOVCHI BUYUK IBODAT</h2>
+<p>Namoz Islomning eng ulug‘ ibodatlaridan biridir. U bandani Robbisi bilan bog‘laydi, qalbni ALLAHni eslashga yo‘naltiradi va insonni fahsh hamda munkar ishlardan qaytaradi.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿اتْلُ مَا أُوحِيَ إِلَيْكَ مِنَ الْكِتَابِ وَأَقِمِ الصَّلَاةَ ۖ إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنْكَرِ ۗ وَلَذِكْرُ اللَّهِ أَكْبَرُ ۗ وَاللَّهُ يَعْلَمُ مَا تَصْنَعُونَ﴾</p>
+<p class="tr">Ma’nosi: «Sizga Kitobdan vahiy qilingan narsani tilovat qiling va namozni to‘kis ado eting. Albatta, namoz fahsh va munkar ishlardan qaytarur. ALLAHni zikr qilish esa eng ulug‘dir. ALLAH qilayotgan ishlaringizni bilur».</p>
+<p class="src">(Ankabut surasi, 45-oyat.)</p>
+<p>Namoz insonning kundalik hayotida ALLAHni eslab turishiga, Unga bo‘ysunishiga va gunohlardan saqlanishiga sabab bo‘ladi.</p>
+<p>Musulmon kishi quyidagi ibodatlarga e’tibor berishi kerak:</p>
+<ul>
+<li>Besh vaqt farz namozlarini o‘z vaqtida ado etish.</li>
+<li>Namozni xushu’ bilan o‘qishga intilish.</li>
+<li>Namozdagi oyat va zikrlarning ma’nolarini tushunish.</li>
+<li>Farz namozlardan keyin Rasulullah ﷺ o‘rgatgan zikrlarni bajarish.</li>
+<li>Imkoniga qarab nafl namozlarni ham ado etish.</li>
+</ul>
+<p>Bu o‘rinda muhim bir masalani unutmaslik kerak: nafl ibodatlarga kirishishdan avval farz ibodatlarni to‘liq ado etish va ularga e’tibor berish lozim.</p>
+<p>Rasulullah sallallahu alayhi va sallamdan rivoyat qilingan hadis qudsiyda ALLAH ta’ala shunday marhamat qiladi:</p>
+<blockquote class="hadith">«Bandam Menga Men unga farz qilgan narsalardan ko‘ra sevimliroq narsa bilan yaqinlasha olmaydi. Bandam nafl ibodatlar bilan Menga yaqinlashishda davom etadi, hatto Men uni yaxshi ko‘rib qolaman».</blockquote>
+<p class="src">(Sahih al-Buxoriy, 6502-hadis.)</p>
+<p>Ushbu hadis farz ibodatlarning ustuvorligini va nafl amallarning bandani ALLAHga yaqinlashtirishdagi ahamiyatini ko‘rsatadi.</p>
+<hr class="orn"/>
+<h2>8.5. ILM TALAB QILISH VA DINNI O‘RGANISH</h2>
+<p>Iymonni mustahkamlash uchun inson o‘z e’tiqodini bilishi, ALLAHni tanishi, Uning buyruq va qaytariqlarini o‘rganishi zarur. Ilmsizlik insonni ko‘plab xatolarga olib borishi mumkin. Chunki inson bilmagan narsasida adashishi, dalilsiz gaplarga ishonishi va din haqida noto‘g‘ri tushunchalarga ega bo‘lishi mumkin.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿فَاعْلَمْ أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ وَاسْتَغْفِرْ لِذَنْبِكَ﴾</p>
+<p class="tr">Ma’nosi: «Bas, bilingki, ALLAHdan o‘zga haq iloh yo‘qdir. Gunohingiz uchun mag‘firat so‘rang».</p>
+<p class="src">(Muhammad surasi, 19-oyat.)</p>
+<p>Ushbu oyatda avvalo bilishga, undan keyin mag‘firat so‘rashga buyurilgan. Bu bizga ibodat va e’tiqodda ilmning muhim o‘rnini ko‘rsatadi.</p>
+<p>Rasulullah sallallahu alayhi va sallam shunday deganlar:</p>
+<blockquote class="hadith">«Kim ilm talab qilish yo‘lida bir yo‘lga tushsa, ALLAH uning uchun jannatga eltuvchi yo‘lni osonlashtiradi».</blockquote>
+<p class="src">(Sahih Muslim, 2699-hadis.)</p>
+<p>Demak, musulmon kishi dinini o‘rganishga, Qur’an oyatlarini, sahih hadislarni va ularning ma’nolarini bilishi kerak.</p>
+<p>Ilmning maqsadi faqat ma’lumot yig‘ish emas, balki haqni tanish va unga muvofiq yashashdir.</p>
+<hr class="orn"/>
+<h2>8.6. DUA VA ALLAHGA TAVAKKUL QILISH</h2>
+<p>Dua — bandaning o‘z ehtiyojlarini, zaifligini va muhtojligini ALLAHga izhor qilishi, Undan yordam, mag‘firat va hidoyat so‘rashidir. Dua bandaning ALLAH bilan bo‘lgan aloqasini mustahkamlaydi.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ﴾</p>
+<p class="tr">Ma’nosi: «Robbingiz: “Menga dua qilinglar, sizlarga ijobat qilurman”, dedi».</p>
+<p class="src">(G‘ofir surasi, 60-oyat.)</p>
+<p>Musulmon inson faqat dunyoviy ehtiyojlari uchun emas, balki iymoni, hidoyati, mag‘firati va oxirati uchun ham dua qilishi kerak. ALLAH ta’ala mo‘minlarga O‘ziga tavakkul qilishni ham buyurgan.</p>
+<aside class="callout">
+<div class="ct">TAVAKKUL</div>
+<p>Sabablarni bajarib, natijani ALLAHga topshirish va qalb bilan Unga suyanishdir.</p>
+</aside>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَعَلَى اللَّهِ فَتَوَكَّلُوا إِنْ كُنْتُمْ مُؤْمِنِينَ﴾</p>
+<p class="tr">Ma’nosi: «Agar mo‘min bo‘lsangiz, faqat ALLAHga tavakkul qilinglar».</p>
+<p class="src">(Moida surasi, 23-oyat.)</p>
+<p>Bu oyat tavakkulning iymon bilan bog‘liqligini ko‘rsatadi.</p>
+<p>Mo‘min inson qiyinchilikda ham, quvonchda ham, rizq talab qilishda ham, turli sinovlarga duch kelganda ham ALLAHga suyanadi.</p>
+<hr class="orn"/>
+<h2>8.7. TAVBA VA ISTIG‘FOR</h2>
+<p>Inson xato qilishi va gunohga qo‘l urishi mumkin. Biroq mo‘min kishi gunohda davom etmasligi, ALLAHning rahmatidan umid uzmasligi va Unga tavba qilishi lozim.</p>
+<aside class="callout">
+<div class="ct">TAVBA</div>
+<p>Gunohdan qaytish, qilgan ishidan pushaymon bo‘lish, gunohni tark etish va unga qaytmaslikka qat’iy azm qilishdir.</p>
+</aside>
+<p>Agar gunoh boshqa musulmon insonning haqqiga taalluqli bo‘lsa, uning haqqini qaytarish yoki roziligini olish ham zarur bo‘ladi.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنْفُسِهِمْ لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ﴾</p>
+<p class="tr">Ma’nosi: «Ayting: “Ey o‘z jonlariga haddan oshib zulm qilgan bandalarim! ALLAHning rahmatidan noumid bo‘lmangiz! Albatta, ALLAH barcha gunohlarni mag‘firat qilur. Albatta, U Mag‘firatli va Rahmli Zotdir”».</p>
+<p class="src">(Zumar surasi, 53-oyat.)</p>
+<p>Bu oyat gunoh qilgan bandalar uchun ulkan umid eshigidir. Biroq bu oyatni gunohni davom ettirishga ruxsat sifatida tushunmaslik kerak. Aksincha, inson gunohidan qaytib, chin dildan tavba qilishi lozim.</p>
+<p>ALLAH ta’ala tavba qiluvchilarni yaxshi ko‘radi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ﴾</p>
+<p class="tr">Ma’nosi: «Albatta, ALLAH tavba qiluvchilarni va poklanuvchilarni yaxshi ko‘radi».</p>
+<p class="src">(Baqara surasi, 222-oyat.)</p>
+<hr class="orn"/>
+<h2>8.8. SOLIH AMALLAR, SADAQA VA YAXSHILIK QILISH</h2>
+<p>Iymon insonning kundalik hayotida ham namoyon bo‘lishi kerak. Ota-onaga yaxshilik qilish, muhtojlarga yordam berish, sadaqa qilish, omonatga xiyonat qilmaslik, rostgo‘y bo‘lish, va’daga vafo qilish va insonlarga ozor bermaslik solih amallardandir.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ﴾</p>
+<p class="tr">Ma’nosi: «Albatta, yaxshi amallar yomonliklarni ketkazur».</p>
+<p class="src">(Hud surasi, 114-oyat.)</p>
+<p>Sadaqaning fazilati haqida ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿مَثَلُ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنْبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ ۗ وَاللَّهُ يُضَاعِفُ لِمَنْ يَشَاءُ ۗ وَاللَّهُ وَاسِعٌ عَلِيمٌ﴾</p>
+<p class="tr">Ma’nosi: «Mollarini ALLAH yo‘lida sarflaydiganlarning misoli xuddi yettita boshoq chiqargan, har bir boshoqda yuztadan doni bo‘lgan bir dona urug‘ga o‘xshaydi. ALLAH xohlagan kishisiga yanada ko‘paytirib berur. ALLAH keng fazl egasi va biluvchidir».</p>
+<p class="src">(Baqara surasi, 261-oyat.)</p>
+<p>Bu oyat ALLAH yo‘lida mol sarflashning ulkan ajrini bayon qiladi. Shuning uchun inson faqat o‘zining ibodatlari bilan cheklanmasdan, boshqa insonlarga ham yaxshilik qilishga intilishi kerak.</p>
+<p>Rasulullah sallallahu alayhi va sallam shunday deganlar:</p>
+<blockquote class="hadith">«Har bir yaxshilik sadaqadir».</blockquote>
+<p class="src">(Sahih al-Buxoriy, 6021-hadis.)</p>
+<p>Demak, yaxshilik faqat mol bilan cheklanmaydi. Yaxshi so‘z, yordam, manfaat yetkazish va insonlarga ozor bermaslik ham yaxshilik jumlasidandir.</p>
+<hr class="orn"/>
+<h2>8.9. RASULULLAHGA ERGASHISH VA SUNNATGA AMAL QILISH</h2>
+<p>Iymonni mustahkamlashning muhim yo‘llaridan biri Rasulullah sallallahu alayhi va sallamga ergashishdir. Chunki ALLAH ta’ala insonlarga hidoyat yo‘lini O‘zining Rasuli orqali bayon qilgan.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿قُلْ إِنْ كُنْتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ ۗ وَاللَّهُ غَفُورٌ رَحِيمٌ﴾</p>
+<p class="tr">Ma’nosi:</p>
+<p class="tr lead">«Ayting: “Agar ALLAHni sevsangiz, menga ergashinglar. Shunda ALLAH sizlarni sevadi va gunohlaringizni mag‘firat qiladi. ALLAH Mag‘firatli va Rahmlidir”».</p>
+<p class="src">(Ali Imron surasi, 31-oyat.)</p>
+<p>Ushbu oyatda ALLAHga muhabbatning haqiqiy belgilaridan biri Rasulullahga ergashish ekani bayon qilingan. Rasulullah ﷺning sunnatlariga amal qilish faqat tashqi ko‘rinishdagi ayrim amallar bilan cheklanmaydi. Balki ibodatda, axloqda, muomalada va hayotning boshqa sohalarida u zotning ko‘rsatmalariga ergashishni ham o‘z ichiga oladi.</p>
+<p>Musulmon kishi Rasulullah ﷺning sahih sunnatlarini o‘rganishi va ularga imkon qadar amal qilishi lozim.</p>
+<hr class="orn"/>
+<h2>8.10. SOLIH INSONLAR BILAN BIRGA BO‘LISH</h2>
+<p>Insonning atrofidagi muhit, suhbatdoshlari va do‘stlari uning fikrlashi, xulqi va amallariga ta’sir ko‘rsatadi. Shuning uchun musulmon kishi o‘zini ALLAHni eslatadigan, yaxshilikka undaydigan va yomonlikdan qaytaradigan insonlar bilan birga bo‘lishga intilishi kerak.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ﴾</p>
+<p class="tr">Ma’nosi: «Ey iymon keltirganlar! ALLAHdan qo‘rqinglar va sodiqlar bilan birga bo‘linglar».</p>
+<p class="src">(Tavba surasi, 119-oyat.)</p>
+<p>Rasulullah sallallahu alayhi va sallam yaxshi va yomon suhbatdoshning misolini xushbo‘y mushk sotuvchi va temirchining bosqonini ishlatuvchi kishiga o‘xshatganlar.</p>
+<p>Bu hadisda yaxshi suhbatdosh bilan birga bo‘lishning foydasi, yomon suhbatdoshning esa zararidan ogohlantirish bayon qilingan.</p>
+<p class="src">(Sahih al-Buxoriy, 5534-hadis; Sahih Muslim, 2628-hadis.)</p>
+<p>Shuning uchun musulmon kishi o‘zining suhbatdoshlarini tanlashda ehtiyotkor bo‘lishi, yaxshilikka yordam beradigan insonlarga yaqin bo‘lishi lozim.</p>
+<hr class="orn"/>
+<h2>8.11. DAVOMIY AMAL QILISH</h2>
+<p>Iymonni kuchaytirishda muhim jihatlardan biri — ibodat va solih amallarda davomiylikdir. Inson ba’zan katta ishtiyoq bilan ko‘plab amallarni bajarishi, keyinchalik esa ularni butunlay tark etishi mumkin. Bunday holatning oldini olish uchun musulmon kishi o‘z imkoniyatiga mos ravishda muntazam amal qilishga odatlanishi kerak.</p>
+<p>Rasulullah sallallahu alayhi va sallam shunday deganlar:</p>
+<blockquote class="hadith">«ALLAHga eng sevimli amal — oz bo‘lsa ham davomiy bo‘lganidir».</blockquote>
+<p class="src">(Sahih al-Buxoriy, 6464-hadis; Sahih Muslim, 783-hadis.)</p>
+<p>Bu hadis bizga ibodatda davomiylikning ahamiyatini o‘rgatadi.</p>
+<p class="label">Masalan:</p>
+<ul>
+<li>Har kuni Qur’andan ma’lum miqdorda tilovat qilish.</li>
+<li>Ertalab va kechqurun ma’sur zikrlarni bajarish.</li>
+<li>Besh vaqt namozni vaqtida ado etish.</li>
+<li>Har kuni ilm o‘rganish uchun vaqt ajratish.</li>
+<li>Muntazam tavba va istig‘for aytish.</li>
+<li>Imkoniyatga qarab sadaqa va yaxshilik qilish.</li>
+</ul>
+<aside class="callout">
+<div class="ct">MUHIMI</div>
+<p>Amallarni ixlos bilan va Rasulullah ﷺning ko‘rsatmalariga muvofiq bajarishdir.</p>
+</aside>
+</div>
+<nav class="pager col">
+<a class="pn" href="#b7">← URVATUL VUSQO NIMA?</a><a class="pn" href="#b9">IYMONNI ZAIFLASHTIRUVCHI OMILLAR →</a>
+</nav>
+</section>
+<section class="chapter" id="b9">
+<div class="col">
+<p class="eyebrow">9-BOB</p>
+<h1 class="ctitle">IYMONNI ZAIFLASHTIRUVCHI OMILLAR</h1>
+<p class="ar gold" dir="rtl" lang="ar">أَسْبَابُ ضَعْفِ الْإِيمَانِ — ASBABU ZA’FIL-IYMAN</p>
+<h2>9.1. IYMONNING ZAIFLASHISHI NIMA?</h2>
+<p>Iymon insonning qalbi, tili va amallariga bog‘liq bo‘lgan ulug‘ ne’matdir. Uni asrash, mustahkamlash va unga zarar yetkazadigan narsalardan ehtiyot bo‘lish har bir musulmon uchun muhim vazifadir. Oldingi bobimizda iymonni kuchaytiruvchi amallarni o‘rgandik. Endi esa iymonning zaiflashishiga sabab bo‘ladigan omillarni ko‘rib chiqamiz. Inson ba’zan ibodatlarda sustkashlik qiladi, gunohlarga qo‘l uradi, Qur’an tilovatidan uzoqlashadi yoki dunyoviy mashg‘ulotlarga haddan tashqari berilib ketadi. Bunday holatlar uning qalbiga va iymoniga salbiy ta’sir ko‘rsatishi mumkin. ALLAH ta’ala Qur’ani Karimda iymonning ziyoda bo‘lishini bayon qilganidek, qalblarning og‘ishi va qattiqlashishidan ham ogohlantirgan.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا أَنْ تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ اللَّهِ وَمَا نَزَلَ مِنَ الْحَقِّ وَلَا يَكُونُوا كَالَّذِينَ أُوتُوا الْكِتَابَ مِنْ قَبْلُ فَطَالَ عَلَيْهِمُ الْأَمَدُ فَقَسَتْ قُلُوبُهُمْ ۖ وَكَثِيرٌ مِنْهُمْ فَاسِقُونَ﴾</p>
+<p class="tr">Ma’nosi: «Iymon keltirganlar uchun qalblari ALLAHning zikriga va nozil bo‘lgan Haq narsaga bo‘ysunish vaqti kelmadimi? Ular o‘zlaridan oldin Kitob berilgan, so‘ngra ular bilan uzoq muddat o‘tib ketib, qalblari qotib qolgan kimsalar kabi bo‘lmasinlar. Ularning ko‘pchiligi fosiqlardir».</p>
+<p class="src">(Hadid surasi, 16-oyat.)</p>
+<p>Ushbu oyat musulmon inson uchun katta ogohlantirishdir. Qalb ALLAHning zikridan, vahiydan va hidoyatdan uzoqlashib qolsa, vaqt o‘tishi bilan qattiqlashishi mumkin.</p>
+<p>Shuning uchun inson o‘z qalbini doimo tekshirishi va iymonini zaiflashtiradigan sabablarni bartaraf etishga harakat qilishi lozim.</p>
+<hr class="orn"/>
+<h2>9.2. GUNOH VA MA’SIYATLAR — IYMONNING ZAIFLASHISHIGA SABAB</h2>
+<p>Iymonga zarar yetkazadigan eng muhim omillardan biri gunoh va ma’siyatlardir. Inson shirk, kufrga taluqli bo’lmagan gunoh qilganida uning qalbiga zarar yetishi mumkin. Gunohlar takrorlanib, inson tavbadan uzoqlashib qolsa, qalbning qattiqlashishi va yaxshiliklarga bo‘lgan rag‘batning kamayishi xavfi ortadi. Inson gunohlarni davom ettirishi natijasida qalbida zulmat va qattiqlik paydo bo‘lishi mumkin.</p>
+<p>Rasulullah sallallahu alayhi va sallam shunday deganlar:</p>
+<blockquote class="hadith">«Banda bir gunoh qilganida qalbida qora nuqta paydo bo‘ladi. Agar u gunohdan to‘xtasa, istig‘for aytsa va tavba qilsa, qalbi sayqallanadi. Agar yana qaytsa, u (qora nuqta) ortadi. Hatto qalbini qoplab oladi.</blockquote>
+<p class="src">(Jome’ at-Termiziy, 3334-hadis. Ushbu hadisni Imom Termiziy hasan-sahih deb baholagan.)</p>
+<p>Bu hadis gunohning qalbga ta’sirini juda aniq tushuntiradi. Shuning uchun musulmon inson gunohni kichik deb mensimasligi, balki har qanday ma’siyatdan ehtiyot bo‘lishi kerak.</p>
+<aside class="callout">
+<div class="ct">MUHIM</div>
+<p>Har qanday gunoh insonni Islomdan chiqarib yubormaydi. Gunoh bilan kufr va shirkning hukmi bir xil emas. Musulmon kishi gunoh qilganida darhol uni kofir deb hukm qilish mumkin emas. Bu masalalarda Qur’an va Sunnatda kelgan aniq dalillarga rioya qilish lozim.</p>
+</aside>
+<hr class="orn"/>
+<h2>9.3. ALLAHNI ZIKR QILISHDAN G‘AFLATDA QOLISH</h2>
+<p>ALLAHni zikr qilish qalbning hayotidir. Inson zikrdan uzoqlashganida qalbida g‘aflat kuchayishi mumkin.</p>
+<aside class="callout">
+<div class="ct">G‘AFLAT</div>
+<p>Insonning ALLAHni, Uning amrlarini, oxiratni va o‘zining oxir-oqibat ALLAH huzuriga qaytishini unutib qo‘yishidir.</p>
+</aside>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَلَا تَكُنْ مِنَ الْغَافِلِينَ﴾</p>
+<p class="tr">Ma’nosi: «G‘ofillardan bo‘lmang».</p>
+<p class="src">(A’rof surasi, 205-oyatning bir qismi.)</p>
+<p>Yana ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَمَنْ أَعْرَضَ عَنْ ذِكْرِي فَإِنَّ لَهُ مَعِيشَةً ضَنْكًا وَنَحْشُرُهُ يَوْمَ الْقِيَامَةِ أَعْمَىٰ﴾</p>
+<p class="tr">Ma’nosi: «Kim Mening zikrimdan yuz o‘girsa, albatta, uning uchun tang-maishat bo‘lur va Biz uni Qiyomat kunida ko‘r holda tiriltirurmiz».</p>
+<p class="src">(Toha surasi, 124-oyat.)</p>
+<p>Bu oyat ALLAHning zikridan yuz o‘girishning og‘ir oqibatini bayon qiladi. Musulmon inson kundalik hayotida ish, savdo, oila va boshqa mashg‘ulotlar bilan band bo‘lishi mumkin. Biroq bular uni ALLAHni eslashdan va farz ibodatlarni bajarishdan chalg‘itmasligi kerak.</p>
+<p>Zikrni tark etish, qalbni g‘aflatga topshirish va ibodatlarga beparvo bo‘lishdan ehtiyot bo‘lish lozim.</p>
+<hr class="orn"/>
+<h2>9.4. QUR’ANDAN UZOQLASHISH</h2>
+<p>Qur’an insoniyat uchun hidoyat, rahmat va eslatmadir. Musulmon inson Qur’anni faqat muayyan kunlarda yoki ayrim vaziyatlardagina eslaydigan kitobga aylantirmasligi kerak. Balki uni hayotining doimiy yo‘lboshchisi qilishi lozim.</p>
+<p>ALLAH ta’ala Rasulullah ﷺning Qiyomat kunidagi shikoyatlarini bayon qilib shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَقَالَ الرَّسُولُ يَا رَبِّ إِنَّ قَوْمِي اتَّخَذُوا هَٰذَا الْقُرْآنَ مَهْجُورًا﴾</p>
+<p class="tr">Ma’nosi: «Rasul: “Ey Rabbim! Albatta, mening qavmim ushbu Qur’onni tark etilgan narsa qilib oldilar”, dedi».</p>
+<p class="src">(Furqon surasi, 30-oyat.)</p>
+<p>Bu oyat Qur’ondan uzoqlashish naqadar jiddiy masala ekanini ko‘rsatadi. Qur’onni tark etish faqat uni umuman o‘qimaslik bilan cheklanmaydi. Uning ma’nolarini o‘rganmaslik, oyatlari ustida tafakkur qilmaslik va unga amal qilishdan yuz o‘girish ham insonni ALLAH hidoyatidan uzoqlashtirishi mumkin.</p>
+<p>Shuning uchun musulmon kishi:</p>
+<ol>
+<li>Qur’an tilovatini tark etmasligi.</li>
+<li>Uning ma’nolarini o‘rganishi.</li>
+<li>Oyatlar ustida tafakkur qilishi.</li>
+<li>Halol va harom haqidagi ko‘rsatmalariga rioya qilishi.</li>
+<li>Qur’anni o‘z hayotida mezon qilishi lozim.</li>
+</ol>
+<p>Qur’andan uzoqlashish o‘rniga, unga yanada yaqinlashish iymonni saqlashning muhim yo‘llaridan biridir.</p>
+<hr class="orn"/>
+<h2>9.5. SHAHVAT VA NAFSGA ERGASHISH</h2>
+<p>Insonning nafsida turli istaklar mavjud. Islom insonning barcha tabiiy istaklarini taqiqlamaydi. Balki ularni ALLAHning buyruqlari va chegaralariga muvofiq boshqarishni buyuradi. Nafsning istaklariga ko‘r-ko‘rona ergashish esa insonni gunohlarga, harom ishlarga va oxiratni unutishga olib borishi mumkin.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿أَفَرَأَيْتَ مَنِ اتَّخَذَ إِلَٰهَهُ هَوَاهُ وَأَضَلَّهُ اللَّهُ عَلَىٰ عِلْمٍ وَخَتَمَ عَلَىٰ سَمْعِهِ وَقَلْبِهِ وَجَعَلَ عَلَىٰ بَصَرِهِ غِشَاوَةً فَمَنْ يَهْدِيهِ مِنْ بَعْدِ اللَّهِ ۚ أَفَلَا تَذَكَّرُونَ﴾</p>
+<p class="tr">Ma’nosi: «Havoyi nafsini o‘z ilohi qilib olgan, ALLAH uni bilgan holida adashtirib qo‘ygan, qulog‘i va qalbini muhrlab, ko‘ziga parda qo‘ygan kimsani ko‘rdingizmi? Bas, ALLAHdan keyin kim uni hidoyat qila oladi? Axir, eslatma olmaysizlarmi?»</p>
+<p class="src">(Josiya surasi, 23-oyat.)</p>
+<p>Ushbu oyat insonning o‘z nafsini mezon qilib olishi va unga ko‘r-ko‘rona ergashishi naqadar xavfli ekanini ko‘rsatadi.</p>
+<p>Musulmon inson o‘z istaklarini Qur’an va Sunnatga muvofiq boshqarishi, haromdan saqlanishi va nafsini tarbiyalashi kerak.</p>
+<hr class="orn"/>
+<h2>9.6. DUNYOGA HADDAN TASHQARI BERILISH</h2>
+<p>Dunyo hayoti inson uchun sinovdir. Mol-mulk, boylik, savdo, kasb, uy-joy va boshqa ne’matlar o‘z-o‘zidan yomon emas. Aksincha, ular halol yo‘l bilan topilsa va ALLAHning roziligi yo‘lida ishlatilsa, bu naqadar yaxshi. Muammo inson dunyoni oxiratdan ustun qo‘yganida, uning qalbi dunyo manfaatlariga haddan tashqari bog‘lanib qolganida boshlanadi.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿اعْلَمُوا أَنَّمَا الْحَيَاةُ الدُّنْيَا لَعِبٌ وَلَهْوٌ وَزِينَةٌ وَتَفَاخُرٌ بَيْنَكُمْ وَتَكَاثُرٌ فِي الْأَمْوَالِ وَالْأَوْلَادِ﴾</p>
+<p class="tr">Ma’nosi: «Bilinglarki, albatta, dunyo hayoti faqat o‘yin-kulgi, ziynat, o‘zaro maqtanish hamda mol-dunyo va farzandlarni ko‘paytirishdan iboratdir».</p>
+<p class="src">(Hadid surasi, 20-oyatning bir qismi.)</p>
+<p>Bu oyat dunyo hayotining o‘tkinchi ekanini eslatadi.</p>
+<p>ALLAH ta’ala yana shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿بَلْ تُؤْثِرُونَ الْحَيَاةَ الدُّنْيَا ۝ وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ﴾</p>
+<p class="tr">Ma’nosi: «Yo‘q! Sizlar dunyo hayotini ustun qo‘yasizlar. Holbuki, oxirat yaxshiroq va boqiyroqdir».</p>
+<p class="src">(A’la surasi, 16–17-oyatlar.)</p>
+<p>Shuning uchun musulmon inson dunyo ishlarini bajarishda davom etishi bilan birga, oxiratini unutmasligi kerak.</p>
+<hr class="orn"/>
+<h2>9.7. YOMON SUHBATDOSHLAR VA BUZILGAN MUHIT</h2>
+<p>Insonning do‘stlari, suhbatdoshlari va atrofidagi muhiti uning xulqi hamda amallariga ta’sir ko‘rsatadi. Agar inson doimo gunoh, g‘iybat, yolg‘on, behayo so‘zlar va ALLAHning amrlariga beparvolik hukm suradigan muhitda bo‘lsa, vaqt o‘tishi bilan bunday holatlarga ko‘nikib qolishi mumkin.</p>
+<p>ALLAH ta’ala Qiyomat kunidagi pushaymonlik haqida shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿يَا وَيْلَتَىٰ لَيْتَنِي لَمْ أَتَّخِذْ فُلَانًا خَلِيلًا ۝ لَقَدْ أَضَلَّنِي عَنِ الذِّكْرِ بَعْدَ إِذْ جَاءَنِي﴾</p>
+<p class="tr">Ma’nosi: «Holimga voy! Qaniydi, falonchini do‘st tutmaganimda edi! Darhaqiqat, u menga eslatma kelganidan keyin meni undan adashtirdi».</p>
+<p class="src">(Furqon surasi, 28–29-oyatlar.)</p>
+<p>Ushbu oyatlar yomon do‘stlikning og‘ir oqibatini ko‘rsatadi.</p>
+<p>Rasulullah sallallahu alayhi va sallam yaxshi va yomon suhbatdoshning misolini xushbo‘y mushk sotuvchi va temirchining bosqonini ishlatuvchi kishiga o‘xshatganlar.</p>
+<p class="src">(Sahih al-Buxoriy, 5534-hadis; Sahih Muslim, 2628-hadis.)</p>
+<p>Demak, inson kimlar bilan vaqt o‘tkazayotganiga, kimlarning so‘zlarini tinglayotganiga va qanday muhitda yashayotganiga e’tibor berishi lozim.</p>
+<hr class="orn"/>
+<h2>9.8. KIBR, HASAD VA RIYO</h2>
+<p>Qalb kasalliklari insonning iymoniga zarar yetkazadigan xavfli omillardandir. Ularning eng muhimlaridan ba’zilari kibr, hasad va riyodir.</p>
+<aside class="callout">
+<div class="ct">KIBR</div>
+<p>Haqni rad etish va insonlarni mensimaslikdir.</p>
+</aside>
+<p>Rasulullah sallallahu alayhi va sallam shunday deganlar:</p>
+<blockquote class="hadith">«Qalbida zarracha kibr bo‘lgan kishi jannatga kirmaydi».</blockquote>
+<p>Shunda bir kishi: «Kishi kiyimi va oyoq kiyimi chiroyli bo‘lishini yaxshi ko‘radi», dedi.</p>
+<p>Rasulullah ﷺ dedilar:</p>
+<blockquote class="hadith">«Albatta, ALLAH go‘zaldir va go‘zallikni sevadi. Kibr esa haqni rad etish va insonlarni mensimaslikdir».</blockquote>
+<p class="src">(Sahih Muslim, 91-hadis.)</p>
+<p>Bu hadis kibrning haqiqiy ma’nosini ochib beradi. Chiroyli kiyinish yoki ozoda yurish kibr emas. Kibr insonning qalbida haqni rad etish va boshqalarni past ko‘rishida namoyon bo‘ladi.</p>
+<aside class="callout">
+<div class="ct">HASAD</div>
+<p>Boshqa insonlarga berilgan ne’matning yo‘q bo‘lishini istashdir.</p>
+</aside>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ﴾</p>
+<p class="tr">Ma’nosi: «Va hasad qiluvchi hasad qilgan paytdagi yomonligidan (panoh so‘rayman)».</p>
+<p class="src">(Falaq surasi, 5-oyat.)</p>
+<p>Hasad insonning qalbini bezovta qiladi, boshqalarga nisbatan adovat uyg‘otadi va yaxshilikka bo‘lgan muhabbatni zaiflashtiradi.</p>
+<aside class="callout">
+<div class="ct">RIYO</div>
+<p>Ibodat va yaxshiliklarni ALLAHning roziligi uchun emas, balki insonlarning maqtovi va e’tiboriga erishish uchun bajarishdir.</p>
+</aside>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿فَوَيْلٌ لِلْمُصَلِّينَ ۝ الَّذِينَ هُمْ عَنْ صَلَاتِهِمْ سَاهُونَ ۝ الَّذِينَ هُمْ يُرَاءُونَ﴾</p>
+<p class="tr">Ma’nosi: «Bas, namoz o‘quvchilarga vayl bo‘lsin. Ular namozlariga beparvo bo‘lgan, riyo qiladigan kimsalardir».</p>
+<p class="src">(Ma’un surasi, 4–6-oyatlar.)</p>
+<p>Bu oyatlar ibodatda riyodan va beparvolikdan ogohlantiradi.</p>
+<p>Musulmon inson amallarini imkon qadar ixlos bilan, faqat ALLAHning roziligi uchun bajarishga intilishi kerak.</p>
+<hr class="orn"/>
+<h2>9.9. ILMSIZLIK VA DINNI O‘RGANISHGA BEPARVOLIK</h2>
+<p>Ilm insonni haq bilan botilni ajratishga yordam beradi. Diniy ilmsizlik esa insonning noto‘g‘ri tushunchalarga ergashishiga, dalilsiz hukmlar chiqarishiga va xatolarga yo‘l qo‘yishiga sabab bo‘lishi mumkin.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿قُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ ۗ إِنَّمَا يَتَذَكَّرُ أُولُو الْأَلْبَابِ﴾</p>
+<p class="tr">Ma’nosi: «Ayting: “Biladiganlar bilan bilmaydiganlar teng bo‘lurmi?” Darhaqiqat, faqat aql egalari eslatma olurlar».</p>
+<p class="src">(Zumar surasi, 9-oyat.)</p>
+<p>Musulmon kishi dinini o‘rganishga beparvo bo‘lmasligi kerak. U Qur’anni, Rasulullah ﷺning sahih hadislarini, e’tiqod va ibodatga tegishli masalalarni ishonchli manbalardan o‘rganishi lozim.</p>
+<p>Ilmning yo‘qligi insonni o‘zi bilmagan holda noto‘g‘ri yo‘lga boshlaydi.</p>
+<hr class="orn"/>
+<h2>9.10. TAVBANI KECHIKTIRISH VA GUNOHLARDA DAVOM ETISH</h2>
+<p>Inson gunoh qilganidan keyin tavbani kechiktirishi juda xavfli holatdir. Ba’zi insonlar: «Keyin tavba qilaman», «Hali vaqtim bor», «Avval yoshligimni yashab olay», deb o‘ylashi mumkin. Ammo hech kim o‘zining qancha umr ko‘rishini bilmaydi.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَتُوبُوا إِلَى اللَّهِ جَمِيعًا أَيُّهَ الْمُؤْمِنُونَ لَعَلَّكُمْ تُفْلِحُونَ﴾</p>
+<p class="tr">Ma’nosi: «Ey mo‘minlar! Barchangiz ALLAHga tavba qilinglar, shoyad najot topsangizlar».</p>
+<p class="src">(Nur surasi, 31-oyat.)</p>
+<p>ALLAH ta’ala yana shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَلَيْسَتِ التَّوْبَةُ لِلَّذِينَ يَعْمَلُونَ السَّيِّئَاتِ حَتَّىٰ إِذَا حَضَرَ أَحَدَهُمُ الْمَوْتُ قَالَ إِنِّي تُبْتُ الْآنَ﴾</p>
+<p class="tr">Ma’nosi: «Yomonliklarni qilib yurib, qachonki ulardan biriga o‘lim hozir bo‘lganida: “Endi tavba qildim”, deydigan kimsalarning tavbasi qabul qilinmas».</p>
+<p class="src">(Niso surasi, 18-oyatning bir qismi.)</p>
+<p>Bu oyat tavbani o‘lim kelguniga qadar kechiktirish xavfidan ogohlantiradi.</p>
+<p>Shuning uchun musulmon inson gunoh qilganini anglagan zahoti tavba qilishga shoshilishi kerak.</p>
+<hr class="orn"/>
+<h2>9.11. OXIRATNI UNUTISH VA O‘LIMNI ESLAMASLIK</h2>
+<p>Dunyo hayotiga haddan tashqari berilishning oqibatlaridan biri insonning oxiratni unutishidir. O‘limni eslash insonni umidsizlikka emas, balki mas’uliyatli hayotga, solih amallarga va tavbaga undashi kerak.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ﴾</p>
+<p class="tr">Ma’nosi: «Har bir jon o‘limni totuvchidir. Albatta, sizlarga ajrlaringiz Qiyomat kunida to‘la-to‘kis berilur».</p>
+<p class="src">(Ali Imron surasi, 185-oyatning bir qismi.)</p>
+<p>Rasulullah sallallahu alayhi va sallam shunday deganlar:</p>
+<blockquote class="hadith">«Lazzatlarni kesuvchi narsani — o‘limni ko‘p eslanglar».</blockquote>
+<p class="src">(Jome’ at-Termiziy, 2307-hadis; Sunan an-Nasoiy, 1824-hadis.)</p>
+<p>O‘limni eslash insonni dunyo hayotining vaqtinchaligini anglashga, gunohlardan uzoqlashishga va oxiratga tayyorlanishga undaydi.</p>
+<hr class="orn"/>
+<h2>9.12. IYMON ZAIFLASHGANIDA INSON NIMA QILISHI KERAK?</h2>
+<p>Musulmon inson ba’zan o‘zida ibodatga bo‘lgan rag‘batning kamayganini, Qur’an tilovatiga sustkashlik paydo bo‘lganini yoki gunohlarga moyillik kuchayganini sezishi mumkin. Bunday vaziyatda umidsizlikka tushish yoki ibodatlarni butunlay tark etish to‘g‘ri emas. Aksincha, inson o‘z holatini tuzatishga kirishishi kerak.</p>
+<p>Buning uchun quyidagi amallarga e’tibor berish lozim:</p>
+<p class="label">1. Chin dildan tavba qilish.</p>
+<p>Qilgan gunohlarini tan olish, ularni tark etish va ALLAHdan mag‘firat so‘rash.</p>
+<p class="label">2. Farz ibodatlarni mustahkamlash.</p>
+<p>Ilimga, besh vaqt namozga, qolgan farz ibodatlarga jiddiy e’tibor berish.</p>
+<p class="label">3. Qur’anga qaytish.</p>
+<p>Har kuni tilovat qilish, ma’nolarini o‘rganish va unga amal qilish.</p>
+<p class="label">4. Zikr va duoni ko‘paytirish.</p>
+<p>ALLAHni eslash, istig‘for aytish va hidoyat so‘rash.</p>
+<p class="label">5. Gunohga olib boradigan sabablarni tark etish.</p>
+<p>Yomon muhit, zararli suhbatlar va harom ishlarga olib boradigan yo‘llardan uzoqlashish.</p>
+<p class="label">6. Diniy ilmni o‘rganish.</p>
+<p>Qur’on va sahih Sunnat asosida e’tiqod va ibodatni to‘g‘ri o‘rganish.</p>
+<p class="label">7. Solih insonlar bilan birga bo‘lish.</p>
+<p>Yaxshilikka undaydigan, ALLAHni eslatadigan insonlar bilan suhbatlashish.</p>
+<p class="label">8. Nafl ibodatlarni davomiy bajarish.</p>
+<p>Farz ibodatlarni ado etgan holda imkoniyatga qarab qo‘shimcha ibodatlar qilish.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ اللَّهَ لَمَعَ الْمُحْسِنِينَ﴾</p>
+<p class="tr">Ma’nosi: «Bizning yo‘limizda jiddu jahd qilganlarni, albatta, O‘z yo‘llarimizga hidoyat qilurmiz. Albatta, ALLAH ezgu amal qiluvchilar bilan birgadir».</p>
+<p class="src">(Ankabut surasi, 69-oyat.)</p>
+<p>Bu oyat insonning hidoyat yo‘lida intilishi va harakat qilishi naqadar muhimligini ko‘rsatadi.</p>
+<hr class="orn"/>
+<h2>9.13. BOBNING XULOSASI</h2>
+<p>Ushbu bobda iymonni zaiflashtiradigan asosiy omillarni Qur’an va Sunnat asosida ko‘rib chiqdik. Biz bilib oldikki, gunoh va ma’siyatlar, ALLAHni zikr qilishdan g‘aflatda qolish, Qur’andan uzoqlashish, nafs va shahvatga ergashish, dunyoga haddan tashqari berilish, yomon suhbatdoshlar, kibr, hasad, riyo, ilmsizlik va tavbani kechiktirish insonning qalbi hamda iymoniga zarar yetkazishi mumkin. Shuning uchun musulmon inson faqat iymonini kuchaytirishga emas, balki uni zaiflashtiradigan sabablardan himoya qilishga ham intilishi lozim.</p>
+<aside class="callout">
+<div class="ct">YODDA TUTING</div>
+<p>Gunoh qilgan inson ALLAHning rahmatidan umid uzmasligi kerak. U tavba qilishi, gunohni tark etishi va to‘g‘ri yo‘lga qaytishi lozim.</p>
+</aside>
+<p>ALLAH ta’ala bizni qalblari g‘aflatga tushganlardan, gunohda davom etadiganlardan va hidoyatdan yuz o‘giradiganlardan qilmasin. Bizga iymonda sobitlik, qalbimizga poklik va solih amallarda davomiylik ato etsin.</p>
+<p class="ar big" dir="rtl" lang="ar">رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً ۚ إِنَّكَ أَنْتَ الْوَهَّابُ</p>
+<p class="tr">Ma’nosi: «Ey Rabbimiz! Bizni hidoyat qilganingdan keyin qalblarimizni og‘dirib qo‘yma va bizga O‘z huzuringdan rahmat ato et. Albatta, Sen ko‘p ato etuvchisan».</p>
+<p class="src">(Ali Imron surasi, 8-oyat.)</p>
+<p class="ar head" dir="rtl" lang="ar">وَاللَّهُ أَعْلَمُ</p>
+<p class="mid">ALLAH yaxshiroq biluvchidir.</p>
+</div>
+<nav class="pager col">
+<a class="pn" href="#b8">← IYMONNI KUCHAYTIRUVCHI AMALLAR</a><a class="pn" href="#b10">QUR’AN VA SUNNAT ASOSIDA TO‘G‘RI E’TIQODNING ZARURATI →</a>
+</nav>
+</section>
+<section class="chapter" id="b10">
+<div class="col">
+<p class="eyebrow">10-BOB</p>
+<h1 class="ctitle">QUR’AN VA SUNNAT ASOSIDA TO‘G‘RI E’TIQODNING ZARURATI</h1>
+<p class="ar gold" dir="rtl" lang="ar">ضَرُورَةُ صَحِيحِ الْعَقِيدَةِ عَلَى ضَوْءِ الْقُرْآنِ وَالسُّنَّةِ</p>
+<p class="sub small">DARURATU SAHIHIL ‘AQIDATI ‘ALA ZAV’IL QUR’ANI VAS-SUNNAH</p>
+<h2>10.1. E’TIQOD NIMA VA NIMA UCHUN MUHIM?</h2>
+<p>E’tiqod — inson qalbida qat’iy ishonch bilan o‘rnashgan, uning nimaga va qanday ishonishini belgilaydigan asosiy qarashlardir yuqorida aytganimizday. Islomda to‘g‘ri e’tiqod, avvalo, ALLAHga, Uning yagonaligiga, malaikalariga, Kitoblariga, Payg’ambarlariga, oxirat kuniga hamda taqdirga iymon keltirishni o‘z ichiga oladi. E’tiqod insonning ibodati, amallari, axloqi va butun hayotiga ta’sir qiladi. Chunki inson nimaga ishonsa, hayotini ham o‘sha e’tiqod asosida quradi. Agar inson ALLAHni to‘g‘ri tanisa, Unga qanday ibodat qilish kerakligini bilishga intiladi. Agar e’tiqodida xato bo‘lsa, ibodat va boshqa amallarida ham xatoga yo‘l qo‘yishi mumkin. Shuning uchun musulmon kishi dinini taxmin, ko‘r-ko‘rona taqlid yoki dalilsiz qarashlar asosida emas, balki ALLAH nozil qilgan Qur’an va Rasulullah sallallahu alayhi va sallamning sahih Sunnatlari asosida o‘rganishi lozim.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿فَاعْلَمْ أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ وَاسْتَغْفِرْ لِذَنْبِكَ﴾</p>
+<p class="tr">Ma’nosi: «Bas, bilingki, ALLAHdan o‘zga haq iloh yo‘qdir. Gunohingiz uchun mag‘firat so‘rang».</p>
+<p class="src">(Muhammad surasi, 19-oyat.)</p>
+<p>Ushbu oyatda avvalo bilishga buyurilgan. Bu esa ALLAHni tanish, Uning yagonaligini anglash va to‘g‘ri e’tiqodga ega bo‘lishning muhimligini ko‘rsatadi.</p>
+<hr class="orn"/>
+<h2>10.2. TO‘G‘RI E’TIQODNING ASOSI — ALLAHNING YAGONALIGIGA IYMON KELTIRISH</h2>
+<p>Islom e’tiqodining eng buyuk asosi — ALLAH ta’alani yagona deb bilish va ibodatning barcha turlarini faqat Unga bag‘ishlashdir. Bu haqiqat tavhid deb ataladi.</p>
+<aside class="callout">
+<div class="ct">TAVHID</div>
+<p>ALLAHni O‘ziga xos bo‘lgan barcha sifat va huquqlarida yagona deb bilish hamda ibodatda Unga hech narsani sherik qilmaslikdir.</p>
+</aside>
+<p>ALLAH ta’ala Qur’ani Karimda shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ﴾</p>
+<p class="tr">Ma’nosi: «Ayting: U — ALLAH yagonadir. ALLAH behojat Zotdir. U tug‘magan va tug‘ilmagan. Va Unga hech kim teng bo‘lmagan».</p>
+<p class="src">(Ixlas surasi, 1–4-oyatlar.)</p>
+<p>Ushbu sura ALLAH ta’alani tanish va Uning yagonaligini anglash uchun eng muhim oyatlardandir.</p>
+<p>ALLAH ta’ala yana shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ﴾</p>
+<p class="tr">Ma’nosi: «Men jin va insonlarni faqat O‘zimga ibodat qilishlari uchungina yaratdim».</p>
+<p class="src">(Zoriyot surasi, 56-oyat.)</p>
+<p>Bu oyat insonning yaratilish maqsadini bayon qiladi. Insonning hayoti faqat dunyoviy manfaatlar bilan cheklanmaydi. Uning eng buyuk vazifasi — ALLAHga ibodat qilishdir.</p>
+<p>Shuning uchun musulmon kishi ibodatni faqat ALLAHga bag‘ishlashi, duo, tavakkul, nazr va boshqa ibodatlarda Unga hech kimni sherik qilmasligi kerak.</p>
+<hr class="orn"/>
+<h2>10.3. SHIRKDAN SAQLANISH — TO‘G‘RI E’TIQODNING MUHIM TALABI</h2>
+<aside class="callout">
+<div class="ct">SHIRK</div>
+<p>ALLAH ta’alaga xos bo‘lgan huquq va ibodatlarda Unga sherik keltirishdir.</p>
+</aside>
+<p>Shirk insonning e’tiqodini dindan chiqaradigan eng katta gunohdir. ALLAH ta’ala shirkdan qat’iy ogohlantirgan va kechirmasligini aytgan.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿إِنَّ اللَّهَ لَا يَغْفِرُ أَنْ يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَنْ يَشَاءُ﴾</p>
+<p class="tr">Ma’nosi: «Albatta, ALLAH O‘ziga shirk keltirilishini mag‘firat qilmas. Undan boshqa gunohlarni esa O‘zi xohlagan kishilar uchun mag‘firat qilur».</p>
+<p class="src">(Nisa surasi, 48-oyat.)</p>
+<p>Ushbu oyatda shirkning naqadar og‘ir gunoh ekani bayon qilingan. Biroq bu oyatni tushunishda muhim bir jihatni unutmaslik kerak: kimki shirkdan tavba qilib, ALLAHga qaytsa, ALLAHning mag‘firat eshigi ochiqdir. Zumar surasining 53-oyatida ALLAH ta’ala barcha gunohlar uchun tavba qilgan bandalariga mag‘firat va’da qilgan.</p>
+<p>Shuning uchun musulmon kishi shirkning ma’nosini, uning ko‘rinishlarini va undan saqlanish yo‘llarini o‘rganishi lozim.</p>
+<hr class="orn"/>
+<h2>10.4. QUR’AN — E’TIQODNING ASOSIY MANBAI</h2>
+<p>Qur’an — ALLAH ta’alaning kalomi va insoniyat uchun hidoyatdir. Musulmon inson e’tiqod masalalarini o‘rganishda Qur’anga murojaat qilishi, uning oyatlarini o‘qishi, ma’nolarini tushunishi va ularga amal qilishi lozim.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿إِنَّ هَٰذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ﴾</p>
+<p class="tr">Ma’nosi: «Albatta, bu Qur’an eng to‘g‘ri yo‘lga hidoyat qilur».</p>
+<p class="src">(Isro surasi, 9-oyat.)</p>
+<p>Bu oyat Qur’an insonni eng to‘g‘ri yo‘lga boshlashini ochiq bayon qiladi.</p>
+<p>ALLAH ta’ala yana shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿اتَّبِعُوا مَا أُنْزِلَ إِلَيْكُمْ مِنْ رَبِّكُمْ وَلَا تَتَّبِعُوا مِنْ دُونِهِ أَوْلِيَاءَ﴾</p>
+<p class="tr">Ma’nosi: «Robbingiz tomonidan sizlarga nozil qilingan narsaga ergashinglar. Undan o‘zga do‘stlarga ergashmanglar».</p>
+<p class="src">(A’rof surasi, 3-oyat.)</p>
+<p>Demak, musulmon inson o‘z e’tiqodini Qur’an ko‘rsatmalariga muvofiq qurishi kerak.</p>
+<p>Qur’anni o‘rganishda quyidagi masalalarga e’tibor berish lozim:</p>
+<ol>
+<li>Oyatlarni to‘g‘ri tilovat qilish.</li>
+<li>Oyatlarning ma’nolarini tushunish.</li>
+<li>E’tiqodga oid oyatlarni diqqat bilan o‘rganish.</li>
+<li>Oyatlarni o‘z xohishiga qarab emas, ularning haqiqiy mazmuniga muvofiq tushunishga intilish.</li>
+<li>Qur’an buyruqlariga amal qilish va qaytariqlaridan saqlanish.</li>
+</ol>
+<hr class="orn"/>
+<h2>10.5. RASULULLAHNING SAHIH SUNNATLARIGA ERGASHISH</h2>
+<p>Qur’an bilan birga Rasulullah sallallahu alayhi va sallamning sahih Sunnatlari ham musulmon uchun hidoyat manbaidir. Sunnat — Rasulullah sallallahu alayhi va sallamning so‘zlari, amallari va taqrirlaridir. Rasulullah ﷺ Qur’anni insonlarga bayon qilganlar, uning ko‘rsatmalarini hayotlarida amalda ko‘rsatganlar va dinning qanday bajarilishini o‘rgatganlar.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا﴾</p>
+<p class="tr">Ma’nosi: «Rasul sizlarga nimani bersa, uni olinglar va sizlarni nimadan qaytarsa, undan qaytinglar».</p>
+<p class="src">(Hashr surasi, 7-oyat.)</p>
+<p>Yana ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿مَنْ يُطِعِ الرَّسُولَ فَقَدْ أَطَاعَ اللَّهَ﴾</p>
+<p class="tr">Ma’nosi: «Kim Rasulga itoat etsa, demak, ALLAHga itoat etibdi».</p>
+<p class="src">(Nisa surasi, 80-oyat.)</p>
+<p>Rasulullah sallallahu alayhi va sallam shunday deganlar:</p>
+<blockquote class="hadith">«Kim menga itoat etsa, jannatga kiradi. Kim menga osiylik qilsa, bas, u bosh tortibdi».</blockquote>
+<p class="src">(Sahih al-Buxoriy, 7280-hadis.)</p>
+<p>Bu dalillar Rasulullah ﷺning ko‘rsatmalariga ergashish musulmonning diniy hayotida naqadar muhim ekanini ko‘rsatadi.</p>
+<p>Shuning uchun musulmon kishi faqat Qur’onni o‘qish bilan cheklanmasdan, Rasulullah ﷺning sahih Sunnatlarini ham o‘rganishi va ularga amal qilishi lozim.</p>
+<hr class="orn"/>
+<h2>10.6. DINDA DALILSIZ GAPIRISHDAN SAQLANISH</h2>
+<p>Din haqida gapirish katta mas’uliyatdir. Inson o‘zi bilmagan narsani din nomidan aytmasligi, dalilsiz hukm chiqarmasligi va ALLAH hamda Rasulullah ﷺ nomidan yolg‘on gapirmasligi kerak.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ﴾</p>
+<p class="tr">Ma’nosi: «O‘zing bilmagan narsaga ergashma».</p>
+<p class="src">(Isro surasi, 36-oyatning bir qismi.)</p>
+<p>Bu oyat musulmon insonni bilimsiz gapirishdan qaytaradi.</p>
+<p>ALLAH ta’ala yana shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَأَنْ تَقُولُوا عَلَى اللَّهِ مَا لَا تَعْلَمُونَ﴾</p>
+<p class="tr">Ma’nosi: «ALLAH haqida bilmagan narsangizni gapirishingizni ham harom qildi».</p>
+<p class="src">(A’rof surasi, 33-oyatning bir qismi.)</p>
+<p>Shuning uchun e’tiqodga oid masalalarda:</p>
+<ul>
+<li>Qur’an oyatlariga murojaat qilish.</li>
+<li>Hadislarning sahihligini tekshirish.</li>
+<li>Hadisning matnini to‘g‘ri tushunish.</li>
+<li>Dalilda bo‘lmagan narsani dalil sifatida ko‘rsatmaslik.</li>
+<li>Bilmagan masalada «ALLAH yaxshiroq biladi» men esa bilmayman deyishdan tortinmaslik lozim.</li>
+</ul>
+<p>Ayniqsa, hadislarni keltirishda ularning manbasi va darajasiga e’tibor berish zarur. Sahih bo‘lmagan rivoyatni sahih deb ko‘rsatish to‘g‘ri emas.</p>
+<hr class="orn"/>
+<h2>10.7. IBODATNING TO‘G‘RILIGI VA IXLOS</h2>
+<p>To‘g‘ri e’tiqod insonning ibodatiga ham asos bo‘ladi. Musulmon kishi ibodatni faqat ALLAHning roziligi uchun bajarishi va Rasulullah sallallahu alayhi va sallam ko‘rsatgan yo‘lga muvofiq ado etishga intilishi lozim.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar" dir="rtl" lang="ar">﴿وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ حُنَفَاءَ﴾</p>
+<p class="tr">Ma’nosi: «Holbuki, ular faqat dinni Unga xolis qilgan, to‘g‘ri yo‘lga moyil bo‘lgan hollarida ALLAHga ibodat qilishga buyurilgan edilar».</p>
+<p class="src">(Bayyina surasi, 5-oyatning bir qismi.)</p>
+<p>Rasulullah sallallahu alayhi va sallam shunday deganlar:</p>
+<blockquote class="hadith">«Kim bizning bu ishimizda undan bo‘lmagan narsani paydo qilsa, u rad etilgandir».</blockquote>
+<p class="src">(Sahih al-Buxoriy, 2697-hadis; Sahih Muslim, 1718-hadis.)</p>
+<p>Ushbu hadis ibodatlarda Rasulullah ﷺ ko‘rsatmagan narsalarni dinning bir qismi sifatida kiritishdan ogohlantiradi.</p>
+<p>Demak, musulmon kishi ibodatda ikki muhim narsaga e’tibor berishi kerak:</p>
+<ol>
+<li>Ixlos — ibodatni faqat ALLAHning roziligi uchun bajarish.</li>
+<li>Sunnatga muvofiqlik — amaliy ibodatlarni Rasulullah sallallahu alayhi va sallam o‘rgatgan shaklda ado etish.</li>
+</ol>
+<hr class="orn"/>
+<h2>10.8. TO‘G‘RI E’TIQOD INSONNING HAYOTIDA QANDAY NAMOYON BO‘LADI?</h2>
+<p>To‘g‘ri e’tiqod faqat nazariy bilim yoki til bilan aytiladigan da’vo emas. U insonning qalbida, so‘zlarida, ibodatida va kundalik hayotida namoyon bo‘lishi kerak. Agar inson ALLAHga chin dildan iymon keltirsa, bu uning hayotida ham o‘z aksini topadi.</p>
+<p class="label">Masalan:</p>
+<p class="label">1. Ibodatda namoyon bo‘ladi.</p>
+<p>Inson namozini, duosini va boshqa ibodatlarini faqat ALLAH uchun bajaradi.</p>
+<p class="label">2. Halol va haromga munosabatida namoyon bo‘ladi.</p>
+<p>Inson ALLAH buyurgan halol narsalarga intiladi va harom qilingan narsalardan saqlanadi.</p>
+<p class="label">3. Axloqida namoyon bo‘ladi.</p>
+<p>Rostgo‘ylik, omonatga vafo qilish, adolatli bo‘lish va insonlarga yaxshilik qilishga intiladi.</p>
+<p class="label">4. Sinovlarga munosabatida namoyon bo‘ladi.</p>
+<p>Qiyinchiliklarda sabr qiladi, ne’matlarda shukr qiladi va ALLAHga tavakkul qiladi.</p>
+<p class="label">5. Gunohga munosabatida namoyon bo‘ladi.</p>
+<p>Gunoh qilganida uni oqlashga urinmaydi, balki tavba qilib, ALLAHning mag‘firatini so‘raydi.</p>
+<p>ALLAH ta’ala shunday marhamat qiladi:</p>
+<p class="ar big" dir="rtl" lang="ar">﴿إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ ءَامَنُوا۟ بِٱللَّهِ وَرَسُولِهِۦ ثُمَّ لَمْ يَرْتَابُوا۟ وَجَٰهَدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ فِى سَبِيلِ ٱللَّهِ ۚ أُو۟لَٰٓئِكَ هُمُ ٱلصَّٰدِقُونَ﴾</p>
+<p class="tr">Ma’nosi: «Albatta, haqiqiy mo‘minlar — ALLAHga va Uning Rasuliga iymon keltirgan, so‘ngra shubha qilmagan va mollari hamda jonlari bilan ALLAH yo‘lida jihod qilganlardir. Ana o‘shalar rostgo‘ylardir».</p>
+<p class="src">(Hujurot surasi, 15-oyat.)</p>
+<p>Bu oyat iymonning qalbdagi ishonch bilan birga insonning amallarida ham namoyon bo‘lishini ko‘rsatadi.</p>
+<hr class="orn"/>
+<h2>10.9. IYMONNI ASRASH VA HIDOYATDA SOBIT QOLISH</h2>
+<p>Inson to‘g‘ri e’tiqodni o‘rganishi bilan birga, uni asrashga ham intilishi kerak. Chunki inson hayoti davomida turli sinovlarga duch keladi. Ba’zan shubhalar, noto‘g‘ri qarashlar, nafs istaklari va gunohlar uning e’tiqodiga zarar yetkazishi mumkin. Shuning uchun musulmon kishi doimo ALLAHdan hidoyatda sobit qolishni so‘rashi lozim.</p>
+<p>ALLAH ta’ala Qur’anda mo‘minlarga quyidagi duoni o‘rgatadi:</p>
+<p class="ar big" dir="rtl" lang="ar">رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً ۚ إِنَّكَ أَنْتَ الْوَهَّابُ</p>
+<p class="tr">Ma’nosi: «Ey Rabbimiz! Bizni hidoyat qilganingdan keyin qalblarimizni og‘dirib qo‘yma va bizga O‘z huzuringdan rahmat ato et. Albatta, Sen ko‘p ato etuvchisan».</p>
+<p class="src">(Ali Imron surasi, 8-oyat.)</p>
+<p>Rasulullah sallallahu alayhi va sallam tez-tez quyidagi duoni aytganlar:</p>
+<p class="ar" dir="rtl" lang="ar">يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ</p>
+<p class="tr">Ma’nosi: «Ey qalblarni o‘zgartiruvchi Zot! Qalbimni diningda sobit qil».</p>
+<p class="src">(Jome’ at-Termiziy, 2140-hadis.)</p>
+<p>Ushbu dua musulmon insonning hidoyatda sobit qolish uchun ALLAHga muhtoj ekanini eslatadi.</p>
+<p>Shuning uchun inson o‘z bilimiga, amaliga yoki kuchiga suyanib qolmasligi, balki doimo ALLAHdan hidoyat va sobitlik so‘rashi lozim.</p>
+<hr class="orn"/>
+<h2>10.10. BOBNING XULOSASI</h2>
+<p>Ushbu bobda Qur’an va Sunnat asosida to‘g‘ri e’tiqodning zaruratini ko‘rib chiqdik. Biz bilib oldikki, e’tiqod musulmon hayotining asosidir. To‘g‘ri e’tiqod ALLAHning yagonaligiga iymon keltirish, ibodatni faqat Unga bag‘ishlash, shirkdan saqlanish va Rasulullah sallallahu alayhi va sallamning sahih Sunnatlariga ergashishni o‘z ichiga oladi. Shuningdek, din haqida bilimsiz gapirishdan, dalilsiz hukm chiqarishdan va ibodatga Rasulullah ﷺ ko‘rsatmagan narsalarni kiritishdan saqlanish zarurligini o‘rgandik. Musulmon kishi o‘z e’tiqodini Qur’an va sahih Sunnat asosida o‘rganishi, bilganiga amal qilishi va hidoyatda sobit qolish uchun ALLAHdan yordam so‘rashi lozim. E’tiqod faqat so‘z bilan emas, balki qalbdagi ishonch, ixlos, ibodat va solih amallar bilan hayotda namoyon bo‘lishi kerak. ALLAH ta’aladan bizni to‘g‘ri e’tiqodda sobit qilishi, qalblarimizni hidoyatdan og‘dirmasligi, bizga foydali ilm va solih amal ato etishini so‘raymiz.</p>
+<p class="ar big" dir="rtl" lang="ar">رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةًۭ مُّسْلِمَةًۭ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَآ ۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ</p>
+<p class="tr">Ma’nosi: «Rabbimiz! Bizni Senga bo‘ysunuvchi qil va zurriyotimizdan ham Senga bo‘ysunuvchi ummat qil. Bizga ibodat yo‘llarimizni ko‘rsat va tavbamizni qabul qil. Albatta, Sen Tavbalarni qabul qiluvchi va Rahmlidirsan».</p>
+<p class="src">(Baqara surasi, 128-oyat.)</p>
+</div>
+<nav class="pager col">
+<a class="pn" href="#b9">← IYMONNI ZAIFLASHTIRUVCHI OMILLAR</a><a class="pn" href="#b11">Kitob yakuni →</a>
+</nav>
+</section>
+<section class="chapter" id="b11">
+<div class="col">
+<h1 class="ctitle">KITOB YAKUNI</h1>
+<p>ALLAH ta’alaga hamdlar bo‘lsin. Ushbu kitob davomida iymonning mohiyati, uning asoslari, uni kuchaytiruvchi va zaiflashtiruvchi omillar hamda to‘g‘ri e’tiqodning zarurati haqida Qur’an va Sunnat dalillari asosida so‘z yuritdik. Bu kitobdagi maqsadimiz faqat ma’lumot berish emas, balki iymonning qadrini anglash, uni asrash va Qur’an hamda Rasulullah sallallahu alayhi va sallamning sahih Sunnatlariga muvofiq yashashga intilishdir. Har bir kishi o‘z iymonini tekshirishi, ilm o‘rganishi, solih amallarni bajarishi va ALLAHdan hidoyatda sobit qolishni so‘rashi kerak.</p>
+<p>ALLAH ta’ala barchamizni haqni haq deb tanib, unga ergashadigan, botilni botil deb tanib, undan saqlanadigan bandalaridan qilsin.</p>
+<aside class="callout">
+<div class="ct">MUALLIFDAN</div>
+<p>Kitobda ba’zi narsalar takror bo‘lib qolgan bo‘lsa, aybga buyurmaysizlar. Maqsadim ilm mustahkam bo‘lishi uchun va yanada tushunarliroq bo‘lishi uchun!</p>
+</aside>
+<section aria-label="Yakuniy so‘z" class="closing">
+<div class="frame">
+<p class="cl-ar" dir="rtl" lang="ar">اللَّهُ سُبْحَانَهُ وَتَعَالَى مُنَزَّهٌ عَنِ الْأَخْطَاءِ وَالشَّرِيكِ، وَحْدَهُ الْمُسْتَحِقُّ لِلْعِبَادَةِ، وَمُحَمَّدٌ ﷺ رَسُولُهُ الْحَقُّ.</p>
+<div class="diamond"></div>
+<p class="cl-uz">ALLAH subhanahu va ta’ala xatolardan va sherikdan pokdir. Faqat U ibodatga loyiq Zotdir. Muhammad ﷺ esa Uning haq Rasulidir.</p>
+</div>
+</section>
+</div>
+<nav class="pager col">
+<a class="pn" href="#b10">← QUR’AN VA SUNNAT ASOSIDA TO‘G‘RI E’TIQODNING ZARURATI</a><span></span>
+</nav>
+</section>
+</main>
+<footer>وَاللَّهُ أَعْلَمُ بِالصَّوَابِ</footer>
+<button aria-label="Yuqoriga" class="top" id="top-btn">↑</button>
+<script>
+const menu=document.getElementById('menu'),mb=document.getElementById('mb');
+mb.onclick=()=>{const o=menu.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+menu.addEventListener('click',e=>{if(e.target.tagName==='A')menu.classList.remove('open')});
+const prog=document.getElementById('prog'),tb=document.getElementById('top-btn');
+function upd(){const h=document.documentElement;const m=h.scrollHeight-h.clientHeight;prog.style.width=(m>0?h.scrollTop/m*100:0)+'%';tb.classList.toggle('show',h.scrollTop>900)}
+addEventListener('scroll',upd,{passive:true});upd();
+tb.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+</script>
+</body>
+</html>
